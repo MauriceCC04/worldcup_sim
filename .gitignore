@@ -184,3 +184,5 @@ cython_debug/
 models/
 /outputs
 *.bak_defensible
+*.patch
+configs/polymarket_config.json

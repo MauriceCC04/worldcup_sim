@@ -1,0 +1,370 @@
+{
+  "api_provider": "polymarket",
+  "gamma_base_url": "https://gamma-api.polymarket.com",
+  "clob_base_url": "https://clob.polymarket.com",
+  "min_seconds_between_requests": 0.25,
+  "bankroll": 1000.0,
+  "markets": [
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Spain",
+      "binary_yes_outcome": "Spain",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Argentina",
+      "binary_yes_outcome": "Argentina",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "France",
+      "binary_yes_outcome": "France",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "England",
+      "binary_yes_outcome": "England",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Portugal",
+      "binary_yes_outcome": "Portugal",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Netherlands",
+      "binary_yes_outcome": "Netherlands",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Germany",
+      "binary_yes_outcome": "Germany",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Morocco",
+      "binary_yes_outcome": "Morocco",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Japan",
+      "binary_yes_outcome": "Japan",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Brazil",
+      "binary_yes_outcome": "Brazil",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Norway",
+      "binary_yes_outcome": "Norway",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Belgium",
+      "binary_yes_outcome": "Belgium",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Ecuador",
+      "binary_yes_outcome": "Ecuador",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Croatia",
+      "binary_yes_outcome": "Croatia",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Mexico",
+      "binary_yes_outcome": "Mexico",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Colombia",
+      "binary_yes_outcome": "Colombia",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Uruguay",
+      "binary_yes_outcome": "Uruguay",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Turkey",
+      "binary_yes_outcome": "Turkey",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Algeria",
+      "binary_yes_outcome": "Algeria",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Senegal",
+      "binary_yes_outcome": "Senegal",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "South Korea",
+      "binary_yes_outcome": "South Korea",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Canada",
+      "binary_yes_outcome": "Canada",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Switzerland",
+      "binary_yes_outcome": "Switzerland",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Austria",
+      "binary_yes_outcome": "Austria",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Iran",
+      "binary_yes_outcome": "Iran",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Australia",
+      "binary_yes_outcome": "Australia",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Egypt",
+      "binary_yes_outcome": "Egypt",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Ivory Coast",
+      "binary_yes_outcome": "Ivory Coast",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Uzbekistan",
+      "binary_yes_outcome": "Uzbekistan",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "USA",
+      "binary_yes_outcome": "United States",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Paraguay",
+      "binary_yes_outcome": "Paraguay",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "DR Congo",
+      "binary_yes_outcome": "DR Congo",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Scotland",
+      "binary_yes_outcome": "Scotland",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Tunisia",
+      "binary_yes_outcome": "Tunisia",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Panama",
+      "binary_yes_outcome": "Panama",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Czechia",
+      "binary_yes_outcome": "Czechia",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Iraq",
+      "binary_yes_outcome": "Iraq",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Haiti",
+      "binary_yes_outcome": "Haiti",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "New Zealand",
+      "binary_yes_outcome": "New Zealand",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Sweden",
+      "binary_yes_outcome": "Sweden",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Cape Verde",
+      "binary_yes_outcome": "Cape Verde",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "South Africa",
+      "binary_yes_outcome": "South Africa",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Jordan",
+      "binary_yes_outcome": "Jordan",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Saudi Arabia",
+      "binary_yes_outcome": "Saudi Arabia",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Bosnia",
+      "binary_yes_outcome": "Bosnia and Herzegovina",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Ghana",
+      "binary_yes_outcome": "Ghana",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Curacao",
+      "binary_yes_outcome": "Curacao",
+      "include_no_tokens": false
+    },
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "question_contains": "Qatar",
+      "binary_yes_outcome": "Qatar",
+      "include_no_tokens": false
+    }
+  ],
+  "staking": {
+    "stake_method": "fractional_kelly",
+    "kelly_fraction": 0.25,
+    "flat_stake": 10.0,
+    "edge_stake_multiplier": 100.0,
+    "max_stake_per_bet": 50.0,
+    "max_exposure_per_event": 150.0,
+    "max_total_exposure": 300.0,
+    "min_edge": -1.0,
+    "min_ev": -1.0,
+    "min_decimal_odds": 1.0
+  },
+  "arbitrage": {
+    "bankroll": 1000.0,
+    "min_arb_margin": 0.0,
+    "required_outcomes_by_market": {
+      "outrights": 48,
+      "h2h": 3
+    }
+  },
+  "min_top_ask_cost": 0.0,
+  "max_snapshot_age_seconds": 1000000000000,
+  "include_stale": true,
+  "include_knockout_match_log": false,
+  "jurisdiction_note": "Read-only analytics only. Do not place trades unless you independently confirm compliance with local law, age requirements, Polymarket terms, and market-resolution rules."
+}

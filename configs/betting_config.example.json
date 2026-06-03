@@ -1,0 +1,47 @@
+{
+  "api_provider": "the_odds_api",
+  "api_key_env": "ODDS_API_KEY",
+  "requests": [
+    {
+      "name": "world_cup_matches",
+      "sport_key": "[Ask user: specify The Odds API sport key for World Cup match markets]",
+      "regions": "eu,uk",
+      "bookmakers": null,
+      "markets": "h2h",
+      "odds_format": "decimal"
+    },
+    {
+      "name": "world_cup_outrights",
+      "sport_key": "[Ask user: specify The Odds API sport key for World Cup outright winner market]",
+      "regions": "eu,uk",
+      "bookmakers": null,
+      "markets": "outrights",
+      "odds_format": "decimal"
+    }
+  ],
+  "bankroll": 1000.0,
+  "staking": {
+    "stake_method": "fractional_kelly",
+    "kelly_fraction": 0.25,
+    "flat_stake": 10.0,
+    "edge_stake_multiplier": 100.0,
+    "max_stake_per_bet": 50.0,
+    "max_exposure_per_event": 100.0,
+    "max_total_exposure": 250.0,
+    "min_edge": 0.02,
+    "min_ev": 0.0,
+    "min_decimal_odds": 1.01
+  },
+  "arbitrage": {
+    "bankroll": 1000.0,
+    "min_arb_margin": 0.0,
+    "required_outcomes_by_market": {
+      "h2h": 3,
+      "outrights": 48
+    }
+  },
+  "max_odds_age_minutes": 30.0,
+  "include_stale": false,
+  "include_knockout_match_log": false,
+  "jurisdiction_note": "[Ask user: specify region/jurisdiction and legal constraints]"
+}

@@ -1,0 +1,53 @@
+{
+  "api_provider": "polymarket",
+  "gamma_base_url": "https://gamma-api.polymarket.com",
+  "clob_base_url": "https://clob.polymarket.com",
+  "min_seconds_between_requests": 0.25,
+  "bankroll": 1000.0,
+  "markets": [
+    {
+      "slug": "world-cup-winner",
+      "market_key": "outrights",
+      "include_no_tokens": false,
+      "outcome_map": {
+        "USA": "United States",
+        "US": "United States",
+        "United States of America": "United States",
+        "Côte d'Ivoire": "Ivory Coast",
+        "Cote d'Ivoire": "Ivory Coast",
+        "Korea Republic": "South Korea",
+        "Türkiye": "Turkey",
+        "Turkiye": "Turkey",
+        "Bosnia-Herzegovina": "Bosnia and Herzegovina",
+        "Congo DR": "DR Congo",
+        "Curacao": "Curacao",
+        "Curaçao": "Curacao"
+      }
+    }
+  ],
+  "staking": {
+    "stake_method": "fractional_kelly",
+    "kelly_fraction": 0.25,
+    "flat_stake": 10.0,
+    "edge_stake_multiplier": 100.0,
+    "max_stake_per_bet": 50.0,
+    "max_exposure_per_event": 150.0,
+    "max_total_exposure": 300.0,
+    "min_edge": 0.0,
+    "min_ev": 0.0,
+    "min_decimal_odds": 1.01
+  },
+  "arbitrage": {
+    "bankroll": 1000.0,
+    "min_arb_margin": 0.0,
+    "required_outcomes_by_market": {
+      "outrights": 48,
+      "h2h": 3
+    }
+  },
+  "min_top_ask_cost": 0.0,
+  "max_snapshot_age_seconds": 1000000000000,
+  "include_stale": true,
+  "include_knockout_match_log": false,
+  "jurisdiction_note": "Read-only analytics only. Do not place trades unless you independently confirm compliance with local law, age requirements, Polymarket terms, and market-resolution rules."
+}
