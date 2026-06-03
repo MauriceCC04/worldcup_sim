@@ -1,0 +1,21 @@
+# Replace the existing simulate target with this target when updating Makefile.
+
+simulate:
+	$(PYTHON) src/transition_worldcup2026_prod.py \
+		--sims $(SIMS) \
+		--seed 7 \
+		--model-dir models/selected \
+		--out outputs/worldcup2026_transition_predictions.csv \
+		--example-match-log outputs/worldcup2026_transition_match_log_example.csv
+
+# Optional strict official third-place table run:
+
+simulate-official-third-place:
+	$(PYTHON) src/transition_worldcup2026_prod.py \
+		--sims $(SIMS) \
+		--seed 7 \
+		--model-dir models/selected \
+		--third-place-allocation data/tournament_rules/third_place_allocation.csv \
+		--strict-third-place-allocation \
+		--out outputs/worldcup2026_transition_predictions.csv \
+		--example-match-log outputs/worldcup2026_transition_match_log_example.csv
