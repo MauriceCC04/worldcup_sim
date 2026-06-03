@@ -1,0 +1,18 @@
+{
+  "simulator": "transition_worldcup2026_prod",
+  "generated_at": "2026-06-03T10:08:25.563378+00:00",
+  "sims": 100000,
+  "seed": 7,
+  "model_dir": "models/selected",
+  "third_place_allocation": "fallback_not_requested",
+  "stage_probability_columns_include_ci": true,
+  "teams": 48,
+  "probability_columns": [
+    "p_reach_r32",
+    "p_reach_r16",
+    "p_reach_qf",
+    "p_reach_sf",
+    "p_reach_final",
+    "p_champion"
+  ]
+}
