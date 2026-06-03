@@ -1,6 +1,6 @@
 # V2 transition backtesting workflow
 
-`src/backtest_transition_tournaments_v2.py` is the recommended tournament-level validation script.
+`src/backtest_transition_tournaments.py` is the recommended tournament-level validation script.
 
 It adds six improvements over the first transition backtest:
 
@@ -14,14 +14,14 @@ It adds six improvements over the first transition backtest:
 ## Recommended command
 
 ```bash
-python src/backtest_transition_tournaments_v2.py \
+python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
   --years 2014 2018 2022 \
   --since 2002-01-01 \
   --sims 50000 \
-  --models-root models/transition_backtests_v2 \
-  --out-dir outputs/backtests_transition_v2 \
+  --models-root models/transition_backtests \
+  --out-dir outputs/backtests_transition \
   --selection-mode diverse \
   --selection-score combined \
   --ensemble-method weighted \
@@ -33,13 +33,13 @@ python src/backtest_transition_tournaments_v2.py \
 To reuse already-trained yearly models:
 
 ```bash
-python src/backtest_transition_tournaments_v2.py \
+python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
   --years 2014 2018 2022 \
   --sims 50000 \
-  --models-root models/transition_backtests_v2 \
-  --out-dir outputs/backtests_transition_v2 \
+  --models-root models/transition_backtests \
+  --out-dir outputs/backtests_transition \
   --reuse-models \
   --plot-calibration
 ```
@@ -61,20 +61,20 @@ This affects group-stage host/home features during both matchup precomputation a
 The script writes:
 
 ```text
-outputs/backtests_transition_v2/backtest_metadata.json
-outputs/backtests_transition_v2/_matches_aliases_applied_raw.csv
-outputs/backtests_transition_v2/_matches_training_filtered_2014.csv
-outputs/backtests_transition_v2/_matches_training_filtered_2018.csv
-outputs/backtests_transition_v2/_matches_training_filtered_2022.csv
-outputs/backtests_transition_v2/worldcup_2014_predictions.csv
-outputs/backtests_transition_v2/worldcup_2018_predictions.csv
-outputs/backtests_transition_v2/worldcup_2022_predictions.csv
-outputs/backtests_transition_v2/all_predictions.csv
-outputs/backtests_transition_v2/backtest_summary.csv
-outputs/backtests_transition_v2/stage_calibration.csv
-outputs/backtests_transition_v2/ranking_summary.csv
-outputs/backtests_transition_v2/squad_coverage_report.csv
-outputs/backtests_transition_v2/plots/*.png
+outputs/backtests_transition/backtest_metadata.json
+outputs/backtests_transition/_matches_aliases_applied_raw.csv
+outputs/backtests_transition/_matches_training_filtered_2014.csv
+outputs/backtests_transition/_matches_training_filtered_2018.csv
+outputs/backtests_transition/_matches_training_filtered_2022.csv
+outputs/backtests_transition/worldcup_2014_predictions.csv
+outputs/backtests_transition/worldcup_2018_predictions.csv
+outputs/backtests_transition/worldcup_2022_predictions.csv
+outputs/backtests_transition/all_predictions.csv
+outputs/backtests_transition/backtest_summary.csv
+outputs/backtests_transition/stage_calibration.csv
+outputs/backtests_transition/ranking_summary.csv
+outputs/backtests_transition/squad_coverage_report.csv
+outputs/backtests_transition/plots/*.png
 ```
 
 ## Extra tournaments

@@ -30,7 +30,7 @@ calibrate:
 	$(PYTHON) src/plot_calibration.py 		--oof models/selected/oof_wdl_predictions.csv 		--out-dir outputs/calibration
 
 backtest:
-	$(PYTHON) src/backtest_transition_tournaments_v3.py 		--matches data/results.csv 		--aliases data/name_aliases.csv 		--years 2002 2006 2010 2014 2018 2022 		--since 1998-01-01 		--sims 50000 		--models-root models/transition_backtests_v3 		--out-dir outputs/backtests_transition_v3 		--selection-mode diverse 		--selection-score combined 		--ensemble-method weighted
+	$(PYTHON) src/backtest_transition_tournaments.py 		--matches data/results.csv 		--aliases data/name_aliases.csv 		--years 2002 2006 2010 2014 2018 2022 		--since 1998-01-01 		--sims 50000 		--models-root models/transition_backtests 		--out-dir outputs/backtests_transition 		--selection-mode diverse 		--selection-score combined 		--ensemble-method weighted
 
 all:
 	$(PYTHON) src/run_real_squad_pipeline.py --sims $(SIMS) --strict-squads --fetch-clubelo --plot-calibration 		$(if $(THIRD_PLACE_ALLOCATION),--third-place-allocation $(THIRD_PLACE_ALLOCATION),) 		$(if $(filter 1,true,TRUE,yes,YES,$(STRICT_THIRD_PLACE)),--strict-third-place-allocation,)

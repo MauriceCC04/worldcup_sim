@@ -1,10 +1,10 @@
 from __future__ import annotations
 
-"""Transition-probability engine for 32-team World Cup backtests."""
+"""Fixture-order-aware 32-team transition engine with Monte Carlo intervals."""
 
 from dataclasses import dataclass, field
 from itertools import combinations
-from typing import Dict, Iterable, List, Mapping, Sequence
+from typing import Dict, Iterable, List, Mapping, Sequence, Tuple
 
 import numpy as np
 import pandas as pd
@@ -13,9 +13,10 @@ from match_models import MatchResult, RatingPoissonModel, load_match_model
 from prediction_api import poisson_scoreline_matrix
 from transition_probabilities import MatchContext, MatchTransition, predict_transition
 
-GROUP_FIXTURE_PATTERN_32 = list(combinations(range(4), 2))
+DEFAULT_GROUP_FIXTURE_PATTERN_32 = list(combinations(range(4), 2))
 STAGE_ORDER_32 = ["Group", "R16", "QF", "SF", "Final", "Champion"]
 PROBABILITY_COLUMNS_32 = ["p_reach_r16", "p_reach_qf", "p_reach_sf", "p_reach_final", "p_champion"]
+GroupFixtures = Mapping[str, Sequence[Tuple[str, str]]]
 
 
 @dataclass
@@ -93,10 +94,35 @@ def rank_group_rows(rows: Iterable[GroupTableRow32], rng: np.random.Generator) -
     return sorted(rows, key=lambda row: row.sort_key(jitter[row.team]), reverse=True)
 
 
-def play_group(group: str, teams: Sequence[str], model: RatingPoissonModel, rng: np.random.Generator, state: TournamentState32) -> List[GroupTableRow32]:
+def default_group_fixtures(group: str, teams: Sequence[str]) -> list[tuple[str, str]]:
+    return [(teams[i], teams[j]) for i, j in DEFAULT_GROUP_FIXTURE_PATTERN_32]
+
+
+def validate_group_fixtures(group: str, teams: Sequence[str], fixtures: Sequence[tuple[str, str]]) -> list[tuple[str, str]]:
+    team_set = set(teams)
+    if len(fixtures) != 6:
+        raise ValueError(f"Group {group} must have exactly 6 fixtures, got {len(fixtures)}.")
+    seen: set[frozenset[str]] = set()
+    out: list[tuple[str, str]] = []
+    for a, b in fixtures:
+        if a not in team_set or b not in team_set:
+            raise ValueError(f"Fixture {a} vs {b} is not valid for group {group}: {teams}")
+        key = frozenset([a, b])
+        if key in seen:
+            raise ValueError(f"Duplicate fixture in group {group}: {a} vs {b}")
+        seen.add(key)
+        out.append((a, b))
+    expected = {frozenset([a, b]) for a, b in combinations(teams, 2)}
+    if seen != expected:
+        missing = expected - seen
+        raise ValueError(f"Group {group} fixtures do not cover every pairing. Missing: {missing}")
+    return out
+
+
+def play_group(group: str, teams: Sequence[str], model: RatingPoissonModel, rng: np.random.Generator, state: TournamentState32, fixtures: Sequence[tuple[str, str]] | None = None) -> List[GroupTableRow32]:
     table = {team: GroupTableRow32(group=group, team=team, seed_rating=model.rating(team)) for team in teams}
-    for fixture_idx, (i, j) in enumerate(GROUP_FIXTURE_PATTERN_32, start=1):
-        team_a, team_b = teams[i], teams[j]
+    fixture_list = validate_group_fixtures(group, teams, fixtures or default_group_fixtures(group, teams))
+    for fixture_idx, (team_a, team_b) in enumerate(fixture_list, start=1):
         transition = predict_transition(model, team_a, team_b, MatchContext(stage="group", round_name="Group", match_no=fixture_idx))
         result = sample_group_score(transition, rng)
         apply_group_result(table, result)
@@ -117,7 +143,8 @@ def play_group(group: str, teams: Sequence[str], model: RatingPoissonModel, rng:
 def play_knockout(match_key: str, round_name: str, team_a: str, team_b: str, model: RatingPoissonModel, rng: np.random.Generator, state: TournamentState32) -> str:
     transition = predict_transition(model, team_a, team_b, MatchContext(stage="knockout", round_name=round_name))
     p_a = float(np.clip(transition.p_team_a_advances, 0.0, 1.0))
-    winner = team_a if rng.random() < p_a else team_b
+    random_uniform = float(rng.random())
+    winner = team_a if random_uniform < p_a else team_b
     state.match_log.append({
         "stage": "knockout",
         "round": round_name,
@@ -125,16 +152,19 @@ def play_knockout(match_key: str, round_name: str, team_a: str, team_b: str, mod
         "team_a": team_a,
         "team_b": team_b,
         "winner": winner,
-        "transition_draw": p_a,
+        "advancement_threshold": p_a,
+        "random_uniform": random_uniform,
+        "transition_draw": random_uniform,
         **transition.log_fields(),
     })
     return winner
 
 
-def simulate_one_worldcup32(groups: Mapping[str, Sequence[str]], model: RatingPoissonModel, rng: np.random.Generator) -> Dict[str, object]:
+def simulate_one_worldcup32(groups: Mapping[str, Sequence[str]], model: RatingPoissonModel, rng: np.random.Generator, group_fixtures: GroupFixtures | None = None) -> Dict[str, object]:
     state = TournamentState32.initial(groups)
     for group, teams in groups.items():
-        ranking = play_group(group, teams, model, rng, state)
+        fixtures = group_fixtures.get(group) if group_fixtures else None
+        ranking = play_group(group, teams, model, rng, state, fixtures=fixtures)
         state.group_tables[group] = ranking
         for pos, row in enumerate(ranking, start=1):
             state.position_team[f"{group}{pos}"] = row.team
@@ -165,13 +195,21 @@ def simulate_one_worldcup32(groups: Mapping[str, Sequence[str]], model: RatingPo
     w["SF_2"] = play_knockout("SF_2", "SF", w["QF_3"], w["QF_4"], model, rng, state)
     state.mark_reached(w["SF_1"], "Final")
     state.mark_reached(w["SF_2"], "Final")
-
     w["Final"] = play_knockout("Final", "Final", w["SF_1"], w["SF_2"], model, rng, state)
     state.mark_reached(w["Final"], "Champion")
     return {"champion": w["Final"], "state": state, "stage_reached": state.stage_reached, "group_rankings": state.group_tables, "match_log": state.match_log}
 
 
-def run_worldcup32_transition_simulations(groups: Mapping[str, Sequence[str]], model_dir, sims: int, seed: int, ratings: Mapping[str, float] | None = None) -> pd.DataFrame:
+def add_interval_columns(row: dict[str, object], sims: int) -> None:
+    for col in PROBABILITY_COLUMNS_32:
+        p = float(row[col])
+        se = float(np.sqrt(max(0.0, p * (1.0 - p)) / sims)) if sims > 0 else float("nan")
+        row[col + "_se"] = se
+        row[col + "_ci_low"] = float(np.clip(p - 1.96 * se, 0.0, 1.0))
+        row[col + "_ci_high"] = float(np.clip(p + 1.96 * se, 0.0, 1.0))
+
+
+def run_worldcup32_transition_simulations(groups: Mapping[str, Sequence[str]], model_dir, sims: int, seed: int, ratings: Mapping[str, float] | None = None, group_fixtures: GroupFixtures | None = None) -> pd.DataFrame:
     teams = [team for members in groups.values() for team in members]
     base_ratings = ratings or {team: 1500.0 for team in teams}
     model = load_match_model(model_dir, base_ratings)
@@ -181,7 +219,7 @@ def run_worldcup32_transition_simulations(groups: Mapping[str, Sequence[str]], m
     counts = {team: {stage: 0 for stage in STAGE_ORDER_32} for team in teams}
     champions = {team: 0 for team in teams}
     for _ in range(sims):
-        sim = simulate_one_worldcup32(groups, model, rng)
+        sim = simulate_one_worldcup32(groups, model, rng, group_fixtures=group_fixtures)
         champions[str(sim["champion"])] += 1
         reached = sim["stage_reached"]
         for team in teams:
@@ -191,7 +229,7 @@ def run_worldcup32_transition_simulations(groups: Mapping[str, Sequence[str]], m
     rows = []
     for team in teams:
         group = next(g for g, members in groups.items() if team in members)
-        rows.append({
+        row: dict[str, object] = {
             "team": team,
             "group": group,
             "seed_rating": model.rating(team),
@@ -201,5 +239,7 @@ def run_worldcup32_transition_simulations(groups: Mapping[str, Sequence[str]], m
             "p_reach_final": counts[team]["Final"] / sims,
             "p_champion": champions[team] / sims,
             "n_sims": sims,
-        })
+        }
+        add_interval_columns(row, sims)
+        rows.append(row)
     return pd.DataFrame(rows).sort_values("p_champion", ascending=False).reset_index(drop=True)

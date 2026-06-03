@@ -1,6 +1,6 @@
 # V3 expanded fixture-aware transition backtesting
 
-`src/backtest_transition_tournaments_v3.py` is the recommended expanded historical validation workflow.
+`src/backtest_transition_tournaments.py` is the recommended expanded historical validation workflow.
 
 It implements three improvements:
 
@@ -11,14 +11,14 @@ It implements three improvements:
 ## Recommended clean historical command
 
 ```bash
-python src/backtest_transition_tournaments_v3.py \
+python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
   --years 2002 2006 2010 2014 2018 2022 \
   --since 1998-01-01 \
   --sims 50000 \
-  --models-root models/transition_backtests_v3 \
-  --out-dir outputs/backtests_transition_v3 \
+  --models-root models/transition_backtests \
+  --out-dir outputs/backtests_transition \
   --selection-mode diverse \
   --selection-score combined \
   --ensemble-method weighted \
@@ -28,13 +28,13 @@ python src/backtest_transition_tournaments_v3.py \
 To reuse already-trained yearly models:
 
 ```bash
-python src/backtest_transition_tournaments_v3.py \
+python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
   --years 2002 2006 2010 2014 2018 2022 \
   --sims 50000 \
-  --models-root models/transition_backtests_v3 \
-  --out-dir outputs/backtests_transition_v3 \
+  --models-root models/transition_backtests \
+  --out-dir outputs/backtests_transition \
   --reuse-models \
   --plot-calibration
 ```
@@ -48,16 +48,16 @@ To require exact fixture order for every group and fail otherwise:
 ## Outputs
 
 ```text
-outputs/backtests_transition_v3/backtest_metadata.json
-outputs/backtests_transition_v3/fixture_order_coverage.csv
-outputs/backtests_transition_v3/_matches_aliases_applied_raw.csv
-outputs/backtests_transition_v3/_matches_training_filtered_<year>.csv
-outputs/backtests_transition_v3/worldcup_<year>_predictions.csv
-outputs/backtests_transition_v3/all_predictions.csv
-outputs/backtests_transition_v3/backtest_summary.csv
-outputs/backtests_transition_v3/stage_calibration.csv
-outputs/backtests_transition_v3/ranking_summary.csv
-outputs/backtests_transition_v3/plots/*.png
+outputs/backtests_transition/backtest_metadata.json
+outputs/backtests_transition/fixture_order_coverage.csv
+outputs/backtests_transition/_matches_aliases_applied_raw.csv
+outputs/backtests_transition/_matches_training_filtered_<year>.csv
+outputs/backtests_transition/worldcup_<year>_predictions.csv
+outputs/backtests_transition/all_predictions.csv
+outputs/backtests_transition/backtest_summary.csv
+outputs/backtests_transition/stage_calibration.csv
+outputs/backtests_transition/ranking_summary.csv
+outputs/backtests_transition/plots/*.png
 ```
 
 ## New probability interval columns

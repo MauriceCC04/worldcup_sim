@@ -25,7 +25,7 @@ WORLD_CUPS_32_V3: Dict[int, TournamentDefinitionV3] = {
         groups={
             "A": ["France", "Senegal", "Uruguay", "Denmark"],
             "B": ["Spain", "Slovenia", "Paraguay", "South Africa"],
-            "C": ["Brazil", "Turkey", "China", "Costa Rica"],
+            "C": ["Brazil", "Turkey", "China PR", "Costa Rica"],
             "D": ["South Korea", "Poland", "United States", "Portugal"],
             "E": ["Germany", "Saudi Arabia", "Republic of Ireland", "Cameroon"],
             "F": ["Argentina", "Nigeria", "England", "Sweden"],
@@ -45,7 +45,7 @@ WORLD_CUPS_32_V3: Dict[int, TournamentDefinitionV3] = {
         groups={
             "A": ["Germany", "Costa Rica", "Poland", "Ecuador"],
             "B": ["England", "Paraguay", "Trinidad and Tobago", "Sweden"],
-            "C": ["Argentina", "Ivory Coast", "Serbia and Montenegro", "Netherlands"],
+            "C": ["Argentina", "Ivory Coast", "Serbia", "Netherlands"],
             "D": ["Mexico", "Iran", "Angola", "Portugal"],
             "E": ["Italy", "Ghana", "United States", "Czechia"],
             "F": ["Brazil", "Croatia", "Australia", "Japan"],
