@@ -1,283 +1,170 @@
-# World Cup Predictor
+# World Cup Simulation and Prediction
 
-A reproducible Python project for forecasting the 2026 FIFA World Cup with:
+A reproducible World Cup prediction pipeline that combines match-level machine learning with tournament-rule simulation.
 
-- historical international-match results,
-- time-aware model selection,
-- calibrated expected-goals and W/D/L probabilities,
-- real World Cup squad ingestion,
-- optional player-performance, market-value, club-rating, lineup and injury enrichment,
-- Monte Carlo tournament simulation,
-- calibration plots and historical World Cup backtests.
+The project estimates calibrated match outcome probabilities, propagates them through official-style World Cup tournament rules, and produces team-level probabilities for reaching each stage and winning the tournament.
 
-The project is designed to be CSV-first. Public scrapers are included where practical, but the modeling pipeline can also use paid/private football data exports without code changes.
+## What the project does
 
----
+The system has two connected layers.
 
-## Project layout
+### 1. Match prediction layer
 
-```text
-worldcup_predictor/
-├── data/
-│   ├── teams_2026_seed.csv
-│   ├── name_aliases.csv
-│   ├── external/
-│   │   ├── README.md
-│   │   ├── player_performance_template.csv
-│   │   ├── player_market_values_template.csv
-│   │   ├── projected_lineups_template.csv
-│   │   ├── club_ratings_template.csv
-│   │   └── club_aliases.csv
-├── models/
-├── outputs/
-├── reports/
-├── src/
-│   ├── fetch_real_worldcup_squads.py
-│   ├── fetch_clubelo_ratings.py
-│   ├── import_statsbomb_open_data.py
-│   ├── enrich_player_pool.py
-│   ├── build_squad_features.py
-│   ├── model_selection.py
-│   ├── simulate_worldcup2026.py
-│   ├── plot_calibration.py
-│   ├── backtest_tournaments.py
-│   ├── scenario_analysis.py
-│   └── run_real_squad_pipeline.py
-├── requirements.txt
-└── Makefile
-```
+The match model estimates expected goals and outcome probabilities for a pair of teams using historical international results and pre-match features.
 
-Generated files are written to `data/`, `models/`, `outputs/`, and `reports/`. Those folders are intentionally kept separate from source code.
+Current model inputs include:
 
----
+- team rating difference;
+- recent attacking and defensive form;
+- rest-day difference;
+- home/neutral-site indicators;
+- match type indicators, including World Cup and qualifier flags;
+- squad/player-strength features, including availability, projected starters, market value, caps, minutes, positional strength, depth, and injury/suspension penalties.
 
-## Install
+The production model is selected by temporal validation and evaluated with goal and W/D/L metrics such as Poisson deviance, goal MAE, W/D/L log loss, and W/D/L Brier score.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
+### 2. Tournament simulation layer
 
-On macOS, if Python has certificate errors while downloading data, run:
+The tournament engine simulates the 48-team World Cup format with:
 
-```bash
-open "/Applications/Python 3.14/Install Certificates.command"
-```
+- 12 groups of 4 teams;
+- group-stage match simulation;
+- group ranking by points, goal difference, goals scored, then configured fallback logic;
+- top two teams from each group advancing;
+- the eight best third-place teams advancing;
+- official third-place allocation CSV support;
+- full Round-of-32 to final bracket simulation;
+- Monte Carlo uncertainty intervals for stage probabilities.
 
-or use `curl` to download the file manually.
+The output gives each team probabilities for:
 
----
+- reaching the Round of 32;
+- reaching the Round of 16;
+- reaching the quarter-finals;
+- reaching the semi-finals;
+- reaching the final;
+- winning the tournament.
 
-## Data-source strategy
-
-The built-in data sources are intentionally split by reliability:
-
-### Core public sources
-
-1. **International match results**
-   - Downloaded by `src/download_results.py` from the public `martj42/international_results` results CSV.
-   - Used to train the expected-goals and W/D/L model.
-
-2. **World Cup squad lists**
-   - Fetched by `src/fetch_real_worldcup_squads.py` from the public World Cup squads page.
-   - Produces the roster-level facts: team, player, position, club, age, caps and international goals.
-
-3. **Club strength ratings**
-   - Fetched by `src/fetch_clubelo_ratings.py` from ClubElo's public API.
-   - Adds `club_elo` for roster players' clubs when names can be matched.
-
-4. **StatsBomb Open Data**
-   - Imported by `src/import_statsbomb_open_data.py` from a local clone/download of the StatsBomb Open Data repository.
-   - Adds genuine event-data features such as xG, shots, key passes, tackles, interceptions and clearances for players covered by that open dataset.
-
-### Optional user-provided sources
-
-The model can also use CSV exports from sources such as FBref/soccerdata, Transfermarkt-style market values, paid data providers, or hand-curated projected lineups.
-
-Put those files in `data/external/` using these names:
+## Repository layout
 
 ```text
-data/external/player_performance.csv
-data/external/player_market_values.csv
-data/external/projected_lineups.csv
-data/external/club_ratings.csv
+worldcup_sim/
+  data/
+    tournaments/
+      worldcup_2026_groups.csv
+      worldcup_2026_third_place_allocation.csv
+    team_squad_features.csv
+    player_pool_real.csv
+    player_pool_enriched.csv
+    injuries_suspensions.csv
+    results.csv
+
+  models/
+    selected/
+
+  outputs/
+    backtests_transition/
+    worldcup2026_predictions.csv
+    worldcup2026_predictions.csv.metadata.json
+    worldcup2026_transition_match_log_example.csv
+    normalized_players.csv
+
+  reports/
+
+  src/
+    model_selection.py
+    build_squad_features.py
+    transition_worldcup2026_prod.py
+    backtest_transition_tournaments.py
+    transition_worldcup32.py
+    tournament_config.py
+
+  tests/
 ```
 
-Templates are provided in `data/external/*_template.csv`.
+## Main outputs
 
----
+### `outputs/worldcup2026_predictions.csv`
 
-## Fastest full pipeline
-
-This command fetches squads, optionally fetches ClubElo ratings, enriches players, builds squad features, trains the model, simulates the tournament, and creates calibration outputs:
-
-```bash
-python src/run_real_squad_pipeline.py \
-  --sims 100000 \
-  --strict-squads \
-  --fetch-clubelo \
-  --plot-calibration
-```
-
-Outputs:
+Team-level tournament probabilities. Key columns:
 
 ```text
-data/player_pool_raw.csv
-data/player_pool_real.csv
-data/player_pool_enriched.csv
-data/team_squad_features.csv
-models/selected/
-outputs/worldcup2026_predictions.csv
-outputs/normalized_players.csv
-outputs/calibration/
-reports/squad_validation.csv
-reports/player_data_enrichment_report.csv
+team
+group
+seed_rating
+p_reach_r32
+p_reach_r16
+p_reach_qf
+p_reach_sf
+p_reach_final
+p_champion
 ```
 
-If ClubElo names do not match roster club names, edit:
+Each probability column also has Monte Carlo uncertainty columns:
 
 ```text
-data/external/club_aliases.csv
+*_se
+*_ci_low
+*_ci_high
 ```
 
-and rerun the pipeline.
+### `outputs/worldcup2026_predictions.csv.metadata.json`
 
----
+Run metadata, including:
 
-## Recommended enriched-data workflow
+- simulator name;
+- simulation count;
+- random seed;
+- selected model information;
+- model validation metrics;
+- selected ensemble members;
+- squad feature columns;
+- third-place allocation source;
+- tournament-rule assumptions;
+- stage probability totals.
 
-### 1. Fetch real squads
+### `outputs/worldcup2026_transition_match_log_example.csv`
 
-```bash
-python src/fetch_real_worldcup_squads.py \
-  --url https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads \
-  --out data/player_pool_real.csv \
-  --raw-out data/player_pool_raw.csv \
-  --injuries-out data/injuries_suspensions.csv \
-  --validation-out reports/squad_validation.csv \
-  --aliases data/name_aliases.csv \
-  --trim-overfull-squads \
-  --strict
-```
-
-### 2. Fetch ClubElo club ratings
-
-```bash
-python src/fetch_clubelo_ratings.py \
-  --players data/player_pool_real.csv \
-  --out data/external/club_ratings.csv \
-  --club-aliases data/external/club_aliases.csv \
-  --date 2026-06-01
-```
-
-### 3. Optionally import StatsBomb Open Data
-
-Using a local clone/download:
-
-```bash
-python src/import_statsbomb_open_data.py \
-  --data-dir path/to/statsbomb-open-data/data \
-  --competition "FIFA World Cup" \
-  --out data/external/player_performance_statsbomb.csv
-```
-
-Or let the script download the repository zip:
-
-```bash
-python src/import_statsbomb_open_data.py \
-  --download \
-  --competition "FIFA World Cup" \
-  --out data/external/player_performance_statsbomb.csv
-```
-
-You can then pass the StatsBomb aggregate as a performance source during enrichment.
-
-### 4. Add richer private/public exports if available
-
-Copy templates to active filenames:
-
-```bash
-cp data/external/player_performance_template.csv data/external/player_performance.csv
-cp data/external/player_market_values_template.csv data/external/player_market_values.csv
-cp data/external/projected_lineups_template.csv data/external/projected_lineups.csv
-```
-
-Replace the example rows with real values from your chosen sources.
-
-Useful columns for `player_performance.csv`:
+One auditable simulated tournament trace. Knockout rows include:
 
 ```text
-team, player, club_minutes, top5_league_minutes, champions_league_minutes,
-xg, xa, goals, assists, shots, key_passes, tackles, interceptions,
-clearances, aerials_won, save_pct, goals_prevented, set_piece_xg, player_rating
+advancement_threshold
+random_uniform
 ```
 
-Useful columns for `player_market_values.csv`:
+This makes each simulated knockout outcome reproducible and inspectable.
+
+### `outputs/backtests_transition/`
+
+Historical backtest artifacts, including:
 
 ```text
-team, player, market_value_eur
+backtest_summary.csv
+all_predictions.csv
+ranking_summary.csv
+stage_calibration.csv
+fixture_order_coverage.csv
+plots/
 ```
 
-Useful columns for `projected_lineups.csv`:
+## Reproducible workflow
 
-```text
-team, player, projected_starter, starter_confidence, position
-```
+Run commands from the repository root.
 
-### 5. Enrich the player pool
-
-With ClubElo only:
-
-```bash
-python src/enrich_player_pool.py \
-  --base data/player_pool_real.csv \
-  --out data/player_pool_enriched.csv \
-  --aliases data/name_aliases.csv \
-  --club-ratings data/external/club_ratings.csv \
-  --report reports/player_data_enrichment_report.csv
-```
-
-With all sources:
-
-```bash
-python src/enrich_player_pool.py \
-  --base data/player_pool_real.csv \
-  --out data/player_pool_enriched.csv \
-  --aliases data/name_aliases.csv \
-  --performance data/external/player_performance.csv \
-  --market-values data/external/player_market_values.csv \
-  --club-ratings data/external/club_ratings.csv \
-  --lineups data/external/projected_lineups.csv \
-  --report reports/player_data_enrichment_report.csv
-```
-
-If you use StatsBomb as the performance source:
-
-```bash
-python src/enrich_player_pool.py \
-  --base data/player_pool_real.csv \
-  --out data/player_pool_enriched.csv \
-  --aliases data/name_aliases.csv \
-  --performance data/external/player_performance_statsbomb.csv \
-  --club-ratings data/external/club_ratings.csv \
-  --report reports/player_data_enrichment_report.csv
-```
-
-### 6. Build team-level squad features
+### 1. Build squad features
 
 ```bash
 python src/build_squad_features.py \
   --players data/player_pool_enriched.csv \
   --injuries data/injuries_suspensions.csv \
-  --teams data/teams_2026_seed.csv \
+  --teams data/tournaments/worldcup_2026_groups.csv \
   --aliases data/name_aliases.csv \
   --out data/team_squad_features.csv \
   --write-normalized-players outputs/normalized_players.csv \
   --strict-coverage
 ```
 
-### 7. Train and select the model
+### 2. Train/select the match model
 
 ```bash
 python src/model_selection.py \
@@ -290,170 +177,141 @@ python src/model_selection.py \
   --selection-mode diverse \
   --selection-score combined \
   --ensemble-method weighted \
-  --squad-features data/team_squad_features.csv \
-  --download-if-missing
+  --squad-features data/team_squad_features.csv
 ```
 
-### 8. Simulate the World Cup
+### 3. Run the strict 2026 production simulation
 
 ```bash
 python src/transition_worldcup2026_prod.py \
   --sims 100000 \
   --seed 7 \
   --model-dir models/selected \
-  --out outputs/worldcup2026_predictions.csv
+  --third-place-allocation data/tournaments/worldcup_2026_third_place_allocation.csv \
+  --strict-third-place-allocation \
+  --out outputs/worldcup2026_predictions.csv \
+  --example-match-log outputs/worldcup2026_transition_match_log_example.csv
 ```
 
-### 9. Generate calibration plots
+### 4. Run historical backtests
 
 ```bash
-python src/plot_calibration.py \
-  --oof models/selected/oof_wdl_predictions.csv \
-  --out-dir outputs/calibration
-```
-
-### 10. Backtest historical World Cups
-
-```bash
-python src/backtest_tournaments.py \
+python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
-  --years 2014 2018 2022 \
-  --since 2002-01-01 \
+  --years 2002 2006 2010 2014 2018 2022 \
+  --since 1998-01-01 \
   --sims 50000 \
-  --models-root models/backtests \
-  --out-dir outputs/backtests \
+  --models-root models/transition_backtests \
+  --out-dir outputs/backtests_transition \
   --selection-mode diverse \
   --selection-score combined \
-  --ensemble-method weighted
+  --ensemble-method weighted \
+  --plot-calibration
 ```
 
----
+## Validation checks
 
-## Inspect outputs
-
-Top 25 title probabilities:
+After a production run, check that stage probabilities sum correctly:
 
 ```bash
 python - <<'PY'
 import pandas as pd
 
-df = pd.read_csv("outputs/worldcup2026_predictions.csv")
-cols = ["team", "p_reach_r32", "p_reach_r16", "p_reach_qf", "p_reach_sf", "p_reach_final", "p_champion"]
-print(df[cols].sort_values("p_champion", ascending=False).head(25).to_string(index=False))
+pred = pd.read_csv("outputs/worldcup2026_predictions.csv")
+cols = [
+    "p_reach_r32",
+    "p_reach_r16",
+    "p_reach_qf",
+    "p_reach_sf",
+    "p_reach_final",
+    "p_champion",
+]
+print(pred[cols].sum())
+
+expected = {
+    "p_reach_r32": 32,
+    "p_reach_r16": 16,
+    "p_reach_qf": 8,
+    "p_reach_sf": 4,
+    "p_reach_final": 2,
+    "p_champion": 1,
+}
+for col, value in expected.items():
+    assert abs(float(pred[col].sum()) - value) < 1e-9
+
+print("Stage probability accounting passed.")
 PY
 ```
 
-Single-match inspection:
-
-```bash
-python src/inspect_match_prediction.py Spain Brazil --model-dir models/selected --stage knockout
-```
-
-Backtest summary:
+Check knockout audit logging:
 
 ```bash
 python - <<'PY'
 import pandas as pd
-print(pd.read_csv("outputs/backtests/backtest_summary.csv").to_string(index=False))
+
+log = pd.read_csv("outputs/worldcup2026_transition_match_log_example.csv")
+ko = log[log["stage"] == "knockout"]
+
+assert len(log) == 103
+assert len(ko) == 31
+assert "advancement_threshold" in ko.columns
+assert "random_uniform" in ko.columns
+assert "transition_draw" not in ko.columns
+assert ko["random_uniform"].between(0, 1).all()
+assert ko["advancement_threshold"].between(0, 1).all()
+
+print("Knockout audit logging passed.")
 PY
 ```
 
-Calibration summary:
+Check strict allocation and squad features:
 
 ```bash
 python - <<'PY'
-import pandas as pd
-print(pd.read_csv("outputs/calibration/calibration_summary.csv").to_string(index=False))
+import json
+
+with open("outputs/worldcup2026_predictions.csv.metadata.json") as f:
+    meta = json.load(f)
+
+registry = meta["model_metrics"]["model_registry"]
+
+assert meta["third_place_allocation"].startswith("official_csv:")
+assert meta["strict_third_place_allocation"] is True
+assert registry.get("squad_features_csv") == "data/team_squad_features.csv"
+assert len(registry.get("squad_feature_columns", [])) > 0
+
+print("Strict official allocation and squad-aware model confirmed.")
 PY
 ```
 
----
+## Current production status
 
-## Scenario analysis
+The current production run is:
 
-Brazil wins its group:
+- strict official-third-place-allocation mode;
+- squad-feature aware;
+- based on 100,000 Monte Carlo simulations;
+- auditable through metadata and example match log;
+- backed by historical tournament backtests.
 
-```bash
-python src/scenario_analysis.py \
-  --model-dir models/selected \
-  --team Brazil \
-  --condition-group-winner \
-  --sims 30000 \
-  --out outputs/scenarios/brazil_group_winner.csv
-```
+## Known limitations
 
-France finishes second in its group:
+- Confidence intervals reflect Monte Carlo simulation uncertainty only, not full model-parameter uncertainty.
+- Group ranking uses simulated points, goal difference, and goals scored, then fallback logic. Full card-based fair-play simulation is not included unless explicitly modeled in the data.
+- Squad/player features depend on the quality, freshness, and completeness of the squad data supplied before training.
+- Predictions are model-based estimates, not facts.
 
-```bash
-python src/scenario_analysis.py \
-  --model-dir models/selected \
-  --team France \
-  --condition-group-runner-up \
-  --sims 30000 \
-  --out outputs/scenarios/france_group_runner_up.csv
-```
-
----
-
-## Makefile shortcuts
+## Packaging final outputs
 
 ```bash
-make install
-make fetch-squads
-make fetch-clubelo
-make enrich
-make build-features
-make train
-make simulate SIMS=100000
-make calibrate
-make backtest
+zip -r final_outputs_squad_aware.zip \
+  outputs/backtests_transition \
+  outputs/worldcup2026_predictions.csv \
+  outputs/worldcup2026_predictions.csv.metadata.json \
+  outputs/worldcup2026_transition_match_log_example.csv \
+  outputs/normalized_players.csv \
+  data/team_squad_features.csv \
+  data/tournaments/worldcup_2026_third_place_allocation.csv \
+  -x "*.DS_Store" "__MACOSX/*"
 ```
-
-Full one-command run:
-
-```bash
-make all SIMS=100000
-```
-
----
-
-## Notes on data quality
-
-The project can run from public roster data alone, but the best probabilities require replacing missing/proxy player fields with real data.
-
-Most valuable upgrades:
-
-1. actual club minutes and competitions played,
-2. market values,
-3. projected starting lineups,
-4. injuries/suspensions and minutes restrictions,
-5. attacking metrics such as xG, xA, shots and key passes,
-6. defensive metrics such as tackles, interceptions, clearances and aerials won,
-7. goalkeeper metrics such as save percentage and post-shot xG minus goals allowed.
-
-The enrichment report tells you how many players were matched from each source. Low match coverage means the model is still relying heavily on roster facts and proxy values.
-
----
-
-## Recommended reporting standard
-
-When presenting final probabilities, include:
-
-- model-selection report,
-- calibration summary,
-- backtest summary,
-- squad enrichment coverage,
-- number of simulations,
-- whether player performance and market-value data were real, proxy, or missing.
-
-This makes the predictions auditable instead of just producing a table of winners.
-
-
----
-
-## Production tournament-rule note
-
-For defensible 2026 runs, use `src/transition_worldcup2026_prod.py`. Provide the official FIFA third-place allocation lookup table with `--third-place-allocation` and add `--strict-third-place-allocation` to fail rather than silently falling back.
-
-The simulator metadata records model-selection metrics, stage-probability total checks, and rule assumptions. The confidence intervals are Monte Carlo sampling intervals only.
