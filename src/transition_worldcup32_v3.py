@@ -143,7 +143,8 @@ def play_group(group: str, teams: Sequence[str], model: RatingPoissonModel, rng:
 def play_knockout(match_key: str, round_name: str, team_a: str, team_b: str, model: RatingPoissonModel, rng: np.random.Generator, state: TournamentState32) -> str:
     transition = predict_transition(model, team_a, team_b, MatchContext(stage="knockout", round_name=round_name))
     p_a = float(np.clip(transition.p_team_a_advances, 0.0, 1.0))
-    winner = team_a if rng.random() < p_a else team_b
+    random_uniform = float(rng.random())
+    winner = team_a if random_uniform < p_a else team_b
     state.match_log.append({
         "stage": "knockout",
         "round": round_name,
@@ -151,7 +152,9 @@ def play_knockout(match_key: str, round_name: str, team_a: str, team_b: str, mod
         "team_a": team_a,
         "team_b": team_b,
         "winner": winner,
-        "transition_draw": p_a,
+        "advancement_threshold": p_a,
+        "random_uniform": random_uniform,
+        "transition_draw": random_uniform,
         **transition.log_fields(),
     })
     return winner

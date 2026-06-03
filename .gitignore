@@ -183,3 +183,4 @@ cython_debug/
 *.zip
 models/
 /outputs
+*.bak_defensible

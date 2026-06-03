@@ -1,12 +1,6 @@
 from __future__ import annotations
 
-"""Tournament configuration loaders.
-
-The tournament field should be data, not source code. This module loads the
-2026 groups and seed priors from CSV while keeping a small, validated API for
-legacy modules that import ``GROUPS_2026`` and ``FIFA_RANK_PRIOR`` from
-``simulate_worldcup2026.py``.
-"""
+"""Tournament configuration loaders."""
 
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
@@ -24,19 +18,13 @@ def _rank_value(value: object) -> Optional[float]:
 
 
 def load_2026_groups_and_ranks(path: Path | str | None = None) -> Tuple[Dict[str, List[str]], Dict[str, Optional[float]]]:
-    """Load the 2026 group field and placeholder rank priors from CSV.
-
-    Expected columns are ``group``, ``slot``, ``team`` and optionally
-    ``placeholder_fifa_rank_prior``. The loader validates the 12x4 field and
-    preserves slot order within each group.
-    """
+    """Load and validate the 2026 field from CSV."""
     csv_path = Path(path) if path is not None else DEFAULT_2026_GROUPS_CSV
     if not csv_path.exists():
         raise FileNotFoundError(
             f"Missing 2026 tournament config: {csv_path}. "
             "Create data/tournaments/worldcup_2026_groups.csv or pass a valid path."
         )
-
     df = pd.read_csv(csv_path)
     required = {"group", "slot", "team"}
     missing = sorted(required - set(df.columns))

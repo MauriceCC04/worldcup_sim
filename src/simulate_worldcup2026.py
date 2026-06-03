@@ -86,6 +86,20 @@ FIFA_RANK_PRIOR: Dict[str, Optional[float]] = {
     "New Zealand": 86,
 }
 
+
+# Prefer the versioned CSV tournament definition over source-code constants.
+# The hard-coded constants above remain as readable fallback documentation, but
+# production runs should be driven by data/tournaments/worldcup_2026_groups.csv.
+try:
+    from tournament_config import load_2026_groups_and_ranks
+
+    GROUPS_2026, FIFA_RANK_PRIOR = load_2026_groups_and_ranks()
+except Exception as exc:
+    raise RuntimeError(
+        "Failed to load 2026 tournament configuration from "
+        "data/tournaments/worldcup_2026_groups.csv"
+    ) from exc
+
 # The eight Round-of-32 matches that use a third-place team.
 # This encodes FIFA's public match schedule eligibility sets.
 THIRD_PLACE_SLOTS: Dict[int, Tuple[str, Sequence[str]]] = {

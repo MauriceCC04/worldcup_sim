@@ -145,6 +145,12 @@ def _normalize_group_key(groups: Sequence[str]) -> str:
 
 def load_third_place_allocation(path: Optional[Path], strict: bool = False) -> tuple[Dict[str, Dict[int, str]], str]:
     if path is None:
+        message = (
+            "No official third-place allocation CSV was provided. "
+            "Production 2026 runs should pass --third-place-allocation with the FIFA 495-row lookup table."
+        )
+        if strict:
+            raise FileNotFoundError(message)
         return {}, "fallback_not_requested"
     path = Path(path)
     if not path.exists():
@@ -235,7 +241,8 @@ def assign_third_place_slots(qualified_groups: Sequence[str], allocation_table: 
 def play_knockout_transition(match_no: int, round_name: str, team_a: str, team_b: str, model: RatingPoissonModel, rng: np.random.Generator, state: TournamentState) -> str:
     transition = predict_transition(model, team_a, team_b, MatchContext(stage="knockout", round_name=round_name, match_no=match_no))
     p_a = float(np.clip(transition.p_team_a_advances, 0.0, 1.0))
-    winner = team_a if rng.random() < p_a else team_b
+    random_uniform = float(rng.random())
+    winner = team_a if random_uniform < p_a else team_b
     state.match_log.append(
         {
             "stage": "knockout",
@@ -244,7 +251,11 @@ def play_knockout_transition(match_no: int, round_name: str, team_a: str, team_b
             "team_a": team_a,
             "team_b": team_b,
             "winner": winner,
-            "transition_draw": p_a,
+            "advancement_threshold": p_a,
+            "random_uniform": random_uniform,
+            # Backwards-compatible column name. It now contains the actual draw,
+            # not the advancement threshold. Use advancement_threshold for p(A advances).
+            "transition_draw": random_uniform,
             **transition.log_fields(),
         }
     )
@@ -332,6 +343,38 @@ def add_uncertainty_columns(row: Dict[str, object], n_sims: int) -> None:
         row[col + "_ci_high"] = float(np.clip(p + 1.96 * se, 0.0, 1.0))
 
 
+
+def load_model_run_metrics(model_dir: Optional[Path]) -> Dict[str, object]:
+    """Load match-model evaluation metadata into tournament run metadata."""
+    if model_dir is None:
+        return {}
+    model_dir = Path(model_dir)
+    out: Dict[str, object] = {}
+    for filename in ["metrics.json", "model_registry.json"]:
+        p = model_dir / filename
+        if p.exists():
+            try:
+                out[p.stem] = json.loads(p.read_text(encoding="utf-8"))
+            except Exception as exc:
+                out[p.stem] = {"error": f"Could not read {p}: {type(exc).__name__}: {exc}"}
+    return out
+
+
+def validate_stage_probability_totals(summary: pd.DataFrame, tolerance: float = 1e-9) -> Dict[str, float]:
+    expected = {
+        "p_reach_r32": 32.0,
+        "p_reach_r16": 16.0,
+        "p_reach_qf": 8.0,
+        "p_reach_sf": 4.0,
+        "p_reach_final": 2.0,
+        "p_champion": 1.0,
+    }
+    observed = {col: float(summary[col].sum()) for col in expected}
+    bad = {col: (observed[col], target) for col, target in expected.items() if abs(observed[col] - target) > tolerance}
+    if bad:
+        raise AssertionError(f"Stage probability totals failed validation: {bad}")
+    return observed
+
 def run_transition_simulations(n_sims: int, seed: int, ratings: Optional[Mapping[str, float]] = None, model_dir: Optional[Path] = None, third_place_allocation_csv: Optional[Path] = None, strict_third_place_allocation: bool = False) -> tuple[pd.DataFrame, Dict[str, object]]:
     rng = np.random.default_rng(seed)
     model = load_match_model(model_dir, ratings or build_default_ratings())
@@ -366,18 +409,29 @@ def run_transition_simulations(n_sims: int, seed: int, ratings: Optional[Mapping
         }
         add_uncertainty_columns(row, n_sims)
         rows.append(row)
+    summary = pd.DataFrame(rows).sort_values("p_champion", ascending=False).reset_index(drop=True)
+    stage_probability_totals = validate_stage_probability_totals(summary)
     metadata = {
         "simulator": "transition_worldcup2026_prod",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "sims": n_sims,
         "seed": seed,
         "model_dir": str(model_dir) if model_dir else None,
+        "model_metrics": load_model_run_metrics(model_dir),
         "third_place_allocation": allocation_status,
+        "strict_third_place_allocation": bool(strict_third_place_allocation),
+        "rules_assumptions": {
+            "group_ranking": "points, goal difference, goals scored, fair-play placeholder, random fallback",
+            "third_place_allocation": "official CSV if supplied; otherwise deterministic valid fallback",
+            "knockout_advancement": "90-minute Poisson win probability plus rating-adjusted draw tiebreak",
+            "confidence_intervals": "Monte Carlo sampling uncertainty only; not model-parameter uncertainty",
+        },
         "stage_probability_columns_include_ci": True,
+        "stage_probability_totals": stage_probability_totals,
         "teams": len(teams),
         "probability_columns": PROBABILITY_COLUMNS,
     }
-    return pd.DataFrame(rows).sort_values("p_champion", ascending=False).reset_index(drop=True), metadata
+    return summary, metadata
 
 
 def metadata_path_for(out_path: Path) -> Path:
@@ -404,10 +458,12 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=Path("outputs/worldcup2026_transition_predictions.csv"))
     parser.add_argument("--third-place-allocation", type=Path, default=None, help="Optional official third-place allocation CSV. Omit to use fallback assignment.")
     parser.add_argument("--strict-third-place-allocation", action="store_true", help="Fail if --third-place-allocation is missing or empty instead of warning and falling back.")
+    parser.add_argument("--require-third-place-allocation", action="store_true", help="Alias for --strict-third-place-allocation for production runs.")
     parser.add_argument("--metadata-out", type=Path, default=None, help="Optional metadata JSON path. Defaults to <out>.metadata.json.")
     parser.add_argument("--example-match-log", type=Path, default=None)
     args = parser.parse_args()
-    summary, metadata = run_transition_simulations(args.sims, args.seed, model_dir=args.model_dir, third_place_allocation_csv=args.third_place_allocation, strict_third_place_allocation=args.strict_third_place_allocation)
+    strict_third_place = bool(args.strict_third_place_allocation or args.require_third_place_allocation)
+    summary, metadata = run_transition_simulations(args.sims, args.seed, model_dir=args.model_dir, third_place_allocation_csv=args.third_place_allocation, strict_third_place_allocation=strict_third_place)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     summary.to_csv(args.out, index=False)
     metadata_path = args.metadata_out or metadata_path_for(args.out)
@@ -417,7 +473,7 @@ def main() -> None:
     print(f"\nSaved transition predictions to {args.out}")
     print(f"Saved run metadata to {metadata_path}")
     if args.example_match_log:
-        write_match_log_example(args.model_dir, args.seed, args.example_match_log, args.third_place_allocation, args.strict_third_place_allocation)
+        write_match_log_example(args.model_dir, args.seed, args.example_match_log, args.third_place_allocation, strict_third_place)
         print(f"Saved example transition match log to {args.example_match_log}")
 
 

@@ -297,7 +297,7 @@ python src/model_selection.py \
 ### 8. Simulate the World Cup
 
 ```bash
-python src/simulate_worldcup2026.py \
+python src/transition_worldcup2026_prod.py \
   --sims 100000 \
   --seed 7 \
   --model-dir models/selected \
@@ -448,3 +448,12 @@ When presenting final probabilities, include:
 - whether player performance and market-value data were real, proxy, or missing.
 
 This makes the predictions auditable instead of just producing a table of winners.
+
+
+---
+
+## Production tournament-rule note
+
+For defensible 2026 runs, use `src/transition_worldcup2026_prod.py`. Provide the official FIFA third-place allocation lookup table with `--third-place-allocation` and add `--strict-third-place-allocation` to fail rather than silently falling back.
+
+The simulator metadata records model-selection metrics, stage-probability total checks, and rule assumptions. The confidence intervals are Monte Carlo sampling intervals only.

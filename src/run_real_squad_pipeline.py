@@ -26,7 +26,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--matches", type=Path, default=Path("data/results.csv"))
     parser.add_argument("--aliases", type=Path, default=Path("data/name_aliases.csv"))
-    parser.add_argument("--teams", type=Path, default=Path("data/teams_2026_seed.csv"))
+    parser.add_argument("--teams", type=Path, default=Path("data/tournaments/worldcup_2026_groups.csv"))
     parser.add_argument("--model-dir", type=Path, default=Path("models/selected"))
     parser.add_argument("--predictions", type=Path, default=Path("outputs/worldcup2026_predictions.csv"))
     parser.add_argument("--since", default="2010-01-01")
@@ -44,6 +44,9 @@ def main() -> None:
     parser.add_argument("--clubelo-date", default="2026-06-01")
     parser.add_argument("--club-aliases", type=Path, default=Path("data/external/club_aliases.csv"))
     parser.add_argument("--plot-calibration", action="store_true", help="Generate calibration plots after training if matplotlib is installed.")
+    parser.add_argument("--third-place-allocation", type=Path, default=None, help="Optional official 2026 third-place allocation CSV.")
+    parser.add_argument("--strict-third-place-allocation", action="store_true", help="Fail if the third-place allocation CSV is missing or invalid.")
+    parser.add_argument("--require-third-place-allocation", action="store_true", help="Production alias for --strict-third-place-allocation.")
     args = parser.parse_args()
 
     py = sys.executable
@@ -121,13 +124,19 @@ def main() -> None:
         "--squad-features", str(squad_features),
     ])
 
-    run([
-        py, "src/simulate_worldcup2026.py",
+    simulate_cmd = [
+        py, "src/transition_worldcup2026_prod.py",
         "--sims", str(args.sims),
         "--seed", str(args.seed),
         "--model-dir", str(args.model_dir),
         "--out", str(args.predictions),
-    ])
+        "--example-match-log", "outputs/worldcup2026_transition_match_log_example.csv",
+    ]
+    if args.third_place_allocation is not None:
+        simulate_cmd.extend(["--third-place-allocation", str(args.third_place_allocation)])
+    if args.strict_third_place_allocation or args.require_third_place_allocation:
+        simulate_cmd.append("--strict-third-place-allocation")
+    run(simulate_cmd)
 
     if args.plot_calibration:
         run([
