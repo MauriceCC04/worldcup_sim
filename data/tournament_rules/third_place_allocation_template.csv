@@ -1,0 +1,7 @@
+qualified_third_groups,match_74,match_77,match_79,match_80,match_81,match_82,match_85,match_87
+ABCDEFGH,A,C,E,H,B,G,F,D
+
+# Replace the example row with the official FIFA 495-row third-place allocation table.
+# qualified_third_groups may be written as ABCDEFGH or with punctuation such as A-B-C-D-E-F-G-H.
+# Each match_* value is the qualified third-place group assigned to that Round-of-32 slot.
+# The transition simulator validates that every assigned group qualified and is eligible for the match slot.
