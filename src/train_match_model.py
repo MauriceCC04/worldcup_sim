@@ -38,6 +38,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 from match_models import DEFAULT_TEAM_STATE, FEATURES
+from squad_features import add_squad_features_to_training, load_squad_features, merge_squad_feature_frames
+from player_features import PlayerFeatureConfig, build_team_squad_features_from_players
 
 HOST_NATIONS = {"Mexico", "Canada", "United States"}
 
@@ -190,7 +192,7 @@ def build_training_frame(
     states: Dict[str, TeamState] = defaultdict(TeamState)
     rows: List[Dict[str, object]] = []
 
-    for _, m in matches.iterrows():
+    for match_id, (_, m) in enumerate(matches.iterrows()):
         date = m["date"]
         home = str(m["home_team"])
         away = str(m["away_team"])
@@ -208,6 +210,8 @@ def build_training_frame(
         away_features = _feature_dict(as_, hs, rest_away, rest_home, neutral, False, tournament)
 
         rows.append({
+            "match_id": match_id,
+            "side": "home",
             "date": date,
             "team": home,
             "opponent": away,
@@ -216,6 +220,8 @@ def build_training_frame(
             **home_features,
         })
         rows.append({
+            "match_id": match_id,
+            "side": "away",
             "date": date,
             "team": away,
             "opponent": home,
@@ -268,12 +274,30 @@ def train_poisson_model(
     cutoff: str,
     validation_start: str | None = None,
     aliases_csv: Path | None = None,
+    squad_features_csv: Path | None = None,
+    player_features_csv: Path | None = None,
+    injuries_csv: Path | None = None,
+    player_value_scale: str = "auto",
 ) -> None:
     raw = pd.read_csv(matches_csv)
     raw = apply_name_aliases(raw, aliases_csv)
     training, team_state = build_training_frame(raw, since=since, cutoff=cutoff)
     if training.empty:
         raise ValueError("No matches remained after date filtering. Adjust --since/--cutoff.")
+    manual_squad_df, _manual_cols = load_squad_features(squad_features_csv)
+    player_squad_df = None
+    if player_features_csv is not None:
+        player_squad_df = build_team_squad_features_from_players(
+            player_features_csv,
+            aliases_csv=aliases_csv,
+            injuries_csv=injuries_csv,
+            config=PlayerFeatureConfig(value_scale=player_value_scale),
+        )
+    squad_df, squad_cols = merge_squad_feature_frames([manual_squad_df, player_squad_df])
+    squad_feature_names: list[str] = []
+    if squad_df is not None and squad_cols:
+        training, squad_feature_names = add_squad_features_to_training(training, squad_df, squad_cols)
+    features = list(FEATURES) + list(squad_feature_names)
 
     if validation_start is None:
         cutoff_ts = pd.Timestamp(cutoff)
@@ -283,14 +307,14 @@ def train_poisson_model(
 
     train_mask = training["date"] < validation_start_ts
     if train_mask.sum() < 100 or (~train_mask).sum() < 20:
-        # Small demo files may not have enough data for a temporal split.
+        # Small datasets may not have enough data for a temporal split.
         rng = np.random.default_rng(7)
         train_mask = pd.Series(rng.random(len(training)) < 0.8, index=training.index)
 
-    x_train = training.loc[train_mask, FEATURES]
+    x_train = training.loc[train_mask, features]
     y_train = training.loc[train_mask, "goals_for"].astype(float)
     w_train = training.loc[train_mask, "weight"].astype(float)
-    x_valid = training.loc[~train_mask, FEATURES]
+    x_valid = training.loc[~train_mask, features]
     y_valid = training.loc[~train_mask, "goals_for"].astype(float)
 
     preprocessor = ColumnTransformer(
@@ -301,7 +325,7 @@ def train_poisson_model(
                     ("impute", SimpleImputer(strategy="median")),
                     ("scale", StandardScaler()),
                 ]),
-                FEATURES,
+                features,
             )
         ],
         remainder="drop",
@@ -322,13 +346,19 @@ def train_poisson_model(
         "validation_start": validation_start_ts.date().isoformat(),
         "validation_mae_goals": float(mean_absolute_error(y_valid, preds)),
         "validation_poisson_deviance": float(mean_poisson_deviance(y_valid, preds)),
-        "features": FEATURES,
+        "features": features,
+        "squad_features": list(squad_cols),
+        "player_features_csv": str(player_features_csv) if player_features_csv else None,
+        "injuries_csv": str(injuries_csv) if injuries_csv else None,
     }
 
     out_dir.mkdir(parents=True, exist_ok=True)
     joblib.dump(pipeline, out_dir / "goals_for_poisson.joblib")
     team_state.to_csv(out_dir / "team_state.csv", index=False)
-    (out_dir / "features.json").write_text(json.dumps(FEATURES, indent=2))
+    if squad_df is not None and squad_cols:
+        squad_df.to_csv(out_dir / "squad_features.csv", index=False)
+        (out_dir / "squad_feature_columns.json").write_text(json.dumps(list(squad_cols), indent=2))
+    (out_dir / "features.json").write_text(json.dumps(features, indent=2))
     (out_dir / "metrics.json").write_text(json.dumps(metrics, indent=2))
 
     print("Saved trained model artifacts to", out_dir)
@@ -343,8 +373,12 @@ def main() -> None:
     parser.add_argument("--cutoff", default="2026-06-01", help="Use matches before this date.")
     parser.add_argument("--validation-start", default=None, help="First date for validation split. Defaults to cutoff minus two years.")
     parser.add_argument("--aliases", type=Path, default=Path("data/name_aliases.csv"), help="Optional source,target team-name alias CSV.")
+    parser.add_argument("--squad-features", type=Path, default=None, help="Optional team-level squad/player feature CSV with a team column and numeric features.")
+    parser.add_argument("--player-features", type=Path, default=None, help="Optional player-level CSV. If supplied, team squad features are built automatically and merged with --squad-features.")
+    parser.add_argument("--injuries", type=Path, default=None, help="Optional injury/suspension CSV applied to --player-features before aggregation.")
+    parser.add_argument("--player-value-scale", choices=["auto", "eur", "million_eur"], default="auto")
     args = parser.parse_args()
-    train_poisson_model(args.matches, args.out_dir, args.since, args.cutoff, args.validation_start, args.aliases)
+    train_poisson_model(args.matches, args.out_dir, args.since, args.cutoff, args.validation_start, args.aliases, args.squad_features, args.player_features, args.injuries, args.player_value_scale)
 
 
 if __name__ == "__main__":

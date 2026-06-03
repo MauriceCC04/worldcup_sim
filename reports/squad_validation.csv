@@ -1,0 +1,49 @@
+team,players_before,players_after,action,min_players_per_team,max_players_per_team,target_players_per_team,strict_status
+Algeria,26,26,kept,23,26,26,valid_range
+Argentina,26,26,kept,23,26,26,valid_range
+Australia,26,26,kept,23,26,26,valid_range
+Austria,25,25,kept,23,26,26,valid_range
+Belgium,26,26,kept,23,26,26,valid_range
+Bosnia and Herzegovina,26,26,kept,23,26,26,valid_range
+Brazil,26,26,kept,23,26,26,valid_range
+Canada,25,25,kept,23,26,26,valid_range
+Cape Verde,26,26,kept,23,26,26,valid_range
+Colombia,26,26,kept,23,26,26,valid_range
+Croatia,26,26,kept,23,26,26,valid_range
+Curacao,26,26,kept,23,26,26,valid_range
+Czechia,26,26,kept,23,26,26,valid_range
+DR Congo,26,26,kept,23,26,26,valid_range
+Ecuador,26,26,kept,23,26,26,valid_range
+Egypt,26,26,kept,23,26,26,valid_range
+England,26,26,kept,23,26,26,valid_range
+France,26,26,kept,23,26,26,valid_range
+Germany,26,26,kept,23,26,26,valid_range
+Ghana,26,26,kept,23,26,26,valid_range
+Haiti,26,26,kept,23,26,26,valid_range
+Iran,26,26,kept,23,26,26,valid_range
+Iraq,26,26,kept,23,26,26,valid_range
+Ivory Coast,26,26,kept,23,26,26,valid_range
+Japan,26,26,kept,23,26,26,valid_range
+Jordan,26,26,kept,23,26,26,valid_range
+Mexico,26,26,kept,23,26,26,valid_range
+Morocco,26,26,kept,23,26,26,valid_range
+Netherlands,26,26,kept,23,26,26,valid_range
+New Zealand,26,26,kept,23,26,26,valid_range
+Norway,26,26,kept,23,26,26,valid_range
+Panama,26,26,kept,23,26,26,valid_range
+Paraguay,26,26,kept,23,26,26,valid_range
+Portugal,26,26,kept,23,26,26,valid_range
+Qatar,26,26,kept,23,26,26,valid_range
+Saudi Arabia,26,26,kept,23,26,26,valid_range
+Scotland,26,26,kept,23,26,26,valid_range
+Senegal,26,26,kept,23,26,26,valid_range
+South Africa,26,26,kept,23,26,26,valid_range
+South Korea,26,26,kept,23,26,26,valid_range
+Spain,26,26,kept,23,26,26,valid_range
+Sweden,26,26,kept,23,26,26,valid_range
+Switzerland,26,26,kept,23,26,26,valid_range
+Tunisia,26,26,kept,23,26,26,valid_range
+Turkey,26,26,kept,23,26,26,valid_range
+United States,26,26,kept,23,26,26,valid_range
+Uruguay,26,26,kept,23,26,26,valid_range
+Uzbekistan,26,26,kept,23,26,26,valid_range

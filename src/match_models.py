@@ -10,6 +10,9 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from prediction_api import MatchPrediction, summarize_scoreline_probs
+from squad_features import load_squad_features, squad_feature_row, squad_lookup
+
 HOSTS = {"Mexico", "Canada", "United States"}
 
 FEATURES = [
@@ -90,6 +93,23 @@ class RatingPoissonModel:
         lambda_b = float(np.clip(math.exp(log_lambda_b), 0.15, 4.25))
         return lambda_a, lambda_b
 
+    def predict_match(self, team_a: str, team_b: str, stage: str = "group") -> MatchPrediction:
+        """Return a full probability object for one fixture.
+
+        This is the unified prediction API consumed by the simulator and by
+        diagnostics. Win/draw/loss probabilities are derived from the scoreline
+        distribution so group-stage goal-difference logic remains consistent.
+        """
+        lambda_a, lambda_b = self.expected_goals(team_a, team_b, stage=stage)
+        return summarize_scoreline_probs(
+            team_a=team_a,
+            team_b=team_b,
+            lambda_a=lambda_a,
+            lambda_b=lambda_b,
+            rating_diff=self.rating(team_a) - self.rating(team_b),
+            max_goals=self.max_goals,
+        )
+
     def _poisson_probs(self, lam: float) -> np.ndarray:
         probs = np.array([math.exp(-lam) * lam**k / math.factorial(k) for k in range(self.max_goals + 1)], dtype=float)
         probs[-1] += max(0.0, 1.0 - probs.sum())
@@ -129,8 +149,26 @@ class TrainedPoissonModel(RatingPoissonModel):
     ) -> None:
         super().__init__(fallback_ratings, max_goals=max_goals)
         self.model_dir = Path(model_dir)
-        self.pipeline = joblib.load(self.model_dir / "goals_for_poisson.joblib")
         self.features = FEATURES
+
+        # Prefer the ensemble bundle produced by model_selection.py. Fall back to
+        # older single-model artifacts for backwards compatibility.
+        bundle_file = self.model_dir / "score_ensemble.joblib"
+        best_file = self.model_dir / "best_score_model.joblib"
+        legacy_file = self.model_dir / "goals_for_poisson.joblib"
+        if bundle_file.exists():
+            bundle = joblib.load(bundle_file)
+            self.pipeline = bundle["model"] if isinstance(bundle, dict) and "model" in bundle else bundle
+            if isinstance(bundle, dict) and "features" in bundle:
+                self.features = list(bundle["features"])
+        elif best_file.exists():
+            bundle = joblib.load(best_file)
+            self.pipeline = bundle["model"] if isinstance(bundle, dict) and "model" in bundle else bundle
+            if isinstance(bundle, dict) and "features" in bundle:
+                self.features = list(bundle["features"])
+        else:
+            self.pipeline = joblib.load(legacy_file)
+
         feature_file = self.model_dir / "features.json"
         if feature_file.exists():
             self.features = json.loads(feature_file.read_text())
@@ -141,6 +179,16 @@ class TrainedPoissonModel(RatingPoissonModel):
             self.team_state = {str(row["team"]): row.to_dict() for _, row in state.iterrows()}
         else:
             self.team_state = {}
+
+        squad_file = self.model_dir / "squad_features.csv"
+        if squad_file.exists():
+            squad_df, squad_cols = load_squad_features(squad_file)
+            self.squad_cols = squad_cols
+            self.squad_lookup = squad_lookup(squad_df, squad_cols)
+        else:
+            self.squad_cols = []
+            self.squad_lookup = {}
+
         self.host_is_home = host_is_home
         self._eg_cache: Dict[Tuple[str, str, str], Tuple[float, float]] = {}
 
@@ -167,7 +215,7 @@ class TrainedPoissonModel(RatingPoissonModel):
             neutral = 0.0
             is_home = 1.0
 
-        return {
+        row = {
             "rating_diff": focal_state["rating"] - opp_state["rating"],
             "focal_gf_ema": focal_state["gf_ema"],
             "focal_ga_ema": focal_state["ga_ema"],
@@ -180,6 +228,40 @@ class TrainedPoissonModel(RatingPoissonModel):
             "world_cup": 1.0,
             "qualifier": 0.0,
         }
+        if self.squad_cols:
+            row.update(squad_feature_row(focal, opponent, self.squad_lookup, self.squad_cols))
+        return row
+
+    def precompute_matchups(self, teams: Sequence[str], stages: Sequence[str] = ("group", "knockout")) -> None:
+        """Batch-cache expected goals for a fixed tournament field.
+
+        Scikit-learn pipelines are much faster when predicting thousands of rows
+        at once than when called once per simulated fixture. The World Cup field
+        is fixed, so precomputing all ordered pair lambdas makes Monte Carlo
+        simulation dramatically faster without changing model outputs.
+        """
+        teams = list(dict.fromkeys(teams))
+        for stage in stages:
+            focal_keys: list[Tuple[str, str, str]] = []
+            rows: list[Dict[str, float]] = []
+            for focal in teams:
+                for opponent in teams:
+                    if focal == opponent:
+                        continue
+                    focal_keys.append((focal, opponent, stage))
+                    rows.append(self._feature_row(focal, opponent, stage=stage))
+            if not rows:
+                continue
+            X = pd.DataFrame(rows).reindex(columns=self.features, fill_value=0.0)
+            preds = np.clip(self.pipeline.predict(X), 0.05, 5.00)
+            focal_lambda = {key: float(pred) for key, pred in zip(focal_keys, preds)}
+            for team_a in teams:
+                for team_b in teams:
+                    if team_a == team_b:
+                        continue
+                    lambda_a = focal_lambda[(team_a, team_b, stage)]
+                    lambda_b = focal_lambda[(team_b, team_a, stage)]
+                    self._eg_cache[(team_a, team_b, stage)] = (lambda_a, lambda_b)
 
     def expected_goals(self, team_a: str, team_b: str, stage: str = "group") -> Tuple[float, float]:
         cache_key = (team_a, team_b, stage)
@@ -204,7 +286,14 @@ def load_match_model(model_dir: Optional[Path], ratings: Mapping[str, float]) ->
     if model_dir is None:
         return RatingPoissonModel(ratings)
     model_dir = Path(model_dir)
-    required = model_dir / "goals_for_poisson.joblib"
-    if not required.exists():
-        raise FileNotFoundError(f"Could not find trained model artifact: {required}")
+    candidates = [
+        model_dir / "score_ensemble.joblib",
+        model_dir / "best_score_model.joblib",
+        model_dir / "goals_for_poisson.joblib",
+    ]
+    if not any(path.exists() for path in candidates):
+        raise FileNotFoundError(
+            "Could not find a trained model artifact. Expected one of: "
+            + ", ".join(str(path) for path in candidates)
+        )
     return TrainedPoissonModel(model_dir=model_dir, fallback_ratings=ratings)

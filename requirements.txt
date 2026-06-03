@@ -2,3 +2,18 @@ numpy>=1.24
 pandas>=2.0
 scikit-learn>=1.3
 joblib>=1.3
+requests>=2.31
+certifi>=2024.2.2
+matplotlib>=3.7
+
+# Optional model candidates enabled with --include-external if installed:
+# xgboost
+# lightgbm
+# catboost
+# tabpfn
+
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# Optional data-source helper if you want to export FBref/Football-Data/ClubElo tables yourself:
+# soccerdata>=1.9.0

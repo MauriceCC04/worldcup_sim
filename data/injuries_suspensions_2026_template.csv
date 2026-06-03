@@ -1,0 +1,3 @@
+team,player,status,available,injured,suspended,injury_severity,minutes_restriction,notes
+Spain,Example Player,available,1,0,0,0,0,
+Spain,Example Defender,doubtful,1,1,0,0.45,0.45,minor example

@@ -1,0 +1,1247 @@
+team,shirt_number,position,player,caps,intl_goals,club,date_of_birth,age
+Algeria,1,GK,Melvin Mastil,1.0,0.0,Stade Nyonnais,,26.0
+Algeria,2,DEF,Aïssa Mandi,116.0,7.0,Lille,,34.0
+Algeria,3,DEF,Achref Abada,6.0,1.0,USM Alger,,26.0
+Algeria,4,DEF,Mohamed Amine Tougai,28.0,2.0,Espérance de Tunis,,26.0
+Algeria,5,DEF,Zineddine Belaïd,9.0,1.0,JS Kabylie,,27.0
+Algeria,6,MID,Ramiz Zerrouki,51.0,3.0,Twente,,28.0
+Algeria,7,FWD,Riyad Mahrez,113.0,38.0,Al-Ahli,,35.0
+Algeria,8,MID,Houssem Aouar,19.0,6.0,Al-Ittihad,,27.0
+Algeria,9,FWD,Amine Gouiri,21.0,8.0,Marseille,,26.0
+Algeria,10,MID,Farès Chaïbi,28.0,3.0,Eintracht Frankfurt,,23.0
+Algeria,11,FWD,Anis Hadj Moussa,13.0,0.0,Feyenoord,,24.0
+Algeria,12,FWD,Nadhir Benbouali,2.0,1.0,Győri ETO,,26.0
+Algeria,13,DEF,Jaouen Hadjam,16.0,3.0,Young Boys,,23.0
+Algeria,14,MID,Hicham Boudaoui,32.0,0.0,Nice,,26.0
+Algeria,15,DEF,Rayan Aït-Nouri,27.0,0.0,Manchester City,,25.0
+Algeria,16,GK,Oussama Benbot,2.0,0.0,USM Alger,,31.0
+Algeria,17,DEF,Rafik Belghali,11.0,1.0,Hellas Verona,,24.0
+Algeria,18,FWD,Mohamed Amoura,44.0,19.0,VfL Wolfsburg,,26.0
+Algeria,19,MID,Nabil Bentaleb,58.0,6.0,Lille,,31.0
+Algeria,20,FWD,Adil Boulbina,10.0,6.0,Al-Duhail,,23.0
+Algeria,21,DEF,Ramy Bensebaini,81.0,7.0,Borussia Dortmund,,31.0
+Algeria,22,MID,Ibrahim Maza,15.0,2.0,Bayer Leverkusen,,20.0
+Algeria,23,GK,Luca Zidane,6.0,0.0,Granada,,28.0
+Algeria,24,MID,Yacine Titraoui,5.0,0.0,Charleroi,,22.0
+Algeria,25,FWD,Farès Ghedjemis,1.0,1.0,Frosinone,,23.0
+Algeria,26,DEF,Samir Chergui,4.0,0.0,Paris FC,,27.0
+Argentina,1,GK,Juan Musso,3.0,0.0,Atlético Madrid,,32.0
+Argentina,2,DEF,Leonardo Balerdi,11.0,0.0,Marseille,,27.0
+Argentina,3,DEF,Nicolás Tagliafico,75.0,1.0,Lyon,,33.0
+Argentina,4,DEF,Gonzalo Montiel,38.0,2.0,River Plate,,29.0
+Argentina,5,MID,Leandro Paredes,77.0,5.0,Boca Juniors,,31.0
+Argentina,6,DEF,Lisandro Martínez,26.0,1.0,Manchester United,,28.0
+Argentina,7,MID,Rodrigo De Paul,85.0,2.0,Inter Miami CF,,32.0
+Argentina,8,MID,Valentín Barco,2.0,1.0,Strasbourg,,21.0
+Argentina,9,FWD,Julián Alvarez,51.0,14.0,Atlético Madrid,,26.0
+Argentina,10,FWD,Lionel Messi,198.0,116.0,Inter Miami CF,,38.0
+Argentina,11,MID,Giovani Lo Celso,65.0,4.0,Real Betis,,30.0
+Argentina,12,GK,Gerónimo Rulli,7.0,0.0,Marseille,,34.0
+Argentina,13,DEF,Cristian Romero,49.0,3.0,Tottenham Hotspur,,28.0
+Argentina,14,MID,Exequiel Palacios,38.0,0.0,Bayer Leverkusen,,27.0
+Argentina,15,MID,Nicolás González,50.0,6.0,Atlético Madrid,,28.0
+Argentina,16,FWD,Thiago Almada,14.0,4.0,Atlético Madrid,,25.0
+Argentina,17,FWD,Giuliano Simeone,11.0,1.0,Atlético Madrid,,23.0
+Argentina,18,FWD,Nico Paz,8.0,1.0,Como,,21.0
+Argentina,19,DEF,Nicolás Otamendi,130.0,8.0,Benfica,,38.0
+Argentina,20,MID,Alexis Mac Allister,44.0,6.0,Liverpool,,27.0
+Argentina,21,FWD,José Manuel López,3.0,0.0,Palmeiras,,25.0
+Argentina,22,FWD,Lautaro Martínez,75.0,36.0,Inter Milan,,28.0
+Argentina,23,GK,Emiliano Martínez,59.0,0.0,Aston Villa,,33.0
+Argentina,24,MID,Enzo Fernández,40.0,6.0,Chelsea,,25.0
+Argentina,25,DEF,Facundo Medina,7.0,0.0,Marseille,,27.0
+Argentina,26,DEF,Nahuel Molina,58.0,1.0,Atlético Madrid,,28.0
+Australia,1,GK,Mathew Ryan,104.0,0.0,Levante,,34.0
+Australia,2,DEF,Miloš Degenek,56.0,1.0,APOEL,,32.0
+Australia,3,DEF,Alessandro Circati,12.0,1.0,Parma,,22.0
+Australia,4,DEF,Jacob Italiano,4.0,0.0,GAK,,24.0
+Australia,5,DEF,Jordan Bos,26.0,4.0,Feyenoord,,23.0
+Australia,6,DEF,Jason Geria,13.0,0.0,Albirex Niigata,,33.0
+Australia,7,FWD,Mathew Leckie,79.0,14.0,Melbourne City,,35.0
+Australia,8,MID,Connor Metcalfe,35.0,1.0,FC St. Pauli,,26.0
+Australia,9,FWD,Mohamed Touré,9.0,2.0,Norwich City,,22.0
+Australia,10,FWD,Ajdin Hrustic,37.0,4.0,Heracles Almelo,,29.0
+Australia,11,FWD,Awer Mabil,38.0,10.0,Castellón,,30.0
+Australia,12,GK,Paul Izzo,4.0,0.0,Randers,,31.0
+Australia,13,MID,Aiden O'Neill,30.0,0.0,New York City FC,,27.0
+Australia,14,MID,Cammy Devlin,4.0,0.0,Heart of Midlothian,,28.0
+Australia,15,DEF,Kai Trewin,5.0,0.0,New York City FC,,25.0
+Australia,16,DEF,Aziz Behich,83.0,3.0,Melbourne City,,35.0
+Australia,17,FWD,Nestory Irankunda,14.0,5.0,Watford,,20.0
+Australia,18,GK,Patrick Beach,1.0,0.0,Melbourne City,,22.0
+Australia,19,DEF,Harry Souttar,37.0,11.0,Leicester City,,27.0
+Australia,20,FWD,Cristian Volpato,0.0,0.0,Sassuolo,,22.0
+Australia,21,DEF,Cameron Burgess,26.0,0.0,Swansea City,,30.0
+Australia,22,MID,Jackson Irvine,81.0,14.0,FC St. Pauli,,33.0
+Australia,23,FWD,Nishan Velupillay,7.0,3.0,Melbourne Victory,,25.0
+Australia,24,MID,Paul Okon-Engstler,5.0,0.0,Sydney FC,,21.0
+Australia,25,DEF,Lucas Herrington,3.0,0.0,Colorado Rapids,,18.0
+Australia,26,FWD,Tete Yengi,0.0,0.0,Machida Zelvia,,25.0
+Austria,1,GK,Alexander Schlager,26.0,0.0,Red Bull Salzburg,,30.0
+Austria,2,DEF,David Affengruber,1.0,0.0,Elche,,25.0
+Austria,3,DEF,Kevin Danso,32.0,0.0,Tottenham Hotspur,,27.0
+Austria,4,MID,Xaver Schlager,51.0,4.0,RB Leipzig,,28.0
+Austria,5,DEF,Stefan Posch,52.0,5.0,Mainz 05,,29.0
+Austria,6,MID,Nicolas Seiwald,47.0,1.0,RB Leipzig,,25.0
+Austria,7,FWD,Marko Arnautović,133.0,47.0,Red Star Belgrade,,37.0
+Austria,8,DEF,David Alaba,113.0,15.0,Real Madrid,,33.0
+Austria,9,MID,Marcel Sabitzer,98.0,26.0,Borussia Dortmund,,32.0
+Austria,10,MID,Florian Grillitsch,58.0,1.0,Braga,,30.0
+Austria,11,FWD,Michael Gregoritsch,75.0,24.0,FC Augsburg,,32.0
+Austria,12,GK,Florian Wiegele,1.0,0.0,Viktoria Plzeň,,25.0
+Austria,13,GK,Patrick Pentz,18.0,0.0,Brøndby,,29.0
+Austria,14,FWD,Saša Kalajdžić,22.0,4.0,LASK,,28.0
+Austria,15,DEF,Philipp Lienhart,41.0,3.0,SC Freiburg,,29.0
+Austria,16,DEF,Phillipp Mwene,30.0,0.0,Mainz 05,,32.0
+Austria,17,MID,Carney Chukwuemeka,3.0,1.0,Borussia Dortmund,,22.0
+Austria,18,MID,Romano Schmid,34.0,3.0,Werder Bremen,,26.0
+Austria,20,MID,Konrad Laimer,57.0,7.0,Bayern Munich,,29.0
+Austria,21,FWD,Patrick Wimmer,30.0,1.0,VfL Wolfsburg,,25.0
+Austria,22,MID,Alexander Prass,19.0,0.0,TSG Hoffenheim,,25.0
+Austria,23,DEF,Marco Friedl,11.0,0.0,Werder Bremen,,28.0
+Austria,24,MID,Paul Wanner,3.0,0.0,PSV Eindhoven,,20.0
+Austria,25,DEF,Michael Svoboda,4.0,0.0,Venezia,,27.0
+Austria,26,MID,Alessandro Schöpf,35.0,6.0,Wolfsberger AC,,32.0
+Belgium,1,GK,Thibaut Courtois,108.0,0.0,Real Madrid,,34.0
+Belgium,2,DEF,Zeno Debast,26.0,1.0,Sporting CP,,22.0
+Belgium,3,DEF,Arthur Theate,33.0,1.0,Eintracht Frankfurt,,26.0
+Belgium,4,DEF,Brandon Mechele,8.0,1.0,Club Brugge,,33.0
+Belgium,5,DEF,Maxim De Cuyper,18.0,4.0,Brighton & Hove Albion,,25.0
+Belgium,6,MID,Axel Witsel,137.0,12.0,Girona,,37.0
+Belgium,7,MID,Kevin De Bruyne,118.0,36.0,Napoli,,34.0
+Belgium,8,MID,Youri Tielemans,84.0,13.0,Aston Villa,,29.0
+Belgium,9,FWD,Romelu Lukaku,125.0,90.0,Napoli,,33.0
+Belgium,10,FWD,Leandro Trossard,50.0,11.0,Arsenal,,31.0
+Belgium,11,FWD,Jérémy Doku,42.0,7.0,Manchester City,,24.0
+Belgium,12,GK,Senne Lammens,2.0,0.0,Manchester United,,23.0
+Belgium,13,GK,Mike Penders,0.0,0.0,Strasbourg,,20.0
+Belgium,14,FWD,Dodi Lukébakio,29.0,5.0,Benfica,,28.0
+Belgium,15,DEF,Thomas Meunier,79.0,10.0,Lille,,34.0
+Belgium,16,DEF,Koni De Winter,8.0,0.0,Milan,,23.0
+Belgium,17,FWD,Charles De Ketelaere,29.0,5.0,Atalanta,,25.0
+Belgium,18,DEF,Joaquin Seys,5.0,0.0,Club Brugge,,21.0
+Belgium,19,MID,Diego Moreira,2.0,0.0,Strasbourg,,21.0
+Belgium,20,MID,Hans Vanaken,33.0,7.0,Club Brugge,,33.0
+Belgium,21,DEF,Timothy Castagne,62.0,2.0,Fulham,,30.0
+Belgium,22,MID,Alexis Saelemaekers,24.0,2.0,Milan,,26.0
+Belgium,23,MID,Nicolas Raskin,12.0,1.0,Rangers,,25.0
+Belgium,24,MID,Amadou Onana,28.0,1.0,Aston Villa,,24.0
+Belgium,25,DEF,Nathan Ngoy,3.0,0.0,Lille,,23.0
+Belgium,26,FWD,Matias Fernandez-Pardo,1.0,0.0,Lille,,21.0
+Bosnia and Herzegovina,1,GK,Nikola Vasilj,25.0,0.0,FC St. Pauli,,30.0
+Bosnia and Herzegovina,2,DEF,Nihad Mujakić,11.0,1.0,Gaziantep,,28.0
+Bosnia and Herzegovina,3,DEF,Dennis Hadžikadunić,31.0,0.0,Sampdoria,,27.0
+Bosnia and Herzegovina,4,DEF,Tarik Muharemović,13.0,1.0,Sassuolo,,23.0
+Bosnia and Herzegovina,5,DEF,Sead Kolašinac,64.0,0.0,Atalanta,,32.0
+Bosnia and Herzegovina,6,MID,Benjamin Tahirović,27.0,2.0,Brøndby,,23.0
+Bosnia and Herzegovina,7,DEF,Amar Dedić,27.0,1.0,Benfica,,23.0
+Bosnia and Herzegovina,8,MID,Armin Gigović,19.0,1.0,Young Boys,,24.0
+Bosnia and Herzegovina,9,FWD,Samed Baždar,12.0,1.0,Jagiellonia Białystok,,22.0
+Bosnia and Herzegovina,10,FWD,Ermedin Demirović,39.0,4.0,VfB Stuttgart,,28.0
+Bosnia and Herzegovina,11,FWD,Edin Džeko,148.0,73.0,Schalke 04,,40.0
+Bosnia and Herzegovina,12,GK,Mladen Jurkas,0.0,0.0,Borac Banja Luka,,18.0
+Bosnia and Herzegovina,13,MID,Ivan Bašić,16.0,0.0,Astana,,24.0
+Bosnia and Herzegovina,14,MID,Ivan Šunjić,11.0,0.0,Pafos,,29.0
+Bosnia and Herzegovina,15,MID,Amar Memić,12.0,1.0,Viktoria Plzeň,,25.0
+Bosnia and Herzegovina,16,MID,Amir Hadžiahmetović,35.0,0.0,Hull City,,29.0
+Bosnia and Herzegovina,17,MID,Dženis Burnić,19.0,0.0,Karlsruher SC,,28.0
+Bosnia and Herzegovina,18,DEF,Nikola Katić,16.0,1.0,Schalke 04,,29.0
+Bosnia and Herzegovina,19,FWD,Kerim Alajbegović,9.0,1.0,Red Bull Salzburg,,18.0
+Bosnia and Herzegovina,20,FWD,Esmir Bajraktarević,15.0,1.0,PSV Eindhoven,,21.0
+Bosnia and Herzegovina,21,DEF,Stjepan Radeljić,5.0,0.0,Rijeka,,28.0
+Bosnia and Herzegovina,22,GK,Martin Zlomislić,3.0,0.0,Rijeka,,27.0
+Bosnia and Herzegovina,23,FWD,Haris Tabaković,10.0,4.0,Borussia Mönchengladbach,,31.0
+Bosnia and Herzegovina,24,DEF,Nidal Čelik,1.0,0.0,Lens,,19.0
+Bosnia and Herzegovina,25,FWD,Jovo Lukić,2.0,0.0,Universitatea Cluj,,27.0
+Bosnia and Herzegovina,26,MID,Ermin Mahmić,1.0,0.0,Slovan Liberec,,21.0
+Brazil,1,GK,Alisson,77.0,0.0,Liverpool,,33.0
+Brazil,2,DEF,Wesley,7.0,0.0,Roma,,22.0
+Brazil,3,DEF,Gabriel Magalhães,17.0,1.0,Arsenal,,28.0
+Brazil,4,DEF,Marquinhos,104.0,7.0,Paris Saint-Germain,,32.0
+Brazil,5,MID,Casemiro,85.0,9.0,Manchester United,,34.0
+Brazil,6,DEF,Alex Sandro,44.0,2.0,Flamengo,,35.0
+Brazil,7,FWD,Vinícius Júnior,48.0,9.0,Real Madrid,,25.0
+Brazil,8,MID,Bruno Guimarães,42.0,2.0,Newcastle United,,28.0
+Brazil,9,FWD,Matheus Cunha,22.0,1.0,Manchester United,,27.0
+Brazil,10,FWD,Neymar,128.0,79.0,Santos,,34.0
+Brazil,11,FWD,Raphinha,38.0,11.0,Barcelona,,29.0
+Brazil,12,GK,Weverton,10.0,0.0,Grêmio,,38.0
+Brazil,13,DEF,Danilo Luiz,69.0,1.0,Flamengo,,34.0
+Brazil,14,DEF,Bremer,7.0,1.0,Juventus,,29.0
+Brazil,15,DEF,Léo Pereira,3.0,0.0,Flamengo,,30.0
+Brazil,16,DEF,Douglas Santos,6.0,0.0,Zenit Saint Petersburg,,32.0
+Brazil,17,MID,Fabinho,32.0,0.0,Al-Ittihad,,32.0
+Brazil,18,MID,Danilo Santos,3.0,2.0,Botafogo,,25.0
+Brazil,19,FWD,Endrick,16.0,3.0,Lyon,,19.0
+Brazil,20,MID,Lucas Paquetá,62.0,13.0,Flamengo,,28.0
+Brazil,21,FWD,Luiz Henrique,14.0,2.0,Zenit Saint Petersburg,,25.0
+Brazil,22,FWD,Gabriel Martinelli,22.0,4.0,Arsenal,,24.0
+Brazil,23,GK,Ederson,32.0,0.0,Fenerbahçe,,32.0
+Brazil,24,DEF,Roger Ibañez,6.0,0.0,Al-Ahli,,27.0
+Brazil,25,FWD,Igor Thiago,3.0,2.0,Brentford,,24.0
+Brazil,26,FWD,Rayan,2.0,1.0,Bournemouth,,19.0
+Canada,1,GK,Dayne St. Clair,20.0,0.0,Inter Miami CF,,29.0
+Canada,2,DEF,Alistair Johnston,57.0,1.0,Celtic,,27.0
+Canada,3,DEF,Alfie Jones,2.0,0.0,Middlesbrough,,28.0
+Canada,4,DEF,Luc de Fougerolles,12.0,0.0,Dender,,20.0
+Canada,5,DEF,Joel Waterman,17.0,0.0,Chicago Fire FC,,30.0
+Canada,6,MID,Mathieu Choinière,23.0,0.0,Los Angeles FC,,27.0
+Canada,7,MID,Stephen Eustáquio,55.0,4.0,Los Angeles FC,,29.0
+Canada,8,MID,Ismaël Koné,39.0,4.0,Sassuolo,,23.0
+Canada,9,FWD,Cyle Larin,89.0,30.0,Southampton,,31.0
+Canada,10,FWD,Jonathan David,76.0,39.0,Juventus,,26.0
+Canada,11,MID,Liam Millar,40.0,1.0,Hull City,,26.0
+Canada,12,FWD,Tani Oluwaseyi,23.0,2.0,Villarreal,,26.0
+Canada,13,DEF,Derek Cornelius,43.0,1.0,Rangers,,28.0
+Canada,14,MID,Jacob Shaffelburg,31.0,6.0,Los Angeles FC,,26.0
+Canada,15,DEF,Moïse Bombito,20.0,0.0,Nice,,26.0
+Canada,16,GK,Maxime Crépeau,31.0,0.0,Orlando City SC,,32.0
+Canada,17,FWD,Tajon Buchanan,59.0,8.0,Villarreal,,27.0
+Canada,18,GK,Owen Goodman,0.0,0.0,Barnsley,,22.0
+Canada,19,DEF,Alphonso Davies,58.0,15.0,Bayern Munich,,25.0
+Canada,20,FWD,Ali Ahmed,24.0,1.0,Norwich City,,25.0
+Canada,21,MID,Jonathan Osorio,90.0,10.0,Toronto FC,,33.0
+Canada,22,DEF,Richie Laryea,74.0,1.0,Toronto FC,,31.0
+Canada,23,DEF,Niko Sigur,18.0,2.0,Hajduk Split,,22.0
+Canada,24,FWD,Promise David,9.0,3.0,Union Saint-Gilloise,,24.0
+Canada,25,MID,Nathan Saliba,14.0,2.0,Anderlecht,,22.0
+Cape Verde,1,GK,Vozinha,86.0,0.0,Chaves,,40.0
+Cape Verde,2,DEF,Stopira,61.0,4.0,Torreense,,38.0
+Cape Verde,3,DEF,Diney,30.0,2.0,Al-Bataeh,,31.0
+Cape Verde,4,DEF,Roberto Lopes,45.0,0.0,Shamrock Rovers,,33.0
+Cape Verde,5,DEF,Logan Costa,27.0,0.0,Villarreal,,25.0
+Cape Verde,6,MID,Kevin Pina,31.0,3.0,Krasnodar,,29.0
+Cape Verde,7,MID,Jovane Cabral,26.0,2.0,Estrela Amadora,,27.0
+Cape Verde,8,MID,João Paulo,41.0,1.0,FCSB,,28.0
+Cape Verde,9,FWD,Gilson Benchimol,22.0,6.0,Akron Tolyatti,,24.0
+Cape Verde,10,MID,Jamiro Monteiro,54.0,5.0,PEC Zwolle,,32.0
+Cape Verde,11,MID,Garry Rodrigues,59.0,9.0,Apollon Limassol,,35.0
+Cape Verde,12,GK,Márcio Rosa,10.0,0.0,Montana,,29.0
+Cape Verde,13,DEF,Sidny Lopes Cabral,9.0,3.0,Benfica,,23.0
+Cape Verde,14,MID,Deroy Duarte,30.0,0.0,Ludogorets Razgrad,,26.0
+Cape Verde,15,MID,Laros Duarte,13.0,1.0,Puskás Akadémia,,29.0
+Cape Verde,16,MID,Yannick Semedo,10.0,1.0,Farense,,30.0
+Cape Verde,17,MID,Willy Semedo,37.0,2.0,Omonia,,32.0
+Cape Verde,18,MID,Telmo Arcanjo,15.0,1.0,Vitória de Guimarães,,24.0
+Cape Verde,19,FWD,Dailon Livramento,21.0,7.0,Casa Pia,,25.0
+Cape Verde,20,FWD,Ryan Mendes,97.0,22.0,Iğdır,,36.0
+Cape Verde,21,MID,Nuno da Costa,8.0,1.0,İstanbul Başakşehir,,35.0
+Cape Verde,22,DEF,Steven Moreira,19.0,0.0,Columbus Crew,,31.0
+Cape Verde,23,GK,CJ dos Santos,1.0,0.0,San Diego FC,,25.0
+Cape Verde,24,DEF,Wagner Pina,13.0,0.0,Trabzonspor,,23.0
+Cape Verde,25,DEF,Kelvin Pires,5.0,1.0,SJK,,26.0
+Cape Verde,26,MID,Hélio Varela,20.0,0.0,Maccabi Tel Aviv,,24.0
+Colombia,1,GK,David Ospina,130.0,0.0,Atlético Nacional,,37.0
+Colombia,2,DEF,Daniel Muñoz,45.0,3.0,Crystal Palace,,30.0
+Colombia,3,DEF,Jhon Lucumí,36.0,1.0,Bologna,,27.0
+Colombia,4,DEF,Santiago Arias,67.0,0.0,Independiente,,34.0
+Colombia,5,MID,Kevin Castaño,25.0,0.0,River Plate,,25.0
+Colombia,6,MID,Richard Ríos,31.0,2.0,Benfica,,26.0
+Colombia,7,FWD,Luis Díaz,73.0,22.0,Bayern Munich,,29.0
+Colombia,8,MID,Jorge Carrascal,23.0,2.0,Flamengo,,28.0
+Colombia,9,FWD,Jhon Córdoba,21.0,6.0,Krasnodar,,33.0
+Colombia,10,MID,James Rodríguez,125.0,31.0,Minnesota United FC,,34.0
+Colombia,11,MID,Jhon Arias,37.0,4.0,Palmeiras,,28.0
+Colombia,12,GK,Camilo Vargas,41.0,0.0,Atlas,,37.0
+Colombia,13,DEF,Yerry Mina,53.0,8.0,Cagliari,,31.0
+Colombia,14,DEF,Gustavo Puerta,5.0,1.0,Racing Santander,,22.0
+Colombia,15,MID,Juan Portilla,9.0,0.0,Athletico Paranaense,,27.0
+Colombia,16,MID,Jefferson Lerma,64.0,5.0,Crystal Palace,,31.0
+Colombia,17,DEF,Johan Mojica,44.0,1.0,Mallorca,,33.0
+Colombia,18,DEF,Willer Ditta,4.0,0.0,Cruz Azul,,28.0
+Colombia,19,FWD,Cucho Hernández,8.0,2.0,Real Betis,,27.0
+Colombia,20,MID,Juan Fernando Quintero,48.0,6.0,River Plate,,33.0
+Colombia,21,FWD,Jaminton Campaz,9.0,1.0,Rosario Central,,26.0
+Colombia,22,DEF,Deiver Machado,15.0,0.0,Nantes,,32.0
+Colombia,23,DEF,Davinson Sánchez,78.0,4.0,Galatasaray,,29.0
+Colombia,24,GK,Álvaro Montero,11.0,0.0,Vélez Sarsfield,,31.0
+Colombia,25,FWD,Luis Suárez,11.0,5.0,Sporting CP,,28.0
+Colombia,26,FWD,Andrés Gómez,7.0,2.0,Vasco da Gama,,23.0
+Croatia,1,GK,Dominik Livaković,74.0,0.0,Dinamo Zagreb,,31.0
+Croatia,2,DEF,Josip Stanišić,30.0,0.0,Bayern Munich,,26.0
+Croatia,3,DEF,Marin Pongračić,19.0,0.0,Fiorentina,,28.0
+Croatia,4,DEF,Joško Gvardiol,47.0,4.0,Manchester City,,24.0
+Croatia,5,DEF,Duje Ćaleta-Car,38.0,1.0,Real Sociedad,,29.0
+Croatia,6,DEF,Josip Šutalo,32.0,0.0,Ajax,,26.0
+Croatia,7,MID,Nikola Moro,10.0,0.0,Bologna,,28.0
+Croatia,8,MID,Mateo Kovačić,112.0,5.0,Manchester City,,32.0
+Croatia,9,FWD,Andrej Kramarić,115.0,36.0,TSG Hoffenheim,,34.0
+Croatia,10,MID,Luka Modrić,197.0,28.0,Milan,,40.0
+Croatia,11,FWD,Ante Budimir,37.0,6.0,Osasuna,,34.0
+Croatia,12,GK,Ivor Pandur,0.0,0.0,Hull City,,26.0
+Croatia,13,MID,Nikola Vlašić,62.0,10.0,Torino,,28.0
+Croatia,14,FWD,Ivan Perišić,153.0,38.0,PSV Eindhoven,,37.0
+Croatia,15,MID,Mario Pašalić,84.0,11.0,Atalanta,,31.0
+Croatia,16,MID,Martin Baturina,18.0,1.0,Como,,23.0
+Croatia,17,MID,Petar Sučić,16.0,1.0,Inter Milan,,22.0
+Croatia,18,DEF,Kristijan Jakić,17.0,2.0,FC Augsburg,,29.0
+Croatia,19,MID,Toni Fruk,7.0,1.0,Rijeka,,25.0
+Croatia,20,FWD,Igor Matanović,8.0,2.0,SC Freiburg,,23.0
+Croatia,21,MID,Luka Sučić,20.0,1.0,Real Sociedad,,23.0
+Croatia,22,DEF,Luka Vušković,5.0,1.0,Hamburger SV,,19.0
+Croatia,23,GK,Dominik Kotarski,4.0,0.0,Copenhagen,,26.0
+Croatia,24,FWD,Marco Pašalić,14.0,1.0,Orlando City SC,,25.0
+Croatia,25,DEF,Martin Erlić,12.0,1.0,Midtjylland,,28.0
+Croatia,26,FWD,Petar Musa,11.0,1.0,FC Dallas,,28.0
+Curacao,1,GK,Eloy Room,71.0,0.0,Miami FC,,37.0
+Curacao,2,DEF,Shurandy Sambo,7.0,0.0,Sparta Rotterdam,,24.0
+Curacao,3,DEF,Juriën Gaari,59.0,1.0,Abha,,32.0
+Curacao,4,DEF,Roshon van Eijma,27.0,1.0,RKC Waalwijk,,28.0
+Curacao,5,DEF,Sherel Floranus,27.0,0.0,PEC Zwolle,,27.0
+Curacao,6,MID,Godfried Roemeratoe,27.0,1.0,RKC Waalwijk,,26.0
+Curacao,7,MID,Juninho Bacuna,48.0,14.0,Volendam,,28.0
+Curacao,8,MID,Livano Comenencia,19.0,1.0,Zürich,,22.0
+Curacao,9,FWD,Jürgen Locadia,13.0,1.0,Miami FC,,32.0
+Curacao,10,MID,Leandro Bacuna,71.0,16.0,Iğdır,,34.0
+Curacao,11,FWD,Jeremy Antonisse,26.0,3.0,Kifisia,,24.0
+Curacao,12,FWD,Sontje Hansen,5.0,1.0,Middlesbrough,,24.0
+Curacao,13,FWD,Tyrese Noslin,6.0,1.0,Telstar,,23.0
+Curacao,14,FWD,Kenji Gorré,37.0,6.0,Maccabi Haifa,,31.0
+Curacao,15,MID,Ar'jany Martha,8.0,2.0,Rotherham United,,22.0
+Curacao,16,FWD,Jearl Margaritha,21.0,5.0,Beveren,,26.0
+Curacao,17,FWD,Brandley Kuwas,34.0,2.0,Volendam,,33.0
+Curacao,18,DEF,Armando Obispo,5.0,0.0,PSV Eindhoven,,27.0
+Curacao,19,FWD,Gervane Kastaneer,28.0,9.0,Terengganu,,30.0
+Curacao,20,DEF,Joshua Brenet,17.0,1.0,Kayserispor,,32.0
+Curacao,21,MID,Tahith Chong,5.0,3.0,Sheffield United,,26.0
+Curacao,22,MID,Kevin Felida,19.0,1.0,Den Bosch,,26.0
+Curacao,23,DEF,Riechedly Bazoer,4.0,0.0,Konyaspor,,29.0
+Curacao,24,DEF,Deveron Fonville,1.0,0.0,NEC,,23.0
+Curacao,25,GK,Tyrick Bodak,4.0,0.0,Telstar,,24.0
+Curacao,26,GK,Trevor Doornbusch,7.0,0.0,VVV-Venlo,,26.0
+Czechia,1,GK,Matěj Kovář,19.0,0.0,PSV Eindhoven,,26.0
+Czechia,2,DEF,David Zima,24.0,1.0,Slavia Prague,,25.0
+Czechia,3,DEF,Tomáš Holeš,40.0,2.0,Slavia Prague,,33.0
+Czechia,4,DEF,Robin Hranáč,13.0,1.0,TSG Hoffenheim,,26.0
+Czechia,5,DEF,Vladimír Coufal,61.0,2.0,TSG Hoffenheim,,33.0
+Czechia,6,DEF,Štěpán Chaloupek,4.0,0.0,Slavia Prague,,23.0
+Czechia,7,DEF,Ladislav Krejčí,26.0,5.0,Wolverhampton Wanderers,,27.0
+Czechia,8,MID,Vladimír Darida,78.0,8.0,Hradec Králové,,35.0
+Czechia,9,FWD,Adam Hložek,42.0,5.0,TSG Hoffenheim,,23.0
+Czechia,10,FWD,Patrik Schick,52.0,25.0,Bayer Leverkusen,,30.0
+Czechia,11,FWD,Jan Kuchta,31.0,3.0,Sparta Prague,,29.0
+Czechia,12,MID,Lukáš Červ,16.0,2.0,Viktoria Plzeň,,25.0
+Czechia,13,FWD,Mojmír Chytil,22.0,6.0,Slavia Prague,,27.0
+Czechia,14,DEF,David Jurásek,17.0,1.0,Slavia Prague,,25.0
+Czechia,15,FWD,Pavel Šulc,20.0,5.0,Lyon,,25.0
+Czechia,16,GK,Jindřich Staněk,14.0,0.0,Slavia Prague,,30.0
+Czechia,17,MID,Lukáš Provod,37.0,3.0,Slavia Prague,,29.0
+Czechia,18,MID,Michal Sadílek,34.0,1.0,Slavia Prague,,27.0
+Czechia,19,FWD,Tomáš Chorý,21.0,6.0,Slavia Prague,,31.0
+Czechia,20,DEF,Jaroslav Zelený,22.0,0.0,Sparta Prague,,33.0
+Czechia,21,DEF,David Douděra,16.0,2.0,Slavia Prague,,28.0
+Czechia,22,MID,Tomáš Souček,89.0,17.0,West Ham United,,31.0
+Czechia,23,GK,Lukáš Horníček,1.0,0.0,Braga,,23.0
+Czechia,24,MID,Alexandr Sojka,1.0,0.0,Viktoria Plzeň,,23.0
+Czechia,25,MID,Hugo Sochůrek,1.0,0.0,Sparta Prague,,18.0
+Czechia,26,FWD,Denis Višinský,1.0,0.0,Viktoria Plzeň,,23.0
+DR Congo,1,GK,Lionel Mpasi,27.0,0.0,Le Havre,,31.0
+DR Congo,2,DEF,Aaron Wan-Bissaka,10.0,0.0,West Ham United,,28.0
+DR Congo,3,DEF,Steve Kapuadi,3.0,0.0,Widzew Łódź,,28.0
+DR Congo,4,DEF,Axel Tuanzebe,12.0,1.0,Burnley,,28.0
+DR Congo,5,DEF,Dylan Batubinsika,14.0,1.0,AEL,,30.0
+DR Congo,6,MID,Ngal'ayel Mukau,12.0,0.0,Lille,,21.0
+DR Congo,7,MID,Nathanaël Mbuku,17.0,2.0,Montpellier,,24.0
+DR Congo,8,MID,Samuel Moutoussamy,56.0,0.0,Atromitos,,29.0
+DR Congo,9,FWD,Brian Cipenga,7.0,0.0,Castellón,,28.0
+DR Congo,10,MID,Théo Bongonda,37.0,7.0,Spartak Moscow,,30.0
+DR Congo,11,FWD,Gaël Kakuta,30.0,5.0,AEL,,34.0
+DR Congo,12,DEF,Joris Kayembe,24.0,0.0,Genk,,31.0
+DR Congo,13,FWD,Meschak Elia,68.0,12.0,Alanyaspor,,28.0
+DR Congo,14,MID,Noah Sadiki,18.0,0.0,Sunderland,,21.0
+DR Congo,15,MID,Aaron Tshibola,16.0,1.0,Kilmarnock,,31.0
+DR Congo,16,GK,Timothy Fayulu,3.0,0.0,Noah,,26.0
+DR Congo,17,FWD,Cédric Bakambu,68.0,21.0,Real Betis,,35.0
+DR Congo,18,MID,Charles Pickel,33.0,1.0,Espanyol,,29.0
+DR Congo,19,FWD,Fiston Mayele,37.0,6.0,Pyramids,,31.0
+DR Congo,20,FWD,Yoane Wissa,36.0,9.0,Newcastle United,,29.0
+DR Congo,21,GK,Matthieu Epolo,1.0,0.0,Standard Liège,,21.0
+DR Congo,22,DEF,Chancel Mbemba,107.0,7.0,Lille,,31.0
+DR Congo,23,FWD,Simon Banza,14.0,2.0,Al-Jazira,,29.0
+DR Congo,24,DEF,Gédéon Kalulu,27.0,0.0,Aris Limassol,,28.0
+DR Congo,25,MID,Edo Kayembe,41.0,2.0,Watford,,28.0
+DR Congo,26,DEF,Arthur Masuaku,44.0,4.0,Lens,,32.0
+Ecuador,1,GK,Hernán Galíndez,34.0,0.0,Huracán,,39.0
+Ecuador,2,DEF,Félix Torres,48.0,5.0,Internacional,,29.0
+Ecuador,3,DEF,Piero Hincapié,51.0,3.0,Arsenal,,24.0
+Ecuador,4,DEF,Joel Ordóñez,16.0,0.0,Club Brugge,,22.0
+Ecuador,5,MID,Jordy Alcívar,10.0,1.0,Independiente del Valle,,26.0
+Ecuador,6,DEF,Willian Pacho,34.0,2.0,Paris Saint-Germain,,24.0
+Ecuador,7,DEF,Pervis Estupiñán,53.0,4.0,Milan,,28.0
+Ecuador,8,MID,Anthony Valencia,2.0,1.0,Antwerp,,22.0
+Ecuador,9,FWD,John Yeboah,22.0,3.0,Venezia,,25.0
+Ecuador,10,MID,Kendry Páez,25.0,2.0,River Plate,,19.0
+Ecuador,11,FWD,Kevin Rodríguez,31.0,2.0,Union Saint-Gilloise,,26.0
+Ecuador,12,GK,Moisés Ramírez,7.0,0.0,Kifisia,,25.0
+Ecuador,13,FWD,Enner Valencia,105.0,49.0,Pachuca,,36.0
+Ecuador,14,MID,Alan Minda,19.0,2.0,Atlético Mineiro,,23.0
+Ecuador,15,MID,Pedro Vite,16.0,1.0,UNAM,,24.0
+Ecuador,16,FWD,Jordy Caicedo,19.0,3.0,Huracán,,28.0
+Ecuador,17,DEF,Ángelo Preciado,54.0,0.0,Atlético Mineiro,,28.0
+Ecuador,18,MID,Denil Castillo,5.0,0.0,Midtjylland,,22.0
+Ecuador,19,FWD,Gonzalo Plata,49.0,8.0,Flamengo,,25.0
+Ecuador,20,FWD,Nilson Angulo,13.0,1.0,Sunderland,,22.0
+Ecuador,21,MID,Alan Franco,57.0,1.0,Atlético Mineiro,,27.0
+Ecuador,22,GK,Gonzalo Valle,3.0,0.0,LDU Quito,,30.0
+Ecuador,23,MID,Moisés Caicedo,60.0,3.0,Chelsea,,24.0
+Ecuador,24,FWD,Jeremy Arévalo,3.0,0.0,VfB Stuttgart,,21.0
+Ecuador,25,DEF,Jackson Porozo,9.0,1.0,Tijuana,,25.0
+Ecuador,26,DEF,Yaimar Medina,5.0,0.0,Genk,,21.0
+Egypt,1,GK,Mohamed El Shenawy,76.0,0.0,Al Ahly,,37.0
+Egypt,2,DEF,Yasser Ibrahim,16.0,1.0,Al Ahly,,33.0
+Egypt,3,DEF,Mohamed Hany,41.0,0.0,Al Ahly,,30.0
+Egypt,4,DEF,Hossam Abdelmaguid,13.0,0.0,Zamalek,,25.0
+Egypt,5,DEF,Ramy Rabia,44.0,5.0,Al-Ain,,33.0
+Egypt,6,DEF,Mohamed Abdelmonem,35.0,3.0,Nice,,27.0
+Egypt,7,FWD,Trézéguet,95.0,23.0,Al Ahly,,31.0
+Egypt,8,MID,Emam Ashour,28.0,0.0,Al Ahly,,28.0
+Egypt,9,FWD,Hamza Abdelkarim,1.0,0.0,Barcelona,,18.0
+Egypt,10,FWD,Mohamed Salah,115.0,67.0,Liverpool,,33.0
+Egypt,11,MID,Mostafa Ziko,1.0,1.0,Pyramids,,29.0
+Egypt,12,FWD,Haissem Hassan,3.0,0.0,Oviedo,,24.0
+Egypt,13,DEF,Ahmed Fatouh,38.0,1.0,Zamalek,,28.0
+Egypt,14,MID,Hamdy Fathy,62.0,3.0,Al-Wakrah,,31.0
+Egypt,15,DEF,Karim Hafez,8.0,0.0,Pyramids,,30.0
+Egypt,16,GK,El Mahdy Soliman,0.0,0.0,Zamalek,,39.0
+Egypt,17,MID,Mohanad Lasheen,22.0,0.0,Pyramids,,30.0
+Egypt,18,MID,Nabil Emad,12.0,0.0,Al-Najma,,30.0
+Egypt,19,MID,Marwan Attia,33.0,1.0,Al Ahly,,27.0
+Egypt,20,FWD,Ibrahim Adel,23.0,3.0,Nordsjælland,,25.0
+Egypt,21,MID,Mahmoud Saber,15.0,1.0,ZED,,24.0
+Egypt,22,FWD,Omar Marmoush,48.0,11.0,Manchester City,,27.0
+Egypt,23,GK,Mostafa Shobeir,8.0,0.0,Al Ahly,,26.0
+Egypt,24,DEF,Tarek Alaa,2.0,0.0,ZED,,24.0
+Egypt,25,FWD,Zizo,62.0,5.0,Al Ahly,,30.0
+Egypt,26,GK,Mohamed Alaa,0.0,0.0,El Gouna,,27.0
+England,1,GK,Jordan Pickford,82.0,0.0,Everton,,32.0
+England,2,DEF,Ezri Konsa,18.0,1.0,Aston Villa,,28.0
+England,3,DEF,Nico O'Reilly,3.0,0.0,Manchester City,,21.0
+England,4,MID,Declan Rice,72.0,6.0,Arsenal,,27.0
+England,5,DEF,John Stones,87.0,3.0,Manchester City,,32.0
+England,6,DEF,Marc Guéhi,27.0,1.0,Manchester City,,25.0
+England,7,FWD,Bukayo Saka,48.0,14.0,Arsenal,,24.0
+England,8,MID,Elliot Anderson,7.0,0.0,Nottingham Forest,,23.0
+England,9,FWD,Harry Kane,112.0,78.0,Bayern Munich,,32.0
+England,10,MID,Jude Bellingham,46.0,6.0,Real Madrid,,22.0
+England,11,FWD,Marcus Rashford,70.0,18.0,Barcelona,,28.0
+England,12,DEF,Tino Livramento,5.0,0.0,Newcastle United,,23.0
+England,13,GK,Dean Henderson,4.0,0.0,Crystal Palace,,29.0
+England,14,MID,Jordan Henderson,89.0,3.0,Brentford,,35.0
+England,15,DEF,Dan Burn,6.0,0.0,Newcastle United,,34.0
+England,16,MID,Kobbie Mainoo,12.0,0.0,Manchester United,,21.0
+England,17,MID,Morgan Rogers,13.0,1.0,Aston Villa,,23.0
+England,18,FWD,Anthony Gordon,17.0,2.0,Newcastle United,,25.0
+England,19,FWD,Ollie Watkins,20.0,6.0,Aston Villa,,30.0
+England,20,FWD,Noni Madueke,10.0,1.0,Arsenal,,24.0
+England,21,MID,Eberechi Eze,16.0,3.0,Arsenal,,27.0
+England,22,FWD,Ivan Toney,7.0,1.0,Al-Ahli,,30.0
+England,23,GK,James Trafford,1.0,0.0,Manchester City,,23.0
+England,24,DEF,Reece James,22.0,1.0,Chelsea,,26.0
+England,25,DEF,Djed Spence,4.0,0.0,Tottenham Hotspur,,25.0
+England,26,DEF,Jarell Quansah,1.0,0.0,Bayer Leverkusen,,23.0
+France,1,GK,Brice Samba,4.0,0.0,Rennes,,32.0
+France,2,DEF,Malo Gusto,9.0,0.0,Chelsea,,23.0
+France,3,DEF,Lucas Digne,56.0,0.0,Aston Villa,,32.0
+France,4,DEF,Dayot Upamecano,36.0,2.0,Bayern Munich,,27.0
+France,5,DEF,Jules Koundé,46.0,0.0,Barcelona,,27.0
+France,6,MID,Manu Koné,12.0,0.0,Roma,,25.0
+France,7,FWD,Ousmane Dembélé,58.0,7.0,Paris Saint-Germain,,29.0
+France,8,MID,Aurélien Tchouaméni,44.0,3.0,Real Madrid,,26.0
+France,9,FWD,Marcus Thuram,33.0,3.0,Inter Milan,,28.0
+France,10,FWD,Kylian Mbappé,96.0,56.0,Real Madrid,,27.0
+France,11,FWD,Michael Olise,15.0,4.0,Bayern Munich,,24.0
+France,12,FWD,Bradley Barcola,18.0,3.0,Paris Saint-Germain,,23.0
+France,13,MID,N'Golo Kanté,67.0,2.0,Fenerbahçe,,35.0
+France,14,MID,Adrien Rabiot,57.0,7.0,Milan,,31.0
+France,15,DEF,Ibrahima Konaté,27.0,0.0,Liverpool,,27.0
+France,16,GK,Mike Maignan,38.0,0.0,Milan,,30.0
+France,17,DEF,William Saliba,31.0,0.0,Arsenal,,25.0
+France,18,MID,Warren Zaïre-Emery,10.0,1.0,Paris Saint-Germain,,20.0
+France,19,DEF,Théo Hernandez,42.0,2.0,Al-Hilal,,28.0
+France,20,FWD,Désiré Doué,6.0,2.0,Paris Saint-Germain,,21.0
+France,21,DEF,Lucas Hernandez,41.0,0.0,Paris Saint-Germain,,30.0
+France,22,FWD,Jean-Philippe Mateta,3.0,2.0,Crystal Palace,,28.0
+France,23,GK,Robin Risser,0.0,0.0,Lens,,21.0
+France,24,MID,Rayan Cherki,5.0,1.0,Manchester City,,22.0
+France,25,MID,Maghnes Akliouche,7.0,1.0,Monaco,,24.0
+France,26,DEF,Maxence Lacroix,2.0,0.0,Crystal Palace,,26.0
+Germany,1,GK,Manuel Neuer,124.0,0.0,Bayern Munich,,40.0
+Germany,2,DEF,Antonio Rüdiger,82.0,3.0,Real Madrid,,33.0
+Germany,3,DEF,Waldemar Anton,12.0,0.0,Borussia Dortmund,,29.0
+Germany,4,DEF,Jonathan Tah,46.0,1.0,Bayern Munich,,30.0
+Germany,5,MID,Aleksandar Pavlović,10.0,1.0,Bayern Munich,,22.0
+Germany,6,DEF,Joshua Kimmich,109.0,10.0,Bayern Munich,,31.0
+Germany,7,FWD,Kai Havertz,57.0,21.0,Arsenal,,27.0
+Germany,8,MID,Leon Goretzka,69.0,15.0,Bayern Munich,,31.0
+Germany,9,MID,Jamie Leweling,4.0,1.0,VfB Stuttgart,,25.0
+Germany,10,MID,Jamal Musiala,41.0,9.0,Bayern Munich,,23.0
+Germany,11,FWD,Nick Woltemade,11.0,4.0,Newcastle United,,24.0
+Germany,12,GK,Oliver Baumann,12.0,0.0,TSG Hoffenheim,,36.0
+Germany,13,MID,Pascal Groß,18.0,1.0,Brighton & Hove Albion,,34.0
+Germany,14,FWD,Maximilian Beier,8.0,0.0,Borussia Dortmund,,23.0
+Germany,15,DEF,Nico Schlotterbeck,26.0,0.0,Borussia Dortmund,,26.0
+Germany,16,MID,Angelo Stiller,7.0,0.0,VfB Stuttgart,,25.0
+Germany,17,MID,Florian Wirtz,40.0,11.0,Liverpool,,23.0
+Germany,18,DEF,Nathaniel Brown,4.0,0.0,Eintracht Frankfurt,,22.0
+Germany,19,MID,Leroy Sané,75.0,16.0,Galatasaray,,30.0
+Germany,20,MID,Nadiem Amiri,10.0,1.0,Mainz 05,,29.0
+Germany,21,GK,Alexander Nübel,3.0,0.0,VfB Stuttgart,,29.0
+Germany,22,DEF,David Raum,36.0,1.0,RB Leipzig,,28.0
+Germany,23,MID,Felix Nmecha,7.0,1.0,Borussia Dortmund,,25.0
+Germany,24,DEF,Malick Thiaw,5.0,0.0,Newcastle United,,24.0
+Germany,25,MID,Lennart Karl,3.0,0.0,Bayern Munich,,18.0
+Germany,26,FWD,Deniz Undav,8.0,6.0,VfB Stuttgart,,29.0
+Ghana,1,GK,Lawrence Ati-Zigi,28.0,0.0,St. Gallen,,29.0
+Ghana,2,DEF,Alidu Seidu,23.0,1.0,Rennes,,26.0
+Ghana,3,MID,Caleb Yirenkyi,10.0,0.0,Nordsjælland,,20.0
+Ghana,4,DEF,Jonas Adjetey,9.0,0.0,VfL Wolfsburg,,22.0
+Ghana,5,MID,Thomas Partey,56.0,15.0,Villarreal,,32.0
+Ghana,6,DEF,Abdul Mumin,4.0,0.0,Rayo Vallecano,,28.0
+Ghana,7,FWD,Abdul Fatawu,27.0,3.0,Leicester City,,22.0
+Ghana,8,MID,Kwasi Sibo,7.0,0.0,Oviedo,,27.0
+Ghana,9,FWD,Jordan Ayew,117.0,33.0,Leicester City,,34.0
+Ghana,10,FWD,Brandon Thomas-Asante,7.0,1.0,Coventry City,,27.0
+Ghana,11,MID,Antoine Semenyo,34.0,3.0,Manchester City,,26.0
+Ghana,12,GK,Joseph Anang,1.0,0.0,St Patrick's Athletic,,26.0
+Ghana,13,FWD,Christopher Bonsu Baah,8.0,0.0,Al-Qadsiah,,21.0
+Ghana,14,DEF,Gideon Mensah,39.0,0.0,Auxerre,,27.0
+Ghana,15,MID,Elisha Owusu,19.0,0.0,Auxerre,,28.0
+Ghana,16,GK,Benjamin Asare,10.0,0.0,Hearts of Oak,,33.0
+Ghana,17,DEF,Abdul Rahman Baba,52.0,1.0,PAOK,,31.0
+Ghana,18,DEF,Jerome Opoku,10.0,1.0,İstanbul Başakşehir,,27.0
+Ghana,19,FWD,Iñaki Williams,25.0,2.0,Athletic Bilbao,,31.0
+Ghana,20,MID,Augustine Boakye,0.0,0.0,Saint-Étienne,,25.0
+Ghana,21,DEF,Kojo Peprah Oppong,4.0,0.0,Nice,,22.0
+Ghana,22,FWD,Kamaldeen Sulemana,27.0,1.0,Atalanta,,24.0
+Ghana,23,DEF,Derrick Luckassen,1.0,0.0,Pafos,,30.0
+Ghana,24,FWD,Ernest Nuamah,18.0,4.0,Lyon,,22.0
+Ghana,25,FWD,Prince Kwabena Adu,4.0,0.0,Viktoria Plzeň,,22.0
+Ghana,26,DEF,Marvin Senaya,1.0,0.0,Auxerre,,25.0
+Haiti,1,GK,Johny Placide,79.0,0.0,Bastia,,38.0
+Haiti,2,DEF,Carlens Arcus,51.0,1.0,Angers,,29.0
+Haiti,3,DEF,Keeto Thermoncy,1.0,0.0,Young Boys,,20.0
+Haiti,4,DEF,Ricardo Adé,57.0,2.0,LDU Quito,,36.0
+Haiti,5,DEF,Hannes Delcroix,5.0,0.0,Lugano,,27.0
+Haiti,6,MID,Carl Sainté,25.0,0.0,El Paso Locomotive FC,,23.0
+Haiti,7,FWD,Derrick Etienne Jr.,46.0,8.0,Toronto FC,,29.0
+Haiti,8,DEF,Martin Expérience,19.0,0.0,Nancy,,27.0
+Haiti,9,FWD,Duckens Nazon,76.0,44.0,Esteghlal,,32.0
+Haiti,10,MID,Jean-Ricner Bellegarde,8.0,0.0,Wolverhampton Wanderers,,27.0
+Haiti,11,FWD,Louicius Deedson,30.0,10.0,FC Dallas,,25.0
+Haiti,12,GK,Alexandre Pierre,14.0,0.0,Sochaux,,25.0
+Haiti,13,DEF,Duke Lacroix,14.0,2.0,Colorado Springs Switchbacks FC,,32.0
+Haiti,14,MID,Leverton Pierre,33.0,0.0,Vizela,,28.0
+Haiti,15,FWD,Ruben Providence,13.0,2.0,Almere City,,24.0
+Haiti,16,FWD,Lenny Joseph,0.0,0.0,Ferencváros,,25.0
+Haiti,17,MID,Danley Jean Jacques,28.0,6.0,Philadelphia Union,,26.0
+Haiti,18,FWD,Wilson Isidor,2.0,1.0,Sunderland,,25.0
+Haiti,19,FWD,Yassin Fortuné,3.0,0.0,Vizela,,27.0
+Haiti,20,FWD,Frantzdy Pierrot,49.0,33.0,Çaykur Rizespor,,31.0
+Haiti,21,FWD,Josué Casimir,5.0,0.0,Auxerre,,24.0
+Haiti,22,DEF,Jean-Kévin Duverne,15.0,1.0,Gent,,28.0
+Haiti,23,GK,Josué Duverger,6.0,0.0,Cosmos Koblenz,,26.0
+Haiti,24,DEF,Wilguens Paugain,6.0,0.0,Zulte Waregem,,24.0
+Haiti,25,MID,Dominique Simon,0.0,0.0,Tatran Prešov,,25.0
+Haiti,26,MID,Woodensky Pierre,1.0,0.0,Violette,,21.0
+Iran,1,GK,Alireza Beiranvand,85.0,0.0,Tractor,,33.0
+Iran,2,DEF,Saleh Hardani,17.0,1.0,Esteghlal,,27.0
+Iran,3,DEF,Ehsan Hajsafi,145.0,7.0,Sepahan,,36.0
+Iran,4,DEF,Shojae Khalilzadeh,57.0,2.0,Tractor,,37.0
+Iran,5,DEF,Milad Mohammadi,75.0,1.0,Persepolis,,32.0
+Iran,6,MID,Saeid Ezatolahi,82.0,1.0,Shabab Al-Ahli,,29.0
+Iran,7,MID,Alireza Jahanbakhsh,98.0,17.0,Dender,,32.0
+Iran,8,MID,Mohammad Mohebi,36.0,14.0,Rostov,,27.0
+Iran,9,FWD,Mehdi Taremi,104.0,60.0,Olympiacos,,33.0
+Iran,10,FWD,Mehdi Ghayedi,29.0,10.0,Al-Nasr,,27.0
+Iran,11,FWD,Ali Alipour,13.0,1.0,Persepolis,,30.0
+Iran,12,GK,Payam Niazmand,15.0,0.0,Persepolis,,31.0
+Iran,13,DEF,Hossein Kanaanizadegan,64.0,6.0,Persepolis,,32.0
+Iran,14,MID,Saman Ghoddos,67.0,3.0,Kalba,,32.0
+Iran,15,MID,Rouzbeh Cheshmi,40.0,3.0,Esteghlal,,32.0
+Iran,16,MID,Mehdi Torabi,52.0,7.0,Tractor,,31.0
+Iran,17,DEF,Aria Yousefi,13.0,1.0,Sepahan,,24.0
+Iran,18,FWD,Amirhossein Hosseinzadeh,17.0,5.0,Tractor,,25.0
+Iran,19,DEF,Ali Nemati,16.0,0.0,Foolad,,30.0
+Iran,20,FWD,Shahriyar Moghanlou,20.0,2.0,Kalba,,31.0
+Iran,21,MID,Mohammad Ghorbani,15.0,0.0,Al-Wahda,,24.0
+Iran,22,GK,Hossein Hosseini,13.0,0.0,Sepahan,,33.0
+Iran,23,DEF,Ramin Rezaeian,73.0,7.0,Foolad,,36.0
+Iran,24,FWD,Dennis Eckert,0.0,0.0,Standard Liège,,29.0
+Iran,25,DEF,Danial Eiri,0.0,0.0,Malavan,,22.0
+Iran,26,MID,Amirmohammad Razzaghinia,3.0,0.0,Esteghlal,,20.0
+Iraq,1,GK,Fahad Talib,21.0,0.0,Al-Talaba,,31.0
+Iraq,2,DEF,Rebin Sulaka,54.0,1.0,Port,,34.0
+Iraq,3,DEF,Hussein Ali,25.0,1.0,Pogoń Szczecin,,24.0
+Iraq,4,DEF,Zaid Tahseen,26.0,1.0,Pakhtakor,,25.0
+Iraq,5,DEF,Akam Hashim,12.0,1.0,Al-Zawraa,,27.0
+Iraq,6,DEF,Manaf Younis,32.0,1.0,Al-Shorta,,29.0
+Iraq,7,MID,Youssef Amyn,25.0,2.0,AEK Larnaca,,22.0
+Iraq,8,MID,Ibrahim Bayesh,74.0,8.0,Al-Dhafra,,26.0
+Iraq,9,FWD,Ali Al-Hamadi,18.0,5.0,Luton Town,,24.0
+Iraq,10,FWD,Mohanad Ali,71.0,27.0,Dibba,,25.0
+Iraq,11,FWD,Ahmed Qasem,1.0,0.0,Nashville SC,,22.0
+Iraq,12,GK,Jalal Hassan,100.0,0.0,Al-Zawraa,,35.0
+Iraq,13,FWD,Ali Yousif,6.0,1.0,Al-Talaba,,30.0
+Iraq,14,MID,Zidane Iqbal,23.0,2.0,Utrecht,,23.0
+Iraq,15,DEF,Ahmed Yahya,19.0,0.0,Al-Shorta,,30.0
+Iraq,16,MID,Amir Al-Ammari,49.0,3.0,Cracovia,,28.0
+Iraq,17,FWD,Ali Jasim,35.0,2.0,Al-Najma,,22.0
+Iraq,18,FWD,Aymen Hussein,93.0,33.0,Al-Karma,,30.0
+Iraq,19,MID,Kevin Yakob,7.0,0.0,AGF,,25.0
+Iraq,20,MID,Aimar Sher,6.0,0.0,Sarpsborg 08,,23.0
+Iraq,21,FWD,Marko Farji,10.0,0.0,Venezia,,22.0
+Iraq,22,GK,Ahmed Basil,14.0,0.0,Al-Shorta,,29.0
+Iraq,23,DEF,Merchas Doski,30.0,0.0,Viktoria Plzeň,,26.0
+Iraq,24,MID,Zaid Ismail,5.0,0.0,Al-Talaba,,24.0
+Iraq,25,DEF,Mustafa Saadoon,15.0,0.0,Al-Shorta,,25.0
+Iraq,26,DEF,Frans Putros,26.0,0.0,Persib,,32.0
+Ivory Coast,1,GK,Yahia Fofana,34.0,0.0,Çaykur Rizespor,,25.0
+Ivory Coast,2,DEF,Ousmane Diomande,14.0,1.0,Sporting CP,,22.0
+Ivory Coast,3,DEF,Ghislain Konan,53.0,0.0,Gil Vicente,,30.0
+Ivory Coast,4,MID,Jean Michaël Seri,65.0,4.0,Maribor,,34.0
+Ivory Coast,5,DEF,Wilfried Singo,33.0,1.0,Galatasaray,,25.0
+Ivory Coast,6,MID,Seko Fofana,31.0,7.0,Porto,,31.0
+Ivory Coast,7,DEF,Odilon Kossounou,35.0,0.0,Atalanta,,25.0
+Ivory Coast,8,MID,Franck Kessié,102.0,15.0,Al-Ahli,,29.0
+Ivory Coast,9,FWD,Ange-Yoan Bonny,0.0,0.0,Inter Milan,,22.0
+Ivory Coast,10,FWD,Simon Adingra,28.0,5.0,Monaco,,24.0
+Ivory Coast,11,FWD,Yan Diomande,9.0,3.0,RB Leipzig,,19.0
+Ivory Coast,12,FWD,Elye Wahi,1.0,0.0,Nice,,23.0
+Ivory Coast,13,DEF,Christopher Opéri,11.0,0.0,İstanbul Başakşehir,,29.0
+Ivory Coast,14,FWD,Oumar Diakité,28.0,6.0,Cercle Brugge,,22.0
+Ivory Coast,15,FWD,Amad Diallo,18.0,5.0,Manchester United,,23.0
+Ivory Coast,16,GK,Mohamed Koné,0.0,0.0,Charleroi,,24.0
+Ivory Coast,17,DEF,Guéla Doué,19.0,2.0,Strasbourg,,23.0
+Ivory Coast,18,MID,Ibrahim Sangaré,57.0,12.0,Nottingham Forest,,28.0
+Ivory Coast,19,FWD,Nicolas Pépé,54.0,12.0,Villarreal,,31.0
+Ivory Coast,20,DEF,Emmanuel Agbadou,19.0,2.0,Beşiktaş,,28.0
+Ivory Coast,21,DEF,Evan Ndicka,28.0,0.0,Roma,,26.0
+Ivory Coast,22,FWD,Evann Guessand,21.0,4.0,Crystal Palace,,24.0
+Ivory Coast,23,GK,Alban Lafont,4.0,0.0,Panathinaikos,,27.0
+Ivory Coast,24,FWD,Bazoumana Touré,5.0,2.0,TSG Hoffenheim,,20.0
+Ivory Coast,25,MID,Parfait Guiagon,5.0,0.0,Charleroi,,25.0
+Ivory Coast,26,MID,Christ Inao Oulaï,8.0,0.0,Trabzonspor,,20.0
+Japan,1,GK,Zion Suzuki,24.0,0.0,Parma,,23.0
+Japan,2,DEF,Yukinari Sugawara,21.0,2.0,Werder Bremen,,25.0
+Japan,3,DEF,Shōgo Taniguchi,38.0,1.0,Sint-Truiden,,34.0
+Japan,4,DEF,Kō Itakura,40.0,2.0,Ajax,,29.0
+Japan,5,DEF,Yūto Nagatomo,145.0,4.0,FC Tokyo,,39.0
+Japan,6,MID,Wataru Endo,73.0,4.0,Liverpool,,33.0
+Japan,7,MID,Ao Tanaka,38.0,8.0,Leeds United,,27.0
+Japan,8,MID,Takefusa Kubo,49.0,7.0,Real Sociedad,,25.0
+Japan,9,FWD,Keisuke Gotō,4.0,0.0,Sint-Truiden,,21.0
+Japan,10,MID,Ritsu Dōan,65.0,11.0,Eintracht Frankfurt,,27.0
+Japan,11,MID,Daizen Maeda,27.0,4.0,Celtic,,28.0
+Japan,12,GK,Keisuke Ōsako,11.0,0.0,Sanfrecce Hiroshima,,26.0
+Japan,13,MID,Keito Nakamura,25.0,10.0,Reims,,25.0
+Japan,14,MID,Junya Itō,69.0,15.0,Genk,,33.0
+Japan,15,MID,Daichi Kamada,49.0,12.0,Crystal Palace,,29.0
+Japan,16,DEF,Tsuyoshi Watanabe,11.0,0.0,Feyenoord,,29.0
+Japan,17,MID,Yuito Suzuki,6.0,0.0,SC Freiburg,,24.0
+Japan,18,FWD,Ayase Ueda,39.0,16.0,Feyenoord,,27.0
+Japan,19,FWD,Kōki Ogawa,15.0,11.0,NEC,,28.0
+Japan,20,DEF,Ayumu Seko,14.0,0.0,Le Havre,,26.0
+Japan,21,DEF,Hiroki Itō,24.0,1.0,Bayern Munich,,27.0
+Japan,22,DEF,Takehiro Tomiyasu,43.0,1.0,Ajax,,27.0
+Japan,23,GK,Tomoki Hayakawa,4.0,0.0,Kashima Antlers,,27.0
+Japan,24,MID,Kaishū Sano,13.0,0.0,Mainz 05,,25.0
+Japan,25,DEF,Junnosuke Suzuki,6.0,0.0,Copenhagen,,22.0
+Japan,26,FWD,Kento Shiogai,2.0,0.0,VfL Wolfsburg,,21.0
+Jordan,1,GK,Yazeed Abulaila,75.0,0.0,Al-Hussein,,33.0
+Jordan,2,DEF,Mohammad Abu Hashish,55.0,1.0,Al-Karma,,31.0
+Jordan,3,DEF,Abdallah Nasib,64.0,3.0,Al-Zawraa,,32.0
+Jordan,4,DEF,Husam Abu Dahab,17.0,0.0,Al-Faisaly,,26.0
+Jordan,5,DEF,Yazan Al-Arab,79.0,3.0,FC Seoul,,30.0
+Jordan,6,MID,Amer Jamous,18.0,1.0,Al-Zawraa,,23.0
+Jordan,7,FWD,Mohammad Abu Zrayq,40.0,5.0,Raja Casablanca,,28.0
+Jordan,8,MID,Noor Al-Rawabdeh,67.0,3.0,Selangor,,29.0
+Jordan,9,FWD,Ali Olwan,65.0,29.0,Al-Sailiya,,26.0
+Jordan,10,FWD,Musa Al-Taamari,91.0,24.0,Rennes,,29.0
+Jordan,11,FWD,Odeh Al-Fakhouri,9.0,1.0,Pyramids,,20.0
+Jordan,12,GK,Nour Bani Attiah,4.0,0.0,Al-Faisaly,,33.0
+Jordan,13,FWD,Mahmoud Al-Mardi,88.0,9.0,Al-Hussein,,32.0
+Jordan,14,MID,Rajaei Ayed,72.0,0.0,Al-Hussein,,32.0
+Jordan,15,MID,Ibrahim Sadeh,56.0,3.0,Al-Karma,,26.0
+Jordan,16,DEF,Mo Abualnadi,17.0,0.0,Selangor,,25.0
+Jordan,17,DEF,Salim Obaid,10.0,0.0,Al-Hussein,,34.0
+Jordan,18,FWD,Ibrahim Sabra,9.0,1.0,Lokomotiva Zagreb,,20.0
+Jordan,19,DEF,Saed Al-Rosan,20.0,2.0,Al-Hussein,,29.0
+Jordan,20,MID,Mohannad Abu Taha,28.0,1.0,Al-Quwa Al-Jawiya,,23.0
+Jordan,21,MID,Nizar Al-Rashdan,46.0,4.0,Qatar SC,,27.0
+Jordan,22,GK,Abdallah Al-Fakhouri,11.0,0.0,Al-Wehdat,,26.0
+Jordan,23,DEF,Ihsan Haddad,91.0,2.0,Al-Hussein,,32.0
+Jordan,24,FWD,Ali Azaizeh,3.0,0.0,Al-Shabab,,22.0
+Jordan,25,MID,Mohammad Al-Dawoud,12.0,1.0,Al-Wehdat,,34.0
+Jordan,26,DEF,Anas Badawi,1.0,0.0,Al-Faisaly,,28.0
+Mexico,1,GK,Raúl Rangel,13.0,0.0,Guadalajara,,26.0
+Mexico,2,DEF,Jorge Sánchez,58.0,3.0,PAOK,,28.0
+Mexico,3,DEF,César Montes,66.0,4.0,Lokomotiv Moscow,,29.0
+Mexico,4,DEF,Edson Álvarez,97.0,7.0,Fenerbahçe,,28.0
+Mexico,5,DEF,Johan Vásquez,45.0,2.0,Genoa,,27.0
+Mexico,6,MID,Érik Lira,24.0,0.0,Cruz Azul,,26.0
+Mexico,7,MID,Luis Romo,62.0,4.0,Guadalajara,,31.0
+Mexico,8,MID,Álvaro Fidalgo,3.0,0.0,Real Betis,,29.0
+Mexico,9,FWD,Raúl Jiménez,123.0,44.0,Fulham,,35.0
+Mexico,10,FWD,Alexis Vega,51.0,7.0,Toluca,,28.0
+Mexico,11,FWD,Santiago Giménez,47.0,6.0,Milan,,25.0
+Mexico,12,GK,Carlos Acevedo,7.0,0.0,Santos Laguna,,30.0
+Mexico,13,GK,Guillermo Ochoa,152.0,0.0,AEL Limassol,,40.0
+Mexico,14,FWD,Armando González,7.0,1.0,Guadalajara,,23.0
+Mexico,15,DEF,Israel Reyes,33.0,2.0,América,,26.0
+Mexico,16,FWD,Julián Quiñones,21.0,2.0,Al-Qadsiah,,29.0
+Mexico,17,MID,Orbelín Pineda,91.0,12.0,AEK Athens,,30.0
+Mexico,18,MID,Obed Vargas,6.0,0.0,Atlético Madrid,,20.0
+Mexico,19,MID,Gilberto Mora,7.0,0.0,Tijuana,,17.0
+Mexico,20,DEF,Mateo Chávez,9.0,0.0,AZ,,22.0
+Mexico,21,FWD,César Huerta,26.0,3.0,Anderlecht,,25.0
+Mexico,22,FWD,Guillermo Martínez,11.0,3.0,UNAM,,31.0
+Mexico,23,DEF,Jesús Gallardo,120.0,3.0,Toluca,,31.0
+Mexico,24,MID,Luis Chávez,44.0,4.0,Dynamo Moscow,,30.0
+Mexico,25,FWD,Roberto Alvarado,66.0,5.0,Guadalajara,,27.0
+Mexico,26,MID,Brian Gutiérrez,6.0,2.0,Guadalajara,,22.0
+Morocco,1,GK,Yassine Bounou,89.0,0.0,Al-Hilal,,35.0
+Morocco,2,DEF,Achraf Hakimi,95.0,11.0,Paris Saint-Germain,,27.0
+Morocco,3,DEF,Noussair Mazraoui,43.0,2.0,Manchester United,,28.0
+Morocco,4,MID,Sofyan Amrabat,73.0,0.0,Real Betis,,29.0
+Morocco,5,DEF,Nayef Aguerd,64.0,2.0,Marseille,,30.0
+Morocco,6,MID,Ayyoub Bouaddi,1.0,0.0,Lille,,18.0
+Morocco,7,MID,Chemsdine Talbi,5.0,0.0,Sunderland,,21.0
+Morocco,8,MID,Azzedine Ounahi,47.0,9.0,Girona,,26.0
+Morocco,9,FWD,Soufiane Rahimi,35.0,11.0,Al-Ain,,30.0
+Morocco,10,FWD,Brahim Díaz,24.0,13.0,Real Madrid,,26.0
+Morocco,11,MID,Ismael Saibari,28.0,7.0,PSV Eindhoven,,25.0
+Morocco,12,GK,Munir Mohamedi,51.0,0.0,RS Berkane,,37.0
+Morocco,13,DEF,Zakaria El Ouahdi,2.0,0.0,Genk,,24.0
+Morocco,14,DEF,Issa Diop,2.0,0.0,Fulham,,29.0
+Morocco,15,MID,Samir El Mourabet,2.0,0.0,Strasbourg,,20.0
+Morocco,16,MID,Gessime Yassine,3.0,0.0,Strasbourg,,20.0
+Morocco,17,FWD,Abde Ezzalzouli,35.0,2.0,Real Betis,,24.0
+Morocco,18,DEF,Chadi Riad,4.0,1.0,Crystal Palace,,22.0
+Morocco,19,DEF,Youssef Belammari,16.0,0.0,Al Ahly,,27.0
+Morocco,20,FWD,Ayoub El Kaabi,57.0,22.0,Olympiacos,,32.0
+Morocco,21,FWD,Ayoube Amaimouni,0.0,0.0,Eintracht Frankfurt,,21.0
+Morocco,22,GK,Ahmed Reda Tagnaouti,3.0,0.0,AS FAR,,30.0
+Morocco,23,MID,Bilal El Khannouss,35.0,3.0,VfB Stuttgart,,22.0
+Morocco,24,MID,Neil El Aynaoui,15.0,2.0,Roma,,24.0
+Morocco,25,DEF,Redouane Halhal,1.0,0.0,Mechelen,,23.0
+Morocco,26,DEF,Anass Salah-Eddine,8.0,0.0,PSV Eindhoven,,24.0
+Netherlands,1,GK,Bart Verbruggen,27.0,0.0,Brighton & Hove Albion,,23.0
+Netherlands,2,DEF,Jurriën Timber,23.0,0.0,Arsenal,,24.0
+Netherlands,3,MID,Marten de Roon,42.0,1.0,Atalanta,,35.0
+Netherlands,4,DEF,Virgil van Dijk,90.0,12.0,Liverpool,,34.0
+Netherlands,5,DEF,Nathan Aké,58.0,5.0,Manchester City,,31.0
+Netherlands,6,DEF,Jan Paul van Hecke,10.0,0.0,Brighton & Hove Albion,,26.0
+Netherlands,7,MID,Justin Kluivert,11.0,0.0,Bournemouth,,27.0
+Netherlands,8,MID,Ryan Gravenberch,25.0,1.0,Liverpool,,24.0
+Netherlands,9,FWD,Wout Weghorst,51.0,14.0,Ajax,,33.0
+Netherlands,10,FWD,Memphis Depay,108.0,55.0,Corinthians,,32.0
+Netherlands,11,FWD,Cody Gakpo,48.0,19.0,Liverpool,,27.0
+Netherlands,12,DEF,Mats Wieffer,14.0,1.0,Brighton & Hove Albion,,26.0
+Netherlands,13,GK,Robin Roefs,0.0,0.0,Sunderland,,23.0
+Netherlands,14,MID,Tijjani Reijnders,30.0,7.0,Manchester City,,27.0
+Netherlands,15,DEF,Micky van de Ven,19.0,1.0,Tottenham Hotspur,,25.0
+Netherlands,16,MID,Guus Til,6.0,1.0,PSV Eindhoven,,28.0
+Netherlands,17,FWD,Noa Lang,15.0,3.0,Galatasaray,,26.0
+Netherlands,18,FWD,Donyell Malen,51.0,13.0,Roma,,27.0
+Netherlands,19,FWD,Brian Brobbey,10.0,1.0,Sunderland,,24.0
+Netherlands,20,MID,Teun Koopmeiners,27.0,3.0,Juventus,,28.0
+Netherlands,21,MID,Frenkie de Jong,64.0,2.0,Barcelona,,29.0
+Netherlands,22,DEF,Denzel Dumfries,71.0,11.0,Inter Milan,,30.0
+Netherlands,23,GK,Mark Flekken,11.0,0.0,Bayer Leverkusen,,32.0
+Netherlands,24,FWD,Crysencio Summerville,0.0,0.0,West Ham United,,24.0
+Netherlands,25,DEF,Jorrel Hato,7.0,0.0,Chelsea,,20.0
+Netherlands,26,MID,Quinten Timber,10.0,1.0,Marseille,,24.0
+New Zealand,1,GK,Max Crocombe,22.0,0.0,Millwall,,32.0
+New Zealand,2,DEF,Tim Payne,49.0,3.0,Wellington Phoenix,,32.0
+New Zealand,3,DEF,Francis de Vries,18.0,1.0,Auckland FC,,31.0
+New Zealand,4,DEF,Tyler Bindon,23.0,3.0,Sheffield United,,21.0
+New Zealand,5,DEF,Michael Boxall,61.0,1.0,Minnesota United FC,,37.0
+New Zealand,6,MID,Joe Bell,31.0,1.0,Viking,,27.0
+New Zealand,7,MID,Matthew Garbett,35.0,5.0,Peterborough United,,24.0
+New Zealand,8,MID,Marko Stamenić,37.0,3.0,Swansea City,,24.0
+New Zealand,9,FWD,Chris Wood,88.0,45.0,Nottingham Forest,,34.0
+New Zealand,10,MID,Sarpreet Singh,26.0,3.0,Wellington Phoenix,,27.0
+New Zealand,11,MID,Elijah Just,42.0,9.0,Motherwell,,26.0
+New Zealand,12,GK,Alex Paulsen,6.0,0.0,Lechia Gdańsk,,23.0
+New Zealand,13,DEF,Liberato Cacace,35.0,1.0,Wrexham,,25.0
+New Zealand,14,MID,Alex Rufer,24.0,0.0,Wellington Phoenix,,29.0
+New Zealand,15,DEF,Nando Pijnaker,23.0,0.0,Auckland FC,,27.0
+New Zealand,16,DEF,Finn Surman,17.0,2.0,Portland Timbers,,22.0
+New Zealand,17,FWD,Kosta Barbarouses,74.0,10.0,Western Sydney Wanderers,,36.0
+New Zealand,18,FWD,Ben Waine,30.0,9.0,Port Vale,,25.0
+New Zealand,19,MID,Ben Old,22.0,2.0,Saint-Étienne,,23.0
+New Zealand,20,MID,Callum McCowatt,30.0,4.0,Silkeborg,,27.0
+New Zealand,21,FWD,Jesse Randall,9.0,2.0,Auckland FC,,23.0
+New Zealand,22,GK,Michael Woud,6.0,0.0,Auckland FC,,27.0
+New Zealand,23,MID,Ryan Thomas,25.0,3.0,PEC Zwolle,,31.0
+New Zealand,24,DEF,Callan Elliot,9.0,0.0,Auckland FC,,26.0
+New Zealand,25,MID,Lachlan Bayliss,2.0,0.0,Newcastle Jets,,23.0
+New Zealand,26,DEF,Tommy Smith,56.0,2.0,Braintree Town,,36.0
+Norway,1,GK,Ørjan Nyland,70.0,0.0,Sevilla,,35.0
+Norway,2,MID,Morten Thorsby,31.0,0.0,Cremonese,,30.0
+Norway,3,DEF,Kristoffer Ajer,51.0,2.0,Brentford,,28.0
+Norway,4,DEF,Leo Østigård,37.0,1.0,Genoa,,26.0
+Norway,5,DEF,David Møller Wolfe,21.0,1.0,Wolverhampton Wanderers,,24.0
+Norway,6,MID,Patrick Berg,42.0,0.0,Bodø/Glimt,,28.0
+Norway,7,FWD,Alexander Sørloth,71.0,26.0,Atlético Madrid,,30.0
+Norway,8,MID,Sander Berge,65.0,1.0,Fulham,,28.0
+Norway,9,FWD,Erling Haaland,49.0,55.0,Manchester City,,25.0
+Norway,10,MID,Martin Ødegaard,67.0,4.0,Arsenal,,27.0
+Norway,11,FWD,Jørgen Strand Larsen,27.0,6.0,Crystal Palace,,26.0
+Norway,12,GK,Sander Tangvik,0.0,0.0,Hamburger SV,,23.0
+Norway,13,GK,Egil Selvik,6.0,0.0,Watford,,28.0
+Norway,14,MID,Fredrik Aursnes,21.0,1.0,Benfica,,30.0
+Norway,15,DEF,Fredrik André Bjørkan,20.0,1.0,Bodø/Glimt,,27.0
+Norway,16,DEF,Marcus Holmgren Pedersen,32.0,0.0,Torino,,25.0
+Norway,17,DEF,Torbjørn Heggem,14.0,0.0,Bologna,,27.0
+Norway,18,MID,Kristian Thorstvedt,36.0,4.0,Sassuolo,,27.0
+Norway,19,MID,Thelo Aasgaard,7.0,5.0,Rangers,,24.0
+Norway,20,FWD,Antonio Nusa,23.0,8.0,RB Leipzig,,21.0
+Norway,21,MID,Andreas Schjelderup,11.0,1.0,Benfica,,22.0
+Norway,22,MID,Oscar Bobb,19.0,2.0,Fulham,,22.0
+Norway,23,MID,Jens Petter Hauge,15.0,1.0,Bodø/Glimt,,26.0
+Norway,24,DEF,Sondre Langås,3.0,0.0,Derby County,,25.0
+Norway,25,DEF,Henrik Falchener,1.0,0.0,Viking,,23.0
+Norway,26,FWD,Julian Ryerson,42.0,1.0,Borussia Dortmund,,28.0
+Panama,1,GK,Luis Mejía,56.0,0.0,Nacional,,35.0
+Panama,2,DEF,César Blackman,38.0,3.0,Slovan Bratislava,,28.0
+Panama,3,DEF,José Córdoba,31.0,1.0,Norwich City,,25.0
+Panama,4,DEF,Fidel Escobar,97.0,4.0,Saprissa,,31.0
+Panama,5,DEF,Edgardo Fariña,16.0,0.0,Pari Nizhny Novgorod,,24.0
+Panama,6,MID,Cristian Martínez,64.0,2.0,Ironi Kiryat Shmona,,29.0
+Panama,7,MID,José Luis Rodríguez,68.0,8.0,Juárez,,27.0
+Panama,8,MID,Adalberto Carrasquilla,73.0,3.0,UNAM,,27.0
+Panama,9,FWD,Tomás Rodríguez,12.0,3.0,Saprissa,,27.0
+Panama,10,MID,Ismael Díaz,55.0,17.0,León,,29.0
+Panama,11,MID,Yoel Bárcenas,102.0,10.0,Mazatlán,,32.0
+Panama,12,GK,César Samudio,4.0,0.0,Marathón,,32.0
+Panama,13,DEF,Jiovany Ramos,21.0,1.0,Puerto Cabello,,29.0
+Panama,14,DEF,Carlos Harvey,26.0,3.0,Minnesota United FC,,26.0
+Panama,15,DEF,Eric Davis,105.0,9.0,Plaza Amador,,35.0
+Panama,16,DEF,Andrés Andrade,48.0,1.0,LASK,,27.0
+Panama,17,FWD,José Fajardo,66.0,17.0,Universidad Católica,,32.0
+Panama,18,FWD,Cecilio Waterman,53.0,14.0,Universidad de Concepción,,35.0
+Panama,19,MID,Alberto Quintero,140.0,7.0,Plaza Amador,,38.0
+Panama,20,MID,Aníbal Godoy,159.0,4.0,San Diego FC,,36.0
+Panama,21,MID,César Yanis,55.0,5.0,Cobresal,,30.0
+Panama,22,GK,Orlando Mosquera,47.0,0.0,Al-Fayha,,31.0
+Panama,23,DEF,Michael Amir Murillo,92.0,9.0,Beşiktaş,,30.0
+Panama,24,FWD,Azarias Londoño,10.0,0.0,Universidad Católica,,24.0
+Panama,25,DEF,Roderick Miller,49.0,2.0,Turan Tovuz,,34.0
+Panama,26,DEF,Jorge Gutiérrez,17.0,0.0,Deportivo La Guaira,,27.0
+Paraguay,1,GK,Gatito Fernández,30.0,0.0,Cerro Porteño,,38.0
+Paraguay,2,DEF,Gustavo Velázquez,12.0,1.0,Cerro Porteño,,35.0
+Paraguay,3,DEF,Omar Alderete,35.0,3.0,Sunderland,,29.0
+Paraguay,4,DEF,Juan José Cáceres,16.0,0.0,Dynamo Moscow,,26.0
+Paraguay,5,DEF,Fabián Balbuena,47.0,2.0,Grêmio,,34.0
+Paraguay,6,DEF,Júnior Alonso,70.0,3.0,Atlético Mineiro,,33.0
+Paraguay,7,MID,Ramón Sosa,28.0,1.0,Palmeiras,,26.0
+Paraguay,8,MID,Diego Gómez,23.0,3.0,Brighton & Hove Albion,,23.0
+Paraguay,9,FWD,Antonio Sanabria,47.0,7.0,Cremonese,,30.0
+Paraguay,10,MID,Miguel Almirón,75.0,9.0,Atlanta United FC,,32.0
+Paraguay,11,MID,Maurício,2.0,0.0,Palmeiras,,24.0
+Paraguay,12,GK,Orlando Gill,5.0,0.0,San Lorenzo,,26.0
+Paraguay,13,DEF,José Canale,1.0,0.0,Lanús,,29.0
+Paraguay,14,MID,Andrés Cubas,32.0,0.0,Vancouver Whitecaps FC,,30.0
+Paraguay,15,DEF,Gustavo Gómez,88.0,4.0,Palmeiras,,33.0
+Paraguay,16,MID,Damián Bobadilla,19.0,1.0,São Paulo,,24.0
+Paraguay,17,FWD,Kaku,32.0,5.0,Al-Ain,,31.0
+Paraguay,18,FWD,Álex Arce,14.0,1.0,Independiente Rivadavia,,30.0
+Paraguay,19,FWD,Julio Enciso,31.0,4.0,Strasbourg,,22.0
+Paraguay,20,MID,Braian Ojeda,16.0,0.0,Orlando City SC,,25.0
+Paraguay,21,FWD,Gabriel Ávalos,22.0,2.0,Independiente,,35.0
+Paraguay,22,GK,Gastón Olveira,1.0,0.0,Olimpia,,33.0
+Paraguay,23,MID,Matías Galarza,14.0,2.0,Atlanta United FC,,24.0
+Paraguay,24,MID,Gustavo Caballero,2.0,1.0,Portsmouth,,24.0
+Paraguay,25,FWD,Isidro Pitta,5.0,0.0,Red Bull Bragantino,,26.0
+Paraguay,26,DEF,Alexandro Maidana,1.0,0.0,Talleres,,20.0
+Portugal,1,GK,Diogo Costa,42.0,0.0,Porto,,26.0
+Portugal,2,DEF,Nélson Semedo,48.0,0.0,Fenerbahçe,,32.0
+Portugal,3,DEF,Rúben Dias,74.0,3.0,Manchester City,,29.0
+Portugal,4,DEF,Tomás Araújo,3.0,0.0,Benfica,,24.0
+Portugal,5,DEF,Diogo Dalot,33.0,3.0,Manchester United,,27.0
+Portugal,6,MID,Matheus Nunes,19.0,2.0,Manchester City,,27.0
+Portugal,7,FWD,Cristiano Ronaldo,226.0,143.0,Al-Nassr,,41.0
+Portugal,8,MID,Bruno Fernandes,87.0,28.0,Manchester United,,31.0
+Portugal,9,FWD,Gonçalo Ramos,24.0,10.0,Paris Saint-Germain,,24.0
+Portugal,10,MID,Bernardo Silva,107.0,14.0,Manchester City,,31.0
+Portugal,11,FWD,João Félix,52.0,12.0,Al-Nassr,,26.0
+Portugal,12,GK,José Sá,4.0,0.0,Wolverhampton Wanderers,,33.0
+Portugal,13,DEF,Renato Veiga,11.0,1.0,Villarreal,,22.0
+Portugal,14,DEF,Gonçalo Inácio,20.0,2.0,Sporting CP,,24.0
+Portugal,15,MID,João Neves,21.0,3.0,Paris Saint-Germain,,21.0
+Portugal,16,FWD,Francisco Trincão,17.0,3.0,Sporting CP,,26.0
+Portugal,17,FWD,Rafael Leão,43.0,5.0,Milan,,27.0
+Portugal,18,FWD,Pedro Neto,23.0,2.0,Chelsea,,26.0
+Portugal,19,FWD,Gonçalo Guedes,33.0,7.0,Real Sociedad,,29.0
+Portugal,20,DEF,João Cancelo,66.0,12.0,Barcelona,,32.0
+Portugal,21,MID,Rúben Neves,65.0,1.0,Al-Hilal,,29.0
+Portugal,22,GK,Rui Silva,2.0,0.0,Sporting CP,,32.0
+Portugal,23,MID,Vitinha,37.0,0.0,Paris Saint-Germain,,26.0
+Portugal,24,DEF,Samú Costa,4.0,0.0,Mallorca,,25.0
+Portugal,25,DEF,Nuno Mendes,43.0,1.0,Paris Saint-Germain,,23.0
+Portugal,26,FWD,Francisco Conceição,15.0,3.0,Juventus,,23.0
+Qatar,1,GK,Mahmud Abunada,4.0,0.0,Al-Rayyan,,26.0
+Qatar,2,DEF,Pedro Miguel,98.0,3.0,Al-Sadd,,35.0
+Qatar,3,DEF,Lucas Mendes,25.0,1.0,Al-Wakrah,,35.0
+Qatar,4,DEF,Issa Laye,3.0,0.0,Al-Arabi,,28.0
+Qatar,5,DEF,Jassem Gaber,31.0,1.0,Al-Rayyan,,24.0
+Qatar,6,MID,Abdulaziz Hatem,117.0,11.0,Al-Rayyan,,36.0
+Qatar,7,FWD,Ahmed Alaaeldin,67.0,9.0,Al-Rayyan,,33.0
+Qatar,8,FWD,Edmilson Junior,15.0,0.0,Al-Duhail,,31.0
+Qatar,9,FWD,Mohammed Muntari,67.0,16.0,Al-Gharafa,,32.0
+Qatar,10,FWD,Hassan Al-Haydos,185.0,41.0,Al-Sadd,,35.0
+Qatar,11,FWD,Akram Afif,124.0,39.0,Al-Sadd,,29.0
+Qatar,12,MID,Karim Boudiaf,117.0,5.0,Al-Duhail,,35.0
+Qatar,13,DEF,Ayoub Al-Oui,5.0,0.0,Al-Gharafa,,21.0
+Qatar,14,DEF,Homam Ahmed,67.0,3.0,Cultural Leonesa,,26.0
+Qatar,15,FWD,Yusuf Abdurisag,38.0,3.0,Al-Wakrah,,26.0
+Qatar,16,DEF,Boualem Khoukhi,115.0,20.0,Al-Sadd,,35.0
+Qatar,17,MID,Ahmed Al-Ganehi,13.0,1.0,Al-Gharafa,,25.0
+Qatar,18,DEF,Sultan Al-Brake,16.0,0.0,Al-Duhail,,30.0
+Qatar,19,FWD,Almoez Ali,115.0,55.0,Al-Duhail,,29.0
+Qatar,20,MID,Ahmed Fathy,47.0,0.0,Al-Arabi,,33.0
+Qatar,21,GK,Salah Zakaria,8.0,0.0,Al-Duhail,,27.0
+Qatar,22,GK,Meshaal Barsham,52.0,0.0,Al-Sadd,,28.0
+Qatar,23,MID,Assim Madibo,50.0,0.0,Al-Wakrah,,29.0
+Qatar,24,FWD,Tahsin Jamshid,2.0,0.0,Al-Duhail,,19.0
+Qatar,25,DEF,Al-Hashmi Al-Hussain,7.0,0.0,Al-Arabi,,22.0
+Qatar,26,FWD,Mohamed Manai,9.0,0.0,Al-Shamal,,23.0
+Saudi Arabia,1,GK,Nawaf Al-Aqidi,22.0,0.0,Al-Nassr,,26.0
+Saudi Arabia,2,DEF,Ali Majrashi,20.0,0.0,Al-Ahli,,26.0
+Saudi Arabia,3,DEF,Ali Lajami,20.0,1.0,Al-Hilal,,30.0
+Saudi Arabia,4,DEF,Abdulelah Al-Amri,41.0,1.0,Al-Nassr,,29.0
+Saudi Arabia,5,DEF,Hassan Al-Tambakti,51.0,0.0,Al-Hilal,,27.0
+Saudi Arabia,6,MID,Nasser Al-Dawsari,42.0,0.0,Al-Hilal,,27.0
+Saudi Arabia,7,MID,Musab Al-Juwayr,33.0,6.0,Al-Qadsiah,,22.0
+Saudi Arabia,8,FWD,Ayman Yahya,25.0,0.0,Al-Nassr,,25.0
+Saudi Arabia,9,FWD,Firas Al-Buraikan,69.0,15.0,Al-Ahli,,26.0
+Saudi Arabia,10,FWD,Salem Al-Dawsari,108.0,26.0,Al-Hilal,,34.0
+Saudi Arabia,11,FWD,Saleh Al-Shehri,55.0,18.0,Al-Ittihad,,32.0
+Saudi Arabia,12,DEF,Saud Abdulhamid,53.0,1.0,Lens,,26.0
+Saudi Arabia,13,DEF,Nawaf Boushal,24.0,0.0,Al-Nassr,,26.0
+Saudi Arabia,14,DEF,Hassan Kadesh,19.0,2.0,Al-Ittihad,,33.0
+Saudi Arabia,15,MID,Abdullah Al-Khaibari,38.0,0.0,Al-Nassr,,29.0
+Saudi Arabia,16,MID,Ziyad Al-Johani,11.0,0.0,Al-Ahli,,24.0
+Saudi Arabia,17,FWD,Khalid Al-Ghannam,5.0,0.0,Al-Ettifaq,,25.0
+Saudi Arabia,18,MID,Alaa Al-Hejji,1.0,0.0,Neom,,30.0
+Saudi Arabia,19,FWD,Abdullah Al-Hamdan,48.0,11.0,Al-Nassr,,26.0
+Saudi Arabia,20,FWD,Sultan Mandash,5.0,1.0,Al-Hilal,,31.0
+Saudi Arabia,21,GK,Mohammed Al-Owais,63.0,0.0,Al-Ula,,34.0
+Saudi Arabia,22,GK,Ahmed Al-Kassar,8.0,0.0,Al-Qadsiah,,35.0
+Saudi Arabia,23,MID,Mohamed Kanno,75.0,8.0,Al-Hilal,,31.0
+Saudi Arabia,24,DEF,Moteb Al-Harbi,11.0,0.0,Al-Hilal,,26.0
+Saudi Arabia,25,DEF,Jehad Thakri,6.0,0.0,Al-Qadsiah,,24.0
+Saudi Arabia,26,DEF,Mohammed Abu Al-Shamat,5.0,0.0,Al-Qadsiah,,23.0
+Scotland,1,GK,Angus Gunn,21.0,0.0,Nottingham Forest,,30.0
+Scotland,2,DEF,Aaron Hickey,20.0,0.0,Brentford,,24.0
+Scotland,3,DEF,Andy Robertson,93.0,4.0,Liverpool,,32.0
+Scotland,4,MID,Scott McTominay,69.0,14.0,Napoli,,29.0
+Scotland,5,DEF,Grant Hanley,67.0,2.0,Hibernian,,34.0
+Scotland,6,DEF,Kieran Tierney,55.0,2.0,Celtic,,29.0
+Scotland,7,MID,John McGinn,85.0,20.0,Aston Villa,,31.0
+Scotland,8,MID,Tyler Fletcher,1.0,0.0,Manchester United,,19.0
+Scotland,9,FWD,Lyndon Dykes,51.0,10.0,Charlton Athletic,,30.0
+Scotland,10,FWD,Ché Adams,46.0,11.0,Torino,,29.0
+Scotland,11,MID,Ryan Christie,67.0,10.0,Bournemouth,,31.0
+Scotland,12,GK,Liam Kelly,3.0,0.0,Rangers,,30.0
+Scotland,13,DEF,Jack Hendry,37.0,3.0,Al-Ettifaq,,31.0
+Scotland,14,FWD,Ross Stewart,2.0,0.0,Southampton,,29.0
+Scotland,15,DEF,John Souttar,23.0,2.0,Rangers,,29.0
+Scotland,16,DEF,Dominic Hyam,3.0,0.0,Wrexham,,30.0
+Scotland,17,FWD,Ben Gannon-Doak,13.0,1.0,Bournemouth,,20.0
+Scotland,18,FWD,George Hirst,9.0,1.0,Ipswich Town,,27.0
+Scotland,19,MID,Lewis Ferguson,23.0,1.0,Bologna,,26.0
+Scotland,20,FWD,Lawrence Shankland,19.0,6.0,Heart of Midlothian,,30.0
+Scotland,21,GK,Craig Gordon,84.0,0.0,Heart of Midlothian,,43.0
+Scotland,22,DEF,Nathan Patterson,26.0,1.0,Everton,,24.0
+Scotland,23,MID,Kenny McLean,57.0,3.0,Norwich City,,34.0
+Scotland,24,DEF,Anthony Ralston,26.0,1.0,Celtic,,27.0
+Scotland,25,FWD,Findlay Curtis,2.0,1.0,Kilmarnock,,20.0
+Scotland,26,DEF,Scott McKenna,50.0,1.0,Dinamo Zagreb,,29.0
+Senegal,1,GK,Yehvann Diouf,2.0,0.0,Nice,,26.0
+Senegal,2,DEF,Mamadou Sarr,7.0,0.0,Chelsea,,20.0
+Senegal,3,DEF,Kalidou Koulibaly,102.0,2.0,Al-Hilal,,34.0
+Senegal,4,DEF,Abdoulaye Seck,22.0,4.0,Maccabi Haifa,,34.0
+Senegal,5,MID,Idrissa Gueye,130.0,7.0,Everton,,36.0
+Senegal,6,MID,Pathé Ciss,29.0,0.0,Rayo Vallecano,,32.0
+Senegal,7,FWD,Assane Diao,5.0,0.0,Como,,20.0
+Senegal,8,MID,Lamine Camara,32.0,7.0,Monaco,,22.0
+Senegal,9,FWD,Bamba Dieng,22.0,2.0,Lorient,,26.0
+Senegal,10,FWD,Sadio Mané,127.0,55.0,Al-Nassr,,34.0
+Senegal,11,FWD,Nicolas Jackson,32.0,8.0,Bayern Munich,,24.0
+Senegal,12,FWD,Cherif Ndiaye,18.0,4.0,Samsunspor,,30.0
+Senegal,13,FWD,Iliman Ndiaye,39.0,4.0,Everton,,26.0
+Senegal,14,DEF,Ismail Jakobs,29.0,0.0,Galatasaray,,26.0
+Senegal,15,DEF,Krépin Diatta,60.0,2.0,Monaco,,27.0
+Senegal,16,GK,Édouard Mendy,56.0,0.0,Al-Ahli,,34.0
+Senegal,17,MID,Pape Matar Sarr,39.0,4.0,Tottenham Hotspur,,23.0
+Senegal,18,FWD,Ismaïla Sarr,82.0,19.0,Crystal Palace,,28.0
+Senegal,19,DEF,Moussa Niakhaté,30.0,0.0,Lyon,,30.0
+Senegal,20,FWD,Ibrahim Mbaye,10.0,3.0,Paris Saint-Germain,,18.0
+Senegal,21,MID,Habib Diarra,20.0,4.0,Sunderland,,22.0
+Senegal,22,MID,Bara Sapoko Ndiaye,1.0,0.0,Bayern Munich,,18.0
+Senegal,23,GK,Mory Diaw,5.0,0.0,Le Havre,,32.0
+Senegal,24,DEF,Antoine Mendy,6.0,0.0,Nice,,22.0
+Senegal,25,DEF,El Hadji Malick Diouf,19.0,1.0,West Ham United,,21.0
+Senegal,26,MID,Pape Gueye,41.0,5.0,Villarreal,,27.0
+South Africa,1,GK,Ronwen Williams,62.0,0.0,Mamelodi Sundowns,,34.0
+South Africa,2,DEF,Thabang Matuludi,2.0,0.0,Polokwane City,,27.0
+South Africa,3,DEF,Khulumani Ndamane,5.0,0.0,Mamelodi Sundowns,,22.0
+South Africa,4,MID,Teboho Mokoena,51.0,9.0,Mamelodi Sundowns,,29.0
+South Africa,5,MID,Thalente Mbatha,14.0,3.0,Orlando Pirates,,26.0
+South Africa,6,DEF,Aubrey Modiba,44.0,3.0,Mamelodi Sundowns,,30.0
+South Africa,7,FWD,Oswin Appollis,25.0,8.0,Orlando Pirates,,24.0
+South Africa,8,FWD,Tshepang Moremi,9.0,1.0,Orlando Pirates,,25.0
+South Africa,9,FWD,Lyle Foster,26.0,10.0,Burnley,,25.0
+South Africa,10,FWD,Relebohile Mofokeng,12.0,0.0,Orlando Pirates,,21.0
+South Africa,11,MID,Themba Zwane,53.0,12.0,Mamelodi Sundowns,,36.0
+South Africa,12,FWD,Thapelo Maseko,9.0,1.0,AEL Limassol,,22.0
+South Africa,13,MID,Sphephelo Sithole,27.0,1.0,Tondela,,27.0
+South Africa,14,DEF,Mbekezeli Mbokazi,10.0,1.0,Chicago Fire FC,,20.0
+South Africa,15,FWD,Iqraam Rayners,13.0,4.0,Mamelodi Sundowns,,30.0
+South Africa,16,GK,Sipho Chaine,3.0,0.0,Orlando Pirates,,29.0
+South Africa,17,FWD,Evidence Makgopa,26.0,6.0,Orlando Pirates,,26.0
+South Africa,18,DEF,Samukele Kabini,5.0,0.0,Molde,,22.0
+South Africa,19,DEF,Nkosinathi Sibisi,19.0,0.0,Orlando Pirates,,30.0
+South Africa,20,DEF,Khuliso Mudau,32.0,1.0,Mamelodi Sundowns,,31.0
+South Africa,21,DEF,Ime Okon,7.0,1.0,Hannover 96,,22.0
+South Africa,22,GK,Ricardo Goss,4.0,0.0,Siwelele,,32.0
+South Africa,23,MID,Jayden Adams,4.0,0.0,Mamelodi Sundowns,,25.0
+South Africa,24,DEF,Olwethu Makhanya,0.0,0.0,Philadelphia Union,,22.0
+South Africa,25,FWD,Kamogelo Sebelebele,2.0,0.0,Orlando Pirates,,23.0
+South Africa,26,DEF,Bradley Cross,0.0,0.0,Kaizer Chiefs,,25.0
+South Korea,1,GK,Kim Seung-gyu,86.0,0.0,FC Tokyo,,35.0
+South Korea,2,DEF,Lee Han-beom,7.0,0.0,Midtjylland,,23.0
+South Korea,3,MID,Lee Gi-hyuk,2.0,0.0,Gangwon FC,,25.0
+South Korea,4,DEF,Kim Min-jae,78.0,4.0,Bayern Munich,,29.0
+South Korea,5,DEF,Kim Tae-hyeon,7.0,0.0,Kashima Antlers,,25.0
+South Korea,6,MID,Hwang In-beom,72.0,6.0,Feyenoord,,29.0
+South Korea,7,FWD,Son Heung-min,143.0,56.0,Los Angeles FC,,33.0
+South Korea,8,MID,Paik Seung-ho,26.0,3.0,Birmingham City,,29.0
+South Korea,9,FWD,Cho Gue-sung,43.0,12.0,Midtjylland,,28.0
+South Korea,10,MID,Lee Jae-sung,104.0,15.0,Mainz 05,,33.0
+South Korea,11,MID,Hwang Hee-chan,78.0,17.0,Wolverhampton Wanderers,,30.0
+South Korea,12,GK,Song Bum-keun,2.0,0.0,Jeonbuk Hyundai Motors,,28.0
+South Korea,13,DEF,Lee Tae-seok,14.0,1.0,Austria Wien,,23.0
+South Korea,14,DEF,Cho Wi-je,0.0,0.0,Jeonbuk Hyundai Motors,,24.0
+South Korea,15,DEF,Kim Moon-hwan,35.0,0.0,Daejeon Hana Citizen,,30.0
+South Korea,16,DEF,Park Jin-seob,13.0,1.0,Zhejiang,,30.0
+South Korea,17,MID,Bae Jun-ho,13.0,2.0,Stoke City,,22.0
+South Korea,18,FWD,Oh Hyeon-gyu,26.0,6.0,Beşiktaş,,25.0
+South Korea,19,MID,Lee Kang-in,46.0,11.0,Paris Saint-Germain,,25.0
+South Korea,20,MID,Yang Hyun-jun,8.0,0.0,Celtic,,24.0
+South Korea,21,GK,Jo Hyeon-woo,48.0,0.0,Ulsan HD,,34.0
+South Korea,22,DEF,Seol Young-woo,33.0,0.0,Red Star Belgrade,,27.0
+South Korea,23,DEF,Jens Castrop,6.0,0.0,Borussia Mönchengladbach,,22.0
+South Korea,24,MID,Kim Jin-gyu,21.0,3.0,Jeonbuk Hyundai Motors,,29.0
+South Korea,25,MID,Eom Ji-sung,9.0,2.0,Swansea City,,24.0
+South Korea,26,MID,Lee Dong-gyeong,17.0,3.0,Ulsan HD,,28.0
+Spain,1,GK,David Raya,12.0,0.0,Arsenal,,30.0
+Spain,2,DEF,Marc Pubill,0.0,0.0,Atlético Madrid,,22.0
+Spain,3,DEF,Álex Grimaldo,12.0,0.0,Bayer Leverkusen,,30.0
+Spain,4,DEF,Eric García,19.0,0.0,Barcelona,,25.0
+Spain,5,DEF,Marcos Llorente,23.0,0.0,Atlético Madrid,,31.0
+Spain,6,MID,Mikel Merino,41.0,10.0,Arsenal,,29.0
+Spain,7,FWD,Ferran Torres,55.0,23.0,Barcelona,,26.0
+Spain,8,MID,Fabián Ruiz,41.0,6.0,Paris Saint-Germain,,30.0
+Spain,9,MID,Gavi,28.0,5.0,Barcelona,,21.0
+Spain,10,FWD,Dani Olmo,48.0,12.0,Barcelona,,28.0
+Spain,11,FWD,Yéremy Pino,21.0,4.0,Crystal Palace,,23.0
+Spain,12,DEF,Pedro Porro,16.0,0.0,Tottenham Hotspur,,26.0
+Spain,13,GK,Joan Garcia,1.0,0.0,Barcelona,,25.0
+Spain,14,DEF,Aymeric Laporte,44.0,2.0,Athletic Bilbao,,32.0
+Spain,15,MID,Álex Baena,15.0,2.0,Atlético Madrid,,24.0
+Spain,16,MID,Rodri,61.0,4.0,Manchester City,,29.0
+Spain,17,FWD,Nico Williams,30.0,6.0,Athletic Bilbao,,23.0
+Spain,18,MID,Martín Zubimendi,25.0,3.0,Arsenal,,27.0
+Spain,19,FWD,Lamine Yamal,25.0,6.0,Barcelona,,18.0
+Spain,20,MID,Pedri,40.0,5.0,Barcelona,,23.0
+Spain,21,FWD,Mikel Oyarzabal,52.0,24.0,Real Sociedad,,29.0
+Spain,22,DEF,Pau Cubarsí,11.0,0.0,Barcelona,,19.0
+Spain,23,GK,Unai Simón,57.0,0.0,Athletic Bilbao,,29.0
+Spain,24,DEF,Marc Cucurella,23.0,1.0,Chelsea,,27.0
+Spain,25,FWD,Víctor Muñoz,2.0,1.0,Osasuna,,22.0
+Spain,26,FWD,Borja Iglesias,6.0,0.0,Celta Vigo,,33.0
+Sweden,1,GK,Jacob Widell Zetterström,3.0,0.0,Derby County,,27.0
+Sweden,2,DEF,Gustaf Lagerbielke,10.0,2.0,Braga,,26.0
+Sweden,3,DEF,Victor Lindelöf,76.0,3.0,Aston Villa,,31.0
+Sweden,4,DEF,Isak Hien,28.0,0.0,Atalanta,,27.0
+Sweden,5,DEF,Gabriel Gudmundsson,23.0,0.0,Leeds United,,27.0
+Sweden,6,DEF,Herman Johansson,3.0,0.0,FC Dallas,,28.0
+Sweden,7,MID,Lucas Bergvall,9.0,0.0,Tottenham Hotspur,,20.0
+Sweden,8,DEF,Daniel Svensson,12.0,0.0,Borussia Dortmund,,24.0
+Sweden,9,FWD,Alexander Isak,57.0,17.0,Liverpool,,26.0
+Sweden,10,MID,Benjamin Nygren,10.0,3.0,Celtic,,24.0
+Sweden,11,FWD,Anthony Elanga,29.0,6.0,Newcastle United,,24.0
+Sweden,12,GK,Viktor Johansson,12.0,0.0,Stoke City,,27.0
+Sweden,13,MID,Ken Sema,33.0,5.0,Pafos,,32.0
+Sweden,14,DEF,Hjalmar Ekdal,12.0,0.0,Burnley,,27.0
+Sweden,15,DEF,Carl Starfelt,17.0,0.0,Celta Vigo,,31.0
+Sweden,16,MID,Jesper Karlström,24.0,0.0,Udinese,,30.0
+Sweden,17,FWD,Viktor Gyökeres,32.0,19.0,Arsenal,,28.0
+Sweden,18,MID,Yasin Ayari,20.0,3.0,Brighton & Hove Albion,,22.0
+Sweden,19,MID,Mattias Svanberg,40.0,2.0,VfL Wolfsburg,,27.0
+Sweden,20,DEF,Eric Smith,1.0,0.0,FC St. Pauli,,29.0
+Sweden,21,DEF,Alexander Bernhardsson,10.0,0.0,Holstein Kiel,,27.0
+Sweden,22,MID,Besfort Zeneli,7.0,0.0,Union Saint-Gilloise,,23.0
+Sweden,23,GK,Kristoffer Nordfeldt,20.0,0.0,AIK,,36.0
+Sweden,24,DEF,Elliot Stroud,0.0,0.0,Mjällby AIF,,23.0
+Sweden,25,FWD,Gustaf Nilsson,9.0,3.0,Club Brugge,,29.0
+Sweden,26,FWD,Taha Ali,1.0,0.0,Malmö FF,,27.0
+Switzerland,1,GK,Gregor Kobel,20.0,0.0,Borussia Dortmund,,28.0
+Switzerland,2,DEF,Miro Muheim,9.0,0.0,Hamburger SV,,28.0
+Switzerland,3,DEF,Silvan Widmer,59.0,5.0,Mainz 05,,33.0
+Switzerland,4,DEF,Nico Elvedi,66.0,3.0,Borussia Mönchengladbach,,29.0
+Switzerland,5,DEF,Manuel Akanji,80.0,4.0,Inter Milan,,30.0
+Switzerland,6,MID,Denis Zakaria,64.0,3.0,Monaco,,29.0
+Switzerland,7,FWD,Breel Embolo,86.0,24.0,Rennes,,29.0
+Switzerland,8,MID,Remo Freuler,87.0,11.0,Bologna,,34.0
+Switzerland,9,MID,Johan Manzambi,11.0,3.0,SC Freiburg,,20.0
+Switzerland,10,MID,Granit Xhaka,145.0,17.0,Sunderland,,33.0
+Switzerland,11,FWD,Dan Ndoye,30.0,7.0,Nottingham Forest,,25.0
+Switzerland,12,GK,Yvon Mvogo,13.0,0.0,Lorient,,32.0
+Switzerland,13,DEF,Ricardo Rodriguez,137.0,9.0,Real Betis,,33.0
+Switzerland,14,MID,Ardon Jashari,7.0,0.0,Milan,,23.0
+Switzerland,15,MID,Djibril Sow,51.0,0.0,Sevilla,,29.0
+Switzerland,16,FWD,Christian Fassnacht,22.0,5.0,Young Boys,,32.0
+Switzerland,17,FWD,Rubén Vargas,61.0,11.0,Sevilla,,27.0
+Switzerland,18,DEF,Eray Cömert,21.0,0.0,Valencia,,28.0
+Switzerland,19,FWD,Noah Okafor,24.0,2.0,Leeds United,,26.0
+Switzerland,20,MID,Michel Aebischer,39.0,2.0,Pisa,,29.0
+Switzerland,21,GK,Marvin Keller,1.0,0.0,Young Boys,,23.0
+Switzerland,22,MID,Fabian Rieder,27.0,1.0,FC Augsburg,,24.0
+Switzerland,23,FWD,Zeki Amdouni,28.0,11.0,Burnley,,25.0
+Switzerland,24,DEF,Aurèle Amenda,6.0,0.0,Eintracht Frankfurt,,22.0
+Switzerland,25,DEF,Luca Jaquez,3.0,0.0,VfB Stuttgart,,23.0
+Switzerland,26,FWD,Cedric Itten,14.0,5.0,Fortuna Düsseldorf,,29.0
+Tunisia,1,GK,Mouhib Chamakh,2.0,0.0,Club Africain,,24.0
+Tunisia,2,DEF,Ali Abdi,46.0,7.0,Nice,,32.0
+Tunisia,3,DEF,Montassar Talbi,63.0,4.0,Lorient,,28.0
+Tunisia,4,DEF,Omar Rekik,5.0,0.0,Maribor,,24.0
+Tunisia,5,DEF,Adem Arous,1.0,0.0,Kasımpaşa,,21.0
+Tunisia,6,DEF,Dylan Bronn,52.0,2.0,Servette,,30.0
+Tunisia,7,FWD,Elias Achouri,29.0,4.0,Copenhagen,,27.0
+Tunisia,8,FWD,Elias Saad,15.0,4.0,Hannover 96,,26.0
+Tunisia,9,FWD,Hazem Mastouri,18.0,4.0,Dynamo Makhachkala,,28.0
+Tunisia,10,MID,Hannibal Mejbri,45.0,1.0,Burnley,,23.0
+Tunisia,11,MID,Ismaël Gharbi,16.0,2.0,FC Augsburg,,22.0
+Tunisia,12,DEF,Mortadha Ben Ouanes,17.0,0.0,Kasımpaşa,,31.0
+Tunisia,13,MID,Rani Khedira,3.0,0.0,Union Berlin,,32.0
+Tunisia,14,MID,Khalil Ayari,3.0,0.0,Paris Saint-Germain,,21.0
+Tunisia,15,MID,Hadj Mahmoud,8.0,0.0,Lugano,,26.0
+Tunisia,16,GK,Aymen Dahmen,37.0,0.0,CS Sfaxien,,29.0
+Tunisia,17,MID,Ellyes Skhiri,82.0,4.0,Eintracht Frankfurt,,31.0
+Tunisia,18,FWD,Rayan Elloumi,3.0,0.0,Vancouver Whitecaps FC,,18.0
+Tunisia,19,FWD,Firas Chaouat,29.0,6.0,Club Africain,,30.0
+Tunisia,20,DEF,Yan Valery,22.0,0.0,Young Boys,,27.0
+Tunisia,21,DEF,Mohamed Amine Ben Hamida,12.0,0.0,Espérance de Tunis,,30.0
+Tunisia,22,GK,Sabri Ben Hessen,2.0,0.0,Étoile du Sahel,,29.0
+Tunisia,23,DEF,Moutaz Neffati,5.0,0.0,IFK Norrköping,,21.0
+Tunisia,24,DEF,Raed Chikhaoui,0.0,0.0,US Monastir,,22.0
+Tunisia,25,MID,Anis Ben Slimane,40.0,4.0,Norwich City,,25.0
+Tunisia,26,MID,Sebastian Tounekti,11.0,1.0,Celtic,,23.0
+Turkey,1,GK,Mert Günok,37.0,0.0,Fenerbahçe,,37.0
+Turkey,2,DEF,Zeki Çelik,60.0,3.0,Roma,,29.0
+Turkey,3,DEF,Merih Demiral,61.0,6.0,Al-Ahli,,28.0
+Turkey,4,DEF,Çağlar Söyüncü,60.0,2.0,Fenerbahçe,,30.0
+Turkey,5,MID,Salih Özcan,29.0,1.0,Borussia Dortmund,,28.0
+Turkey,6,MID,Orkun Kökçü,49.0,4.0,Beşiktaş,,25.0
+Turkey,7,FWD,Kerem Aktürkoğlu,51.0,15.0,Fenerbahçe,,27.0
+Turkey,8,FWD,Arda Güler,28.0,6.0,Real Madrid,,21.0
+Turkey,9,FWD,Deniz Gül,7.0,2.0,Porto,,21.0
+Turkey,10,MID,Hakan Çalhanoğlu,104.0,22.0,Inter Milan,,32.0
+Turkey,11,FWD,Kenan Yıldız,28.0,5.0,Juventus,,21.0
+Turkey,12,GK,Altay Bayındır,12.0,0.0,Manchester United,,28.0
+Turkey,13,DEF,Eren Elmalı,22.0,0.0,Galatasaray,,25.0
+Turkey,14,DEF,Abdülkerim Bardakcı,26.0,2.0,Galatasaray,,31.0
+Turkey,15,DEF,Ozan Kabak,29.0,2.0,TSG Hoffenheim,,26.0
+Turkey,16,MID,İsmail Yüksek,31.0,1.0,Fenerbahçe,,27.0
+Turkey,17,FWD,İrfan Can Kahveci,46.0,6.0,Kasımpaşa,,30.0
+Turkey,18,DEF,Mert Müldür,44.0,3.0,Fenerbahçe,,27.0
+Turkey,19,FWD,Yunus Akgün,18.0,3.0,Galatasaray,,25.0
+Turkey,20,DEF,Ferdi Kadıoğlu,30.0,2.0,Brighton & Hove Albion,,26.0
+Turkey,21,FWD,Barış Alper Yılmaz,34.0,3.0,Galatasaray,,26.0
+Turkey,22,MID,Kaan Ayhan,73.0,5.0,Galatasaray,,31.0
+Turkey,23,GK,Uğurcan Çakır,38.0,0.0,Galatasaray,,30.0
+Turkey,24,FWD,Oğuz Aydın,10.0,0.0,Fenerbahçe,,25.0
+Turkey,25,DEF,Samet Akaydin,19.0,1.0,Çaykur Rizespor,,32.0
+Turkey,26,FWD,Can Uzun,5.0,1.0,Eintracht Frankfurt,,20.0
+United States,1,GK,Matt Turner,54.0,0.0,New England Revolution,,31.0
+United States,2,DEF,Sergiño Dest,38.0,3.0,PSV Eindhoven,,25.0
+United States,3,DEF,Chris Richards,36.0,3.0,Crystal Palace,,26.0
+United States,4,MID,Tyler Adams,53.0,2.0,Bournemouth,,27.0
+United States,5,DEF,Antonee Robinson,53.0,4.0,Fulham,,28.0
+United States,6,DEF,Auston Trusty,7.0,0.0,Celtic,,27.0
+United States,7,MID,Giovanni Reyna,37.0,9.0,Borussia Mönchengladbach,,23.0
+United States,8,MID,Weston McKennie,65.0,12.0,Juventus,,27.0
+United States,9,FWD,Ricardo Pepi,36.0,13.0,PSV Eindhoven,,23.0
+United States,10,FWD,Christian Pulisic,85.0,33.0,Milan,,27.0
+United States,11,FWD,Brenden Aaronson,57.0,9.0,Leeds United,,25.0
+United States,12,DEF,Miles Robinson,39.0,3.0,FC Cincinnati,,29.0
+United States,13,DEF,Tim Ream,81.0,1.0,Charlotte FC,,38.0
+United States,14,MID,Sebastian Berhalter,12.0,1.0,Vancouver Whitecaps FC,,25.0
+United States,15,MID,Cristian Roldan,46.0,0.0,Seattle Sounders FC,,31.0
+United States,16,DEF,Alex Freeman,16.0,2.0,Villarreal,,21.0
+United States,17,MID,Malik Tillman,29.0,3.0,Bayer Leverkusen,,24.0
+United States,18,DEF,Maximilian Arfsten,19.0,1.0,Columbus Crew,,25.0
+United States,19,FWD,Haji Wright,20.0,7.0,Coventry City,,28.0
+United States,20,FWD,Folarin Balogun,26.0,9.0,Monaco,,24.0
+United States,21,FWD,Timothy Weah,50.0,7.0,Marseille,,26.0
+United States,22,DEF,Mark McKenzie,28.0,0.0,Toulouse,,27.0
+United States,23,DEF,Joe Scally,25.0,0.0,Borussia Mönchengladbach,,23.0
+United States,24,GK,Matt Freese,14.0,0.0,New York City FC,,27.0
+United States,25,GK,Chris Brady,1.0,0.0,Chicago Fire FC,,22.0
+United States,26,FWD,Alejandro Zendejas,14.0,2.0,América,,28.0
+Uruguay,1,GK,Sergio Rochet,35.0,0.0,Internacional,,33.0
+Uruguay,2,DEF,José María Giménez,99.0,8.0,Atlético Madrid,,31.0
+Uruguay,3,DEF,Sebastián Cáceres,24.0,0.0,América,,26.0
+Uruguay,4,DEF,Ronald Araújo,27.0,1.0,Barcelona,,27.0
+Uruguay,5,MID,Manuel Ugarte,36.0,1.0,Manchester United,,25.0
+Uruguay,6,MID,Rodrigo Bentancur,74.0,3.0,Tottenham Hotspur,,28.0
+Uruguay,7,MID,Nicolás de la Cruz,34.0,5.0,Flamengo,,29.0
+Uruguay,8,MID,Federico Valverde,73.0,9.0,Real Madrid,,27.0
+Uruguay,9,FWD,Darwin Núñez,38.0,13.0,Al-Hilal,,26.0
+Uruguay,10,MID,Giorgian de Arrascaeta,60.0,13.0,Flamengo,,32.0
+Uruguay,11,FWD,Facundo Pellistri,39.0,2.0,Panathinaikos,,24.0
+Uruguay,12,GK,Santiago Mele,8.0,0.0,Monterrey,,28.0
+Uruguay,13,DEF,Guillermo Varela,28.0,0.0,Flamengo,,33.0
+Uruguay,14,MID,Agustín Canobbio,15.0,1.0,Fluminense,,27.0
+Uruguay,15,MID,Emiliano Martínez,10.0,0.0,Palmeiras,,26.0
+Uruguay,16,DEF,Mathías Olivera,35.0,2.0,Napoli,,28.0
+Uruguay,17,DEF,Matías Viña,43.0,1.0,River Plate,,28.0
+Uruguay,18,FWD,Brian Rodríguez,32.0,4.0,América,,26.0
+Uruguay,19,FWD,Rodrigo Aguirre,10.0,3.0,UANL,,31.0
+Uruguay,20,MID,Maximiliano Araújo,28.0,3.0,Sporting CP,,26.0
+Uruguay,21,FWD,Federico Viñas,11.0,2.0,Oviedo,,27.0
+Uruguay,22,MID,Joaquín Piquerez,19.0,0.0,Palmeiras,,27.0
+Uruguay,23,GK,Fernando Muslera,134.0,0.0,Estudiantes,,39.0
+Uruguay,24,DEF,Santiago Bueno,8.0,0.0,Wolverhampton Wanderers,,27.0
+Uruguay,25,MID,Juan Manuel Sanabria,5.0,1.0,Real Salt Lake,,26.0
+Uruguay,26,MID,Rodrigo Zalazar,8.0,2.0,Braga,,26.0
+Uzbekistan,1,GK,Utkir Yusupov,39.0,0.0,Navbahor Namangan,,35.0
+Uzbekistan,2,DEF,Abdukodir Khusanov,26.0,0.0,Manchester City,,22.0
+Uzbekistan,3,DEF,Khojiakbar Alijonov,40.0,2.0,Pakhtakor,,29.0
+Uzbekistan,4,DEF,Farrukh Sayfiev,45.0,1.0,Neftchi Fergana,,35.0
+Uzbekistan,5,DEF,Rustam Ashurmatov,48.0,1.0,Esteghlal,,29.0
+Uzbekistan,6,MID,Akmal Mozgovoy,24.0,1.0,Pakhtakor,,27.0
+Uzbekistan,7,MID,Otabek Shukurov,83.0,9.0,Baniyas,,29.0
+Uzbekistan,8,MID,Jamshid Iskanderov,37.0,4.0,Neftchi Fergana,,32.0
+Uzbekistan,9,MID,Odiljon Hamrobekov,72.0,1.0,Tractor,,30.0
+Uzbekistan,10,MID,Jaloliddin Masharipov,74.0,12.0,Esteghlal,,32.0
+Uzbekistan,11,MID,Oston Urunov,41.0,10.0,Persepolis,,25.0
+Uzbekistan,12,GK,Abduvohid Nematov,8.0,0.0,Nasaf,,25.0
+Uzbekistan,13,DEF,Sherzod Nasrullaev,30.0,2.0,Nasaf,,27.0
+Uzbekistan,14,FWD,Eldor Shomurodov,91.0,44.0,İstanbul Başakşehir,,30.0
+Uzbekistan,15,DEF,Umar Eshmurodov,29.0,0.0,Nasaf,,33.0
+Uzbekistan,16,GK,Botirali Ergashev,2.0,0.0,Neftchi Fergana,,30.0
+Uzbekistan,17,MID,Dostonbek Khamdamov,33.0,5.0,Pakhtakor,,29.0
+Uzbekistan,18,DEF,Abdulla Abdullaev,17.0,0.0,Dibba,,28.0
+Uzbekistan,19,MID,Azizjon Ganiev,19.0,0.0,Al-Bataeh,,28.0
+Uzbekistan,20,FWD,Azizbek Amonov,12.0,2.0,Dinamo Samarqand,,28.0
+Uzbekistan,21,FWD,Igor Sergeev,82.0,24.0,Persepolis,,33.0
+Uzbekistan,22,MID,Abbosbek Fayzullaev,31.0,8.0,İstanbul Başakşehir,,22.0
+Uzbekistan,23,MID,Sherzod Esanov,1.0,0.0,Bukhara,,23.0
+Uzbekistan,24,DEF,Bekhruz Karimov,2.0,0.0,Surkhon Termiz,,18.0
+Uzbekistan,25,DEF,Avazbek Ulmasaliev,0.0,0.0,AGMK,,26.0
+Uzbekistan,26,DEF,Jakhongir Urozov,3.0,0.0,Dinamo Samarqand,,22.0

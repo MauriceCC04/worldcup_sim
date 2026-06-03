@@ -33,7 +33,7 @@ GROUP_FIXTURE_PATTERN: List[Tuple[int, int]] = [(0, 1), (2, 3), (3, 1), (0, 2), 
 
 HOSTS = {"Mexico", "Canada", "United States"}
 
-# Placeholder prior ranks. These are intentionally only a starting prior for the demo.
+# Placeholder prior ranks. These are intentionally only a starting prior and can be replaced with current ratings.
 # Replace with current FIFA ranking points, Elo, market values, injuries, or your trained model features.
 FIFA_RANK_PRIOR: Dict[str, Optional[float]] = {
     "Spain": 1,
@@ -333,6 +333,8 @@ def run_simulations(
     base_ratings = ratings or build_default_ratings()
     model = load_match_model(model_dir, base_ratings)
     teams = [team for group in GROUPS_2026.values() for team in group]
+    if hasattr(model, "precompute_matchups"):
+        model.precompute_matchups(teams)
 
     counts = {team: {stage: 0 for stage in STAGE_ORDER} for team in teams}
     champions = {team: 0 for team in teams}
