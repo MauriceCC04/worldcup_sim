@@ -1,67 +1,92 @@
-# Transition tournament backtesting
+# Fixture-aware transition backtesting
 
-Use `src/backtest_transition_tournaments.py` to evaluate whether tournament-level probabilities from the transition engine are calibrated on historical World Cups.
+`src/backtest_transition_tournaments.py` is the recommended expanded historical validation workflow.
 
-## Command
+It implements three improvements:
+
+1. built-in 32-team World Cup backtests for 2002, 2006, 2010, 2014, 2018 and 2022,
+2. exact group fixture order inferred from `data/results.csv`, with fallback to all-pairs ordering if a group cannot be inferred,
+3. Monte Carlo uncertainty columns for every historical stage probability.
+
+## Recommended clean historical command
 
 ```bash
 python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
-  --years 2014 2018 2022 \
-  --since 2002-01-01 \
+  --years 2002 2006 2010 2014 2018 2022 \
+  --since 1998-01-01 \
   --sims 50000 \
   --models-root models/transition_backtests \
   --out-dir outputs/backtests_transition \
   --selection-mode diverse \
   --selection-score combined \
-  --ensemble-method weighted
+  --ensemble-method weighted \
+  --plot-calibration
 ```
 
-To skip retraining when model artifacts already exist:
+To reuse already-trained yearly models:
 
 ```bash
 python src/backtest_transition_tournaments.py \
   --matches data/results.csv \
   --aliases data/name_aliases.csv \
-  --years 2014 2018 2022 \
+  --years 2002 2006 2010 2014 2018 2022 \
   --sims 50000 \
   --models-root models/transition_backtests \
   --out-dir outputs/backtests_transition \
-  --reuse-models
+  --reuse-models \
+  --plot-calibration
+```
+
+To require exact fixture order for every group and fail otherwise:
+
+```bash
+--strict-fixture-order
 ```
 
 ## Outputs
 
-The script writes:
+```text
+outputs/backtests_transition/backtest_metadata.json
+outputs/backtests_transition/fixture_order_coverage.csv
+outputs/backtests_transition/_matches_aliases_applied_raw.csv
+outputs/backtests_transition/_matches_training_filtered_<year>.csv
+outputs/backtests_transition/worldcup_<year>_predictions.csv
+outputs/backtests_transition/all_predictions.csv
+outputs/backtests_transition/backtest_summary.csv
+outputs/backtests_transition/stage_calibration.csv
+outputs/backtests_transition/ranking_summary.csv
+outputs/backtests_transition/plots/*.png
+```
 
-- `worldcup_2014_predictions.csv`
-- `worldcup_2018_predictions.csv`
-- `worldcup_2022_predictions.csv`
-- `all_predictions.csv`
-- `backtest_summary.csv`
-- `stage_calibration.csv`
-- `ranking_summary.csv`
+## New probability interval columns
 
-## What to inspect
+Each per-year prediction file now includes interval columns such as:
 
-`backtest_summary.csv` tells you:
+```text
+p_champion_se
+p_champion_ci_low
+p_champion_ci_high
+```
 
-- actual champion rank by pre-tournament title probability,
-- actual champion probability,
-- champion log score,
-- Brier score by stage,
-- whether the champion was in the top 4 or top 8,
-- top-4 and top-8 hit rates for semifinalists and finalists.
+and equivalent columns for:
 
-`stage_calibration.csv` tells you whether probabilities mean what they claim. For example, among teams predicted 60-70% to reach a stage, the actual frequency should be near 60-70% over enough historical samples.
+```text
+p_reach_r16
+p_reach_qf
+p_reach_sf
+p_reach_final
+```
 
-`ranking_summary.csv` tells you how many actual stage achievers were captured by the model's top-k title-probability rankings.
+## Validation checklist
 
-## Design
+After a run, check:
 
-This backtest uses:
-
-- `src/tournament_definitions.py` for historical tournament facts,
-- `src/transition_worldcup32.py` for the 32-team transition engine,
-- the existing `run_model_selection` pipeline to train pre-tournament models using only data before each tournament cutoff.
+1. `fixture_order_coverage.csv` has six inferred fixtures for every group.
+2. `backtest_metadata.json` records the expected six years and training-row counts.
+3. Each `worldcup_<year>_predictions.csv` has 32 rows.
+4. Stage probability sums are approximately 16, 8, 4, 2 and 1.
+5. Actual flags sum to 16, 8, 4, 2 and 1.
+6. Confidence intervals contain their point estimates.
+7. `stage_calibration.csv` now has 192 team-tournament observations per stage across six tournaments.

@@ -186,3 +186,6 @@ models/
 *.bak_defensible
 *.patch
 configs/polymarket_config.json
+
+# Backup files
+*.bak

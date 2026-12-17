@@ -17,3 +17,6 @@ lxml>=5.0
 
 # Optional data-source helper if you want to export FBref/Football-Data/ClubElo tables yourself:
 # soccerdata>=1.9.0
+
+# Testing
+pytest>=8.0

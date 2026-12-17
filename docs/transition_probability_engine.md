@@ -1,5 +1,7 @@
 # Transition-probability World Cup engine
 
+> **Note:** this page documents how the transition engine was introduced. The current production entrypoint is `src/transition_worldcup2026_prod.py`; see the main [README](../README.md) for the up-to-date workflow.
+
 This repository now includes an additive transition-probability simulator alongside the original `simulate_worldcup2026.py` script.
 
 The goal is to make the modeling structure explicit:
