@@ -7,7 +7,7 @@ The forecast in this repository was generated before the tournament, on 3 June 2
 **Highlights**
 
 - **Match model:** Poisson and tree-based regressors selected by time-ordered cross-validation and combined into a weighted ensemble, with squad features (availability, projected starters, market value, caps, minutes, depth, injuries and suspensions).
-- **Tournament engine:** explicit state-transition simulator for 12 groups, best third-placed teams, FIFA's 495-row third-place allocation table and the full Round-of-32 bracket, with Monte Carlo standard errors and 95% intervals for every stage probability.
+- **Tournament engine:** explicit state-transition simulator for 12 groups, best third-placed teams, a 495-row third-place allocation table (see [Limitations](#limitations)) and the full Round-of-32 bracket, with Monte Carlo standard errors and 95% intervals for every stage probability.
 - **Backtesting:** the same pipeline rerun out of sample on the 2002, 2006, 2010, 2014, 2018 and 2022 World Cups, with fixture order inferred from the results data and stage-level calibration plots.
 - **Market comparison (read-only):** implied and no-vig probabilities, edge, expected value, fractional-Kelly sizing with exposure caps, and cross-book arbitrage checks. Nothing here places bets or trades.
 - **Auditability:** every run writes a metadata file (model, metrics, seed, rule assumptions, probability totals) and an example match-by-match tournament trace.
@@ -47,11 +47,11 @@ Production model selection:
 
 ### Tournament simulation
 
-The engine ranks groups by points, goal difference and goals scored (then configured fallbacks), advances the top two from each group plus the eight best third-placed teams, slots them into the bracket using the official allocation table, and plays knockout rounds through to the final. Each run outputs, for every team, the probability of reaching the Round of 32, Round of 16, quarter-finals, semi-finals and final, and of winning.
+The engine ranks groups by points, goal difference and goals scored (then configured fallbacks), advances the top two from each group plus the eight best third-placed teams, slots them into the bracket using the allocation table, and plays knockout rounds through to the final. Each run outputs, for every team, the probability of reaching the Round of 32, Round of 16, quarter-finals, semi-finals and final, and of winning.
 
 ### Pre-tournament forecast (3 June 2026)
 
-100,000 simulations, seed 7, strict official third-place allocation. Top ten by probability of winning:
+100,000 simulations, seed 7. Top ten by probability of winning:
 
 | Team | P(champion) |
 | --- | --- |
@@ -67,6 +67,25 @@ The engine ranks groups by points, goal difference and goals scored (then config
 | Brazil | 3.7% |
 
 Stage probabilities sum exactly to the number of available places (32, 16, 8, 4, 2, 1), which the validation checks below assert.
+
+### How the forecast did
+
+The forecast was committed on 3 June 2026, eight days before the tournament. Its four most likely semi-finalists (Spain, Argentina, France and England) were the actual four, its two most likely finalists met in the final, and its favourite, Spain, won.
+
+That is a good headline but weak evidence, since they were also the top four in the FIFA ranking. Scoring every probability tells more (lower is better):
+
+| | Model | FIFA ranking only | Equal chances |
+| --- | --- | --- | --- |
+| All 288 stage probabilities, Brier score | **0.084** | 0.094 | 0.120 |
+| 72 group matches, log loss | **0.912** | 0.954 | 1.099 |
+| 32 knockout matches, log loss | 0.514 | **0.508** | 0.693 |
+
+- **Clearly better than equal chances** on all three.
+- **Not clearly better than the FIFA ranking.** The stage score is 10% lower, but the 95% interval for the difference (-0.020 to +0.001) includes zero. One tournament is a small sample.
+- **Too generous to outsiders.** 147 stage probabilities were under 10%. The model expected about 4 of those to happen; none did.
+- **No sign of an edge over the title market.** The model gave Spain 15.3% and FanDuel's 8 June odds imply 14.8% after removing the margin. One unit on each of the 24 teams the model called good value would have lost all 24.
+
+Reproduce it with `python src/evaluate_2026_forecast.py`. Sources and file history: [data/forecasts/worldcup_2026](data/forecasts/worldcup_2026/README.md).
 
 ## Repository layout
 
@@ -238,6 +257,7 @@ The match log can be checked the same way: group-stage W/D/L probabilities and e
 
 ## Limitations
 
+- **The third-place allocation table is not FIFA's.** All 495 rows match this project's own fallback rule, which picks a permitted assignment, not necessarily FIFA's. For the groups that qualified in 2026 it gives 4 of the 8 third-place matchups wrong. The table needs replacing with Annex C of the tournament regulations.
 - Forecasts are model estimates, not facts. Intervals reflect Monte Carlo noise only, not uncertainty in the model parameters.
 - Group tiebreakers stop at points, goal difference and goals scored; fair-play (card) tiebreakers are not simulated.
 - Squad features are only as good as the scraped and enriched squad data.
